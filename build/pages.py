@@ -22,6 +22,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from content_conversion import CONVERSION_DA, CONVERSION_DE, CONVERSION_EN  # noqa: E402
 from content_de import HOW_IT_WORKS_DE, LAW_DE, PROPERTY_DE, QUESTIONS_DE  # noqa: E402
 from content_da import HOW_IT_WORKS_DA, LAW_DA, PROPERTY_DA, QUESTIONS_DA  # noqa: E402
+from content_prices import PRICES_EN, PRICES_VALID_FROM  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://neurallogic.dk"
@@ -294,6 +295,16 @@ PAGES = [
          service="Archive conversion: a company's documents read once and turned into a checked, "
                  "machine-readable archive with a register and a glossary, in open formats the "
                  "client keeps."),
+    page("prices", "en", "prices",
+         "Prices for running your online shop · Neural Logic",
+         "Prices for running your online shop.", "Prices",
+         "What Axon Trade charges to build and run an online shop: 10 % of revenue, 7 % on revenue "
+         "above 1 million EUR a year, no monthly minimum, the build paid in phases or deferred at "
+         "15 %, no shares and no other fees. The same list for every client.",
+         "Valid from {valid_from}. One list, the same for every client, and this page is all of it.",
+         "0.6", blocks=PRICES_EN,
+         contact_p="Tell us about your shop, or the one you want to build, and you get a "
+                   "straight answer on what it would cost under this list."),
     # -------------------------------------------------------------- German
     page("de/so-funktioniert-es", "de", "how",
          "So arbeitet eine Dokumenten-Kollegin · Neural Logic",
@@ -397,6 +408,16 @@ PAGES = [
                  "kunden beholder."),
 ]
 
+# The price list is built only once the publishing session has set the day it goes live
+# (content_prices.PRICES_VALID_FROM); until then it exists only in its content file.
+if PRICES_VALID_FROM is None:
+    PAGES = [page_ for page_ in PAGES if page_["family"] != "prices"]
+else:
+    for page_ in PAGES:
+        if page_["family"] == "prices":
+            page_["lede"] = page_["lede"].format(valid_from=PRICES_VALID_FROM[1])
+            page_["valid_from"] = PRICES_VALID_FROM[0]
+
 PUBLISHED = json.loads((ROOT / "build" / "published.json").read_text(encoding="utf-8"))["languages"]
 # A language Lead has not released is written in the content files but not built, linked or
 # offered: dropping it here keeps every downstream check honest. A review page that must show
@@ -436,6 +457,8 @@ NEXT = {
                 ("questions", "Questions and answers", "Europe, liability, cost, and how a first phase runs.")],
         "conversion": [("how", "How a document colleague works", "What a colleague does once the archive can be read."),
                        ("questions", "Questions and answers", "Europe, liability, cost, and how a first phase runs.")],
+        "prices": [("questions", "Questions and answers", "Who you sign with, who is liable, and how a first phase runs."),
+                   ("how", "How a document colleague works", "The other half of what we do: archives read and laid out.")],
     },
     "de": {
         "how": [("questions", "Fragen und Antworten", "Daten, Haftung, Kosten und wie eine erste Zusammenarbeit aussieht."),
@@ -657,7 +680,7 @@ def render_page(page) -> str:
 
   <div class="contact">
     <h2>{chrome['contact_h']}</h2>
-    <p>{chrome['contact_p']}</p>
+    <p>{page.get('contact_p', chrome['contact_p'])}</p>
     <a class="mail" href="mailto:info@neurallogic.dk">info@neurallogic.dk</a>
   </div>
 
