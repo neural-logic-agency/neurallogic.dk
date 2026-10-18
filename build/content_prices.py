@@ -19,7 +19,7 @@ M-018 (Decision #281), never translated sentence by sentence, and only on Lead's
 """
 
 # (iso date, the date in words) — set by the publishing session to the day of the push.
-PRICES_VALID_FROM = None
+PRICES_VALID_FROM = ("2026-10-18", "18 October 2026")
 
 PRICES_EN = [
     ("h2", "The running fee"),

@@ -144,4 +144,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neurallogic.dk/for/law-and-accounting/"/>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://neurallogic.dk/prices/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neurallogic.dk/prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neurallogic.dk/prices/"/>
+    <priority>0.6</priority>
+  </url>
 </urlset>
