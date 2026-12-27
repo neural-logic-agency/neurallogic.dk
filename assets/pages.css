@@ -1,0 +1,16 @@
+/* Reading pages: snow, ink and plain text. Written to be read by a person and quoted by an assistant. */
+main>.wrap{max-width:1360px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46rem) minmax(0,1fr);padding-block:clamp(56px,8vw,120px) 96px}
+main>.wrap>*{grid-column:2}
+h1{grid-column:1/-1!important;font-size:clamp(40px,6vw,86px);line-height:1.02;max-width:15ch}
+.lede{font:600 clamp(21px,2vw,26px)/1.42 var(--serif);margin-top:clamp(26px,3.6vw,54px)}
+.body{margin-top:48px;font-size:18px;line-height:1.68}
+.body h2{font-size:clamp(26px,2.5vw,34px);line-height:1.18;margin:58px 0 16px}.body>h2:first-child{margin-top:0}
+.body h3{font-size:18px;margin:30px 0 8px}.body p{margin:0 0 18px}.body p.note{font-size:16px;color:var(--text2)}
+.body ul.dash li{padding:14px 0;border-top:1px solid var(--line)}.body ul.dash{margin-bottom:24px;border-bottom:1px solid var(--line)}
+.qa>div{padding:32px 0;border-top:1px solid var(--line)}.qa h2{margin:0 0 14px;font-size:clamp(23px,2.1vw,29px)}.qa p:last-child{margin:0}
+.contact{margin-top:64px;background:var(--ink);color:var(--chalk);border-radius:12px;padding:clamp(24px,3.4vw,44px)}
+.contact h2{font-size:32px;line-height:1.1}.contact p{margin:14px 0 22px}
+.contact .mail{display:inline-block;background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;border-radius:8px;padding:13px 20px}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:48px}
+.next a{text-decoration:none;border-top:4px solid var(--pine);padding-top:16px}.next .t{display:block;font:600 22px/1.2 var(--serif)}.next a:hover .t{text-decoration:underline}.next .d{display:block;color:var(--text2);font-size:16px;margin-top:6px}
+@media(max-width:620px){.next{grid-template-columns:1fr}}

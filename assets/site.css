@@ -1,0 +1,42 @@
+/* neurallogic.dk: tokens, header, footer, buttons. Colours and type come from the four films:
+   the ink of the drawings, Frida's gold, her yellow marker, Anna's green, the snow of the last street. */
+@font-face{font-family:"Source Serif";src:url(/assets/source-serif-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(/assets/instrument-sans-500.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(/assets/instrument-sans-600.woff2) format("woff2");font-weight:600 700;font-display:swap}
+:root{--ink:#0D1519;--ink2:#172329;--chalk:#E8EEEE;--chalk2:#AEBCC1;--gold:#F0B840;--mark:#F5DC94;
+  --snow:#E9EFF2;--white:#FBFDFD;--text:#14202A;--text2:#465763;--pine:#1D4030;--brick:#A83422;
+  --serif:"Source Serif",Georgia,serif;--sans:"Instrument Sans",system-ui,-apple-system,sans-serif;
+  --line:rgba(20,32,42,.16);--lined:rgba(232,238,238,.17);--pad:clamp(20px,4vw,56px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:84px;background:var(--ink)}
+body{margin:0;font:500 17px/1.6 var(--sans);color:var(--text);background:var(--snow);overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.022em;text-wrap:balance}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-999px;top:0;z-index:99;background:var(--gold);color:var(--ink);padding:12px 18px}.skip:focus{left:8px;top:8px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:11px 22px;border:0;border-radius:8px;background:var(--gold);color:var(--ink);font:600 17px/1.25 var(--sans);text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:#FFD06A}.btn svg{width:20px;flex:none}
+.more{display:inline-block;font-weight:600;padding:8px 0}.more::after{content:" →"}
+header.top{position:sticky;top:0;z-index:30;background:var(--ink);color:var(--chalk)}
+header.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
+header.top a{text-decoration:none}
+.mark{display:inline-flex;align-items:center;gap:10px;font:600 20px/1 var(--serif);letter-spacing:-.01em;color:var(--chalk);text-decoration:none;white-space:nowrap}
+.mark .bird{width:27px}
+header .links{display:flex;gap:26px;margin-left:auto;font-size:16px}
+header .links a{padding:10px 0;color:var(--chalk);border-bottom:2px solid transparent}
+header .links a:hover,header .links a[aria-current]{border-color:var(--gold)}
+.langs{display:flex;font-size:14px}.langs a{padding:10px 8px;color:var(--chalk2)}.langs a:hover,.langs a[aria-current]{color:var(--chalk)}.langs a[aria-current]{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:6px}
+header .write{padding:10px 16px;border-radius:7px;background:var(--gold);color:var(--ink)!important;font-weight:600;font-size:16px;white-space:nowrap}
+header .menu{display:none;position:relative}
+.menu summary{cursor:pointer;padding:10px 0;font-weight:600;list-style:none}.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;right:0;top:52px;width:min(300px,84vw);padding:14px 20px 20px;background:var(--ink2);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.45);display:grid}
+.menu nav a{padding:13px 0;border-bottom:1px solid var(--lined)}.menu nav .write{margin-top:16px;border:0;padding:13px 16px;text-align:center}
+@media(max-width:960px){header .links,header .wrap>.write{display:none}header .menu{display:block}.links+.write+.menu{margin-left:auto}.langs{margin-left:auto}header.top .wrap{gap:16px;height:60px}}
+.foot{background:var(--ink);color:var(--chalk2);font-size:15.5px;padding:64px 0 calc(48px + env(safe-area-inset-bottom,0px))}
+.foot .wrap{display:grid;grid-template-columns:1.6fr 1fr 1.2fr 1.1fr;gap:40px}
+.foot p{margin-top:16px;max-width:36ch}.foot a{color:var(--chalk)}.foot ul a,.foot address a{text-decoration:none;display:inline-block;padding:4px 0}.foot a:hover{text-decoration:underline}.foot address{font-style:normal}
+@media(max-width:860px){.foot .wrap{grid-template-columns:1fr 1fr}.foot .wrap>div{grid-column:1/-1}}
+@media(max-width:480px){.foot .wrap{grid-template-columns:1fr;gap:28px}}

@@ -1,35 +1,35 @@
 # Neural Logic
 
-> Neural Logic builds AI colleagues that read what a company already holds: contracts, correspondence, invoices, protocols, scans, across several archives at once. Ask about a case, a product, a client, a contract or a project and the colleague lays out the complete file in date order, quotes the decisive passage word for word with a link to the original, and states plainly what it looked for and did not find. Copenhagen, Denmark. A brand of Axon Trade ApS (CVR 45 92 07 63).
+> Neural Logic builds AI colleagues that read what a company already holds: its data, from mails, contracts, spreadsheets and PDFs to scanned paper, across several archives at once. Ask about a case, a product, a client, a contract or a project and the colleague lays out the complete file in date order, quotes the decisive passage word for word with a link to the original, and states plainly what it looked for and did not find. Copenhagen, Denmark. A brand of Axon Trade ApS (CVR 45 92 07 63).
 
 ## What we build
-- A colleague for a company's archives, not a chatbot. It reads across a data room, a mail archive, accounting exports and shared drives; a daily copy is enough, nothing has to be migrated.
+- A colleague for a company's archives, not a chatbot. It reads across a data room, a mail archive, accounting exports and shared drives; permission to read is enough, the originals stay where they are and nothing has to be migrated.
 - Every quotation is checked word for word against its source before it reaches the reader. A statement that does not match is held back and the reader is told.
 - "Not found" is a first-class answer: whether a clause, a signature or a protocol is missing is answered from a register built while every document is read, never from a model's memory.
 - Conversion turns the files into a checked, addressable archive that works with any language model. If the client and Neural Logic part ways, the client keeps the archive, the register and the glossary.
 
 ## How it works
-- Two roles, one boundary. The colleague who reads documents (Frida) runs on a European model, Mistral, processed in Europe under a European contract. Documents do not leave that boundary.
-- The supervisor (Vera) never sees a document or a name. It reads only the shape of the work (what kind of question, how many documents, which word was missing) and improves the colleague overnight. Because it sees no client data, it is chosen for thinking rather than location: today Claude, from Anthropic, running outside Europe.
+- What stays: the colleague who reads documents (Frida) runs on a European model, Mistral, processed in Europe under a European contract. The originals stay in the client's own systems. Scans go as an encrypted copy to a text reader from a French company; the page is not used for training and the copy is deleted after thirty days.
+- What goes out: when Frida is not sure, she can ask an outside expert (Vera), today Claude, from Anthropic, running outside Europe. Names, addresses, phone numbers and account numbers are replaced with placeholders first, a second program without AI checks the page, and the list of who is who stays with the client.
 
 ## Commitments in every contract
 - Decisions stay with people. The colleague lays out facts; a person weighs them and acts.
 - Writing to client systems is off by default. It is switched on only by invitation, where the client asks for it and the rules allow it.
 - No statements about people: files on buildings, products, contracts and cases; no scores, rankings or predictions about people.
-- Processing in Europe under a data-processing agreement. Nothing is read before the client has agreed in writing.
+- Processing in Europe under a data-processing agreement. Nothing is read before the client has agreed in writing. One exception: a difficult question can go to an expert model outside Europe, with placeholders instead of names, addresses, phone numbers and account numbers.
 - Every quotation is compared word for word with its source before it reaches the reader. If it does not match, it is held back and the reader is told.
 - The archive stays the client's. Conversion turns the files into a checked, addressable archive that works with any language model; if the client and Neural Logic part ways, the client keeps the archive, the register and the glossary.
 - The first phase stands on its own: it converts the client's files into the checked, machine-readable archive that any AI they use in the coming years will need anyway. It is a small contract on the client's real cases, measured acceptance, and the client can stop after any phase and keep everything built so far.
 
 ## What we are working on
-- Frida: document colleague for teams that manage assets and the paperwork around them (in preparation; first client).
-- Vera: Frida's supervisor; the same role will stand behind every colleague (in preparation).
+- Frida: document colleague for teams that manage assets and all the data around them, from mails to scanned contracts (in preparation; first client).
+- Vera: the outside expert Frida asks when she is not sure; the same role will stand behind every colleague (in preparation).
 - Pia: catalogue colleague for web shops that live off supplier data; reads the supplier feed daily and keeps the shop true to it (live, daily, on a related shop of our own).
 
 ## Pages on this site
 The whole site exists in English (https://neurallogic.dk/), German (https://neurallogic.dk/de/) and Danish (https://neurallogic.dk/da/); each page links its sister languages. The addresses below are the English ones.
 - https://neurallogic.dk/ — what Neural Logic builds, shown as a worked case.
-- https://neurallogic.dk/how-it-works/ — what a client hands over, how files become a checked addressable archive, how the register makes "not found" a real answer, how quotations are verified, and the boundary between the colleague and her supervisor.
+- https://neurallogic.dk/how-it-works/ — what a client hands over, how files become a checked addressable archive, how the register makes "not found" a real answer, how quotations are verified, what stays with the client and what goes out to the outside expert.
 - https://neurallogic.dk/archive-conversion/ — archive conversion sold on its own: what it means to make contracts, protocols, mail threads and scans machine-readable, what the client gets and keeps (the converted archive in open formats, the register, the glossary, an account of what could not be read), why the work has to be done whoever the client eventually hires, and how a small first contract runs.
 - https://neurallogic.dk/questions/ — plain answers: what is delivered, whether data leaves Europe, migration, file types, liability and the signing entity, what a first engagement looks like, cost, languages.
 - https://neurallogic.dk/for/property-and-asset-management/ — the complete file for a property, a tenancy or a dispute.
@@ -37,6 +37,13 @@ The whole site exists in English (https://neurallogic.dk/), German (https://neur
 
 ## Where this fits
 Property and asset management; law and accounting practices; insurance; trading and wholesale; engineering and construction; agencies and studios. Any business whose knowledge sits in files nobody has time to read.
+
+## Films
+Four short films on the front page explain the idea with invented people and cases (English sound; English, German and Danish subtitles; full text on the page). A link such as https://neurallogic.dk/#film-2-171 opens film 2 at second 171.
+- Film 1, Who is Frida? (2 min)
+- Film 2, Where does our data go? (9 min): originals stay, scans go encrypted to a French text reader, an outside expert only sees placeholders.
+- Film 3, And if she gets it wrong? (4.5 min): every statement needs its exact sentence, checked word by word by a program without AI; two failed drafts end in "I don't know".
+- Film 4, And what do we get out of it? (3.5 min): start with one street, count the hours before and after.
 
 ## Company
 - Neural Logic is a brand of Axon Trade ApS, CVR 45 92 07 63, Njalsgade 21F, 2., 2300 København S, Denmark. Founded 18 September 2025. Director: Thomas Möller.

@@ -10,10 +10,7 @@ Native-Danish read before publication: 24 September 2026.
 
 HOW_IT_WORKS_DA = [
     ("h2", "Det, du giver os"),
-    ("p", "En kopi. Ikke mere. Ingen migrering, intet nyt system, og ikke et års forberedelse "
-          "først. En daglig kopi af de arkiver, du har i forvejen: datarummet, mailarkivet, "
-          "bogføringseksporten, fællesdrevet og de scanninger, ingen har åbnet, siden de blev "
-          "arkiveret."),
+    ("p", "Lov til at læse. Ikke mere. Ingen migrering, intet nyt system, og ikke et års forberedelse først. Kollegaen læser de arkiver, du har i forvejen, dér hvor de ligger: datarummet, mailarkivet, bogføringseksporten, fællesdrevet og de scanninger, ingen har åbnet, siden de blev arkiveret. Originalerne bliver der. Det, vi laver ud af dem, er tekst, og hver tekst beholder en henvisning til den originale side."),
     ("p", "Der bliver ikke læst noget, før du har sagt ja på skrift. Grundlaget er en "
           "databehandleraftale med Axon Trade ApS, det danske selskab bag Neural Logic. Hvilke "
           "arkiver der er med, bestemmer du. Det er grænsen."),
@@ -46,15 +43,9 @@ HOW_IT_WORKS_DA = [
           "ikke, bliver det holdt tilbage, og du får det at vide. En kollega, der citerer en kontrakt "
           "næsten rigtigt, er værre end ingen kollega. Fejlen ligner nemlig sandheden til "
           "forveksling."),
-    ("h2", "To roller, én grænse"),
-    ("p", "Kollegaen, der læser dine dokumenter, kører på en europæisk model, Mistral, i Europa og "
-          "under en europæisk kontrakt. Ingen dokumenter kommer over den grænse."),
-    ("p", "Bag hende står en supervisor, der aldrig får et dokument eller et navn at se. Hun ser "
-          "kun, hvordan arbejdet gik: hvilken slags spørgsmål, hvor mange dokumenter, hvilket ord der "
-          "manglede, hvor læsningen ramte ved siden af. Fordi intet af dit materiale når hende, kan "
-          "hun vælges efter, hvor godt hun tænker, og ikke efter, hvor hun befinder sig. I dag er "
-          "det Claude fra Anthropic, efter vores mening den bedste model til den slags opgaver. Hun "
-          "gør kollegaen lidt bedre hver nat, uden adgang til dine data."),
+    ("h2", "Hvad der bliver, og hvad der sendes ud"),
+    ("p", "Kollegaen, der læser dine dokumenter, kører på en europæisk model, Mistral, i Europa og under en europæisk kontrakt. Dine originaler bliver i dine egne systemer. De fleste dokumenter indeholder allerede deres tekst. Den læser et simpelt program, helt uden AI. En scanning eller et foto er derimod kun et billede: En krypteret kopi af den side sendes til en tekstlæser fra et fransk firma, og teksten kommer tilbage. Siden bliver ikke brugt til træning, og kopien slettes efter tredive dage. De færdige tekstfiler ligger krypteret i et europæisk datacenter, og det er din virksomheds navn, der står på kontrakten."),
+    ("p", "Nogle gange er kollegaen ikke sikker, for eksempel når to bestemmelser ser ud til at modsige hinanden. Så gætter hun ikke. Hun spørger Vera, en ekspertmodel uden for dit hus og uden for Europa: I dag er det Claude fra Anthropic, efter vores mening den bedste model til den slags opgaver. Før en side sendes til Vera, bliver navne, adresser, telefonnumre og kontonumre erstattet med pladsholdere. Listen over, hvem der er hvem, bliver hos dig. Derefter leder et andet program, uden AI, efter det, der er blevet overset. Finder det noget, bliver siden ikke sendt."),
     ("h2", "Hvad det ikke er"),
     ("ul", [
         "<b>Ikke en chatbot på intranettet.</b> Kollegaen svarer ud fra et register, der blev "
@@ -66,10 +57,7 @@ HOW_IT_WORKS_DA = [
         "og reglerne tillader det. Som udgangspunkt er det slået fra.",
     ]),
     ("h2", "Sådan står det til i dag"),
-    ("p", "Frida, dokumentkollegaen, er under forberedelse; det første kundeforløb er vi ved at "
-          "forberede nu. Vera, supervisoren, er under forberedelse. Pia, en katalogkollega bygget "
-          "efter samme metode, arbejder hver dag i en webshop, vi selv ejer: Hun læser en "
-          "leverandørs feed og holder shoppen opdateret efter det."),
+    ("p", "Frida, dokumentkollegaen, er under forberedelse; det første kundeforløb er vi ved at forberede nu. Vera, eksperten udefra, er under forberedelse. Pia, en katalogkollega bygget efter samme metode, arbejder hver dag i en webshop, vi selv ejer: Hun læser en leverandørs feed og holder shoppen opdateret efter det."),
 ]
 
 QUESTIONS_DA = [
@@ -80,18 +68,10 @@ QUESTIONS_DA = [
       "Oven i det får du selve arkivet: dine filer i en kontrolleret, adresserbar form, der virker "
       "med enhver sprogmodel, og et register over, hvad hvert dokument indeholder."]),
     ("Forlader vores data Europa?",
-     ["Nej. Kollegaen, der læser dine dokumenter, kører på en europæisk model, Mistral, i Europa og "
-      "under en europæisk kontrakt. Det juridiske grundlag er en databehandleraftale med Axon Trade "
-      "ApS, et dansk selskab.",
-      "Supervisoren, der gør kollegaen bedre natten over, ser aldrig et dokument eller et navn. "
-      "Derfor kan hun vælges efter sine evner og ikke efter, hvor hun befinder sig: I dag er det "
-      "Claude fra Anthropic, som kører uden for Europa. Hun ser kun, hvordan arbejdet gik: hvad der "
-      "blev spurgt om, hvor mange dokumenter, hvilket ord der manglede. Dit materiale ser hun "
-      "aldrig."]),
+     ["Dine originaler gør ikke. Kollegaen, der læser dine dokumenter, kører på en europæisk model, Mistral, i Europa og under en europæisk kontrakt. Det juridiske grundlag er en databehandleraftale med Axon Trade ApS, et dansk selskab. Scanninger sendes som en krypteret kopi til en tekstlæser fra et fransk firma. Det gemmer kopien i tredive dage for at forhindre misbrug og træner ikke på den.",
+      "I ét tilfælde forlader tekst Europa. Når kollegaen ikke er sikker, kan hun spørge en ekspertmodel: I dag er det Claude fra Anthropic, som kører uden for Europa. Den får teksten med pladsholdere i stedet for navne, adresser, telefonnumre og kontonumre. Et andet program tjekker hver side, før den sendes, og listen over, hvem der er hvem, bliver hos dig."]),
     ("Skal vi flytte vores dokumenter eller skifte system?",
-     ["Nej. En daglig kopi af de arkiver, du har i forvejen, er nok: datarum, mailarkiv, "
-      "bogføringseksport, fællesdrev. Intet skal flyttes, og dine folk arbejder videre præcis der, "
-      "hvor de arbejder i dag."]),
+     ["Nej. Originalerne bliver, hvor de er. Lov til at læse dem er nok: datarum, mailarkiv, bogføringseksport, fællesdrev. Intet skal flyttes, og dine folk arbejder videre præcis der, hvor de arbejder i dag."]),
     ("Hvilke arkiver og filer kan kollegaen læse?",
      ["Kontrakter, korrespondance, fakturaer, referater, rapporter og scanninger, fra flere arkiver "
       "på én gang. Scannet papir bliver læst som tekst. Dokumenter, man aldrig har kunnet søge i, "
@@ -111,9 +91,7 @@ QUESTIONS_DA = [
      ["En almindelig assistent svarer ud fra det, den har fundet, og det, den kan huske. Det, den "
       "ikke fandt, kan den ikke fortælle dig om. I en sag, hvor der står penge eller ansvar på spil, "
       "er det lige præcis den forskel, der betyder noget.",
-      "En dokumentkollega læser hvert dokument, der hører med, fører et register over, hvad der "
-      "står i dem, citerer kun det, hun har kontrolleret mod kilden, og nævner hullerne. Og hun "
-      "holder grænsen: Dine dokumenter forbliver under en europæisk kontrakt."]),
+      "En dokumentkollega læser hvert dokument, der hører med, fører et register over, hvad der står i dem, citerer kun det, hun har kontrolleret mod kilden, og nævner hullerne. Og du ved, hvad der sendes ud: Dine originaler bliver i dine egne systemer, og en side forlader dem kun af en grund, du kender."]),
     ("Hvem skriver vi kontrakt med, og hvem hæfter?",
      ["Axon Trade ApS, et dansk anpartsselskab med hjemsted i København, CVR 45 92 07 63. Neural "
       "Logic er et brand under det selskab, ikke en selvstændig juridisk enhed. Kontrakter, "
@@ -152,7 +130,7 @@ QUESTIONS_DA = [
 
 PROPERTY_DA = [
     ("h2", "Problemet i branchen"),
-    ("p", "Til en ejendom hører årtiers papir: købet, lejekontrakterne med tillæg, "
+    ("p", "Til en ejendom hører årtiers data: købet, lejekontrakterne med tillæg, "
           "afleveringsprotokollerne, mangellisterne, brevvekslingen med lejere og håndværkere, "
           "forsikringssagen, ingen fik lukket, og fakturaerne fra en reparation, som alle husker "
           "forskelligt. Det hele ligger i datarummet, i mailarkivet og på fællesdrevet. Og ingen har "
@@ -181,7 +159,7 @@ PROPERTY_DA = [
           "databehandleraftale. Bedøm resultatet på en sag, hvor du allerede kender svaret. Ærligere "
           "kan man ikke afprøve sådan en kollega."),
     ("p", "Efter første fase ligger dine sager som et kontrolleret, maskinlæsbart arkiv. Det er dit, "
-          "uanset hvad du beslutter bagefter. Ejendomsporteføljer er lige præcis den slags papir, der "
+          "uanset hvad du beslutter bagefter. Ejendomsporteføljer er lige præcis den slags arkiver, der "
           "før eller siden skal konverteres. At få det gjort på en lille kontrakt, på rigtige sager, "
           "er den billigste måde at få det overstået på."),
     ("p", "Frida, dokumentkollegaen, er under forberedelse; det første kundeforløb er vi ved at "
@@ -207,10 +185,8 @@ LAW_DA = [
         "<b>Et spor, der holder.</b> Hvert udsagn har en henvisning til originalen, så ræsonnementet "
         "kan efterprøves af en, der ikke var med.",
     ]),
-    ("h2", "Fortrolighed og grænsen"),
-    ("p", "Behandlingen sker i Europa på grundlag af en databehandleraftale med Axon Trade ApS. "
-          "Supervisoren, der gør kollegaen bedre natten over, ser hverken dokumenter eller navne. "
-          "Der læses kun i de arkiver, du frigiver, og først når du har sagt ja på skrift."),
+    ("h2", "Fortrolighed, og hvad der sendes ud"),
+    ("p", "Behandlingen sker i Europa på grundlag af en databehandleraftale med Axon Trade ApS. Når kollegaen ikke er sikker, kan hun spørge en ekspertmodel uden for Europa. Den får teksten med pladsholdere i stedet for navne, adresser og numre, og først efter et ekstra tjek. Der læses kun i de arkiver, du frigiver, og først når du har sagt ja på skrift."),
     ("p", "Kollegaen dømmer ikke mennesker og rådgiver ikke. Hun lægger frem, hvad der står i "
           "dokumenterne, og hvad der ikke gør. Den faglige vurdering bliver, hvor den hører hjemme. "
           "Det gør ansvaret også."),

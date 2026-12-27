@@ -9,10 +9,7 @@ with it.
 
 HOW_IT_WORKS_DE = [
     ("h2", "Was Sie uns geben"),
-    ("p", "Eine Kopie. Mehr nicht. Keine Migration, kein neues System, kein Jahr Vorbereitung. "
-          "Eine tägliche Kopie der Archive, die Sie ohnehin haben: Datenraum, Mailarchiv, "
-          "Buchhaltungsexport, Netzlaufwerk, und die Scans, die seit dem Ablegen niemand mehr "
-          "aufgemacht hat."),
+    ("p", "Das Recht zu lesen. Mehr nicht. Keine Migration, kein neues System, kein Jahr Vorbereitung. Die Kollegin liest die Archive, die Sie ohnehin haben, dort, wo sie liegen: Datenraum, Mailarchiv, Buchhaltungsexport, Netzlaufwerk, und die Scans, die seit dem Ablegen niemand mehr aufgemacht hat. Die Originale bleiben dort. Was wir daraus machen, ist Text, und jeder Text behält einen Verweis auf die Originalseite."),
     ("p", "Bevor Sie schriftlich zustimmen, wird nichts gelesen. Grundlage ist ein "
           "Auftragsverarbeitungsvertrag mit der Axon Trade ApS, dem dänischen Unternehmen hinter "
           "Neural Logic. Welche Archive dazugehören, legen Sie fest."),
@@ -47,16 +44,9 @@ HOW_IT_WORKS_DE = [
           "Passt es nicht, bleibt es zurück, und Sie erfahren davon. Eine Kollegin, die einen "
           "Vertrag fast richtig zitiert, ist schlimmer als gar keine. Der Fehler könnte nämlich "
           "genauso aussehen wie die Wahrheit."),
-    ("h2", "Zwei Rollen, eine Grenze"),
-    ("p", "Die Kollegin, die Ihre Dokumente liest, läuft auf einem europäischen Modell, Mistral, "
-          "betrieben in Europa unter europäischem Vertrag. Über diese Grenze geht kein Dokument "
-          "hinaus."),
-    ("p", "Hinter ihr steht eine Supervisorin, die nie ein Dokument und nie einen Namen zu sehen "
-          "bekommt. Sie sieht nur, wie die Arbeit gelaufen ist: welche Art Frage, wie viele "
-          "Dokumente, welches Wort gefehlt hat, wo das Lesen danebenlag. Weil nichts von Ihnen bei "
-          "ihr ankommt, darf sie nach dem Denken ausgewählt werden statt nach dem Standort. Heute ist "
-          "das Claude von Anthropic, unserer Meinung nach das beste Modell für diese Art von Aufgabe. "
-          "Sie macht die Kollegin jede Nacht etwas besser, ohne Zugriff auf Ihre Daten."),
+    ("h2", "Was bleibt und was hinausgeht"),
+    ("p", "Die Kollegin, die Ihre Dokumente liest, läuft auf einem europäischen Modell, Mistral, betrieben in Europa unter europäischem Vertrag. Ihre Originale bleiben in Ihren eigenen Systemen. Die meisten Dokumente enthalten ihren Text schon. Den liest ein einfaches Programm, ganz ohne KI. Ein Scan oder ein Foto ist dagegen nur ein Bild: Eine verschlüsselte Kopie dieser Seite geht an einen Textleser aus Frankreich, und der Text kommt zurück. Mit der Seite wird nicht trainiert, und die Kopie wird nach dreißig Tagen gelöscht. Die fertigen Textdateien liegen verschlüsselt in einem europäischen Rechenzentrum, und im Vertrag steht der Name Ihres Unternehmens."),
+    ("p", "Manchmal ist sich die Kollegin nicht sicher, zum Beispiel wenn sich zwei Klauseln zu widersprechen scheinen. Dann rät sie nicht. Sie fragt Vera, ein Expertenmodell außerhalb Ihres Hauses und außerhalb Europas: Heute ist das Claude von Anthropic, unserer Meinung nach das beste Modell für diese Art von Aufgabe. Bevor eine Seite zu Vera geht, werden Namen, Adressen, Telefonnummern und Kontonummern durch Platzhalter ersetzt. Die Liste, wer wer ist, bleibt bei Ihnen. Danach sucht ein zweites Programm, ohne KI, nach allem, was übersehen wurde. Findet es etwas, geht die Seite nicht hinaus."),
     ("h2", "Was es nicht ist"),
     ("ul", [
         "<b>Kein Chatbot im Intranet.</b> Die Kollegin antwortet aus einem Register, das beim Lesen "
@@ -68,11 +58,7 @@ HOW_IT_WORKS_DE = [
         "und die Regeln es erlauben. Standardmäßig ist das aus.",
     ]),
     ("h2", "Wo das heute steht"),
-    ("p", "Frida, die Dokumenten-Kollegin, ist in Vorbereitung; die erste Zusammenarbeit mit einem "
-          "Kunden bereiten wir gerade vor. Vera, die Supervisorin, ist in Vorbereitung. Pia, eine "
-          "Katalog-Kollegin nach derselben Methode, arbeitet bereits jeden Tag in einem Webshop, der "
-          "uns selbst gehört: Sie liest den Feed eines Lieferanten und hält den Shop täglich auf dem "
-          "neuesten Stand."),
+    ("p", "Frida, die Dokumenten-Kollegin, ist in Vorbereitung; die erste Zusammenarbeit mit einem Kunden bereiten wir gerade vor. Vera, die Expertin von außen, ist in Vorbereitung. Pia, eine Katalog-Kollegin nach derselben Methode, arbeitet bereits jeden Tag in einem Webshop, der uns selbst gehört: Sie liest den Feed eines Lieferanten und hält den Shop täglich auf dem neuesten Stand."),
 ]
 
 QUESTIONS_DE = [
@@ -85,18 +71,10 @@ QUESTIONS_DE = [
       "die mit jedem Sprachmodell funktioniert, und ein Register, das festhält, was in jedem "
       "Dokument steht."]),
     ("Verlassen unsere Daten Europa?",
-     ["Nein. Die Kollegin, die Ihre Dokumente liest, läuft auf einem europäischen Modell, Mistral, "
-      "betrieben in Europa unter europäischem Vertrag. Rechtliche Grundlage ist ein "
-      "Auftragsverarbeitungsvertrag mit der Axon Trade ApS, einem dänischen Unternehmen.",
-      "Die Supervisorin, die die Kollegin über Nacht besser macht, sieht nie ein Dokument und nie "
-      "einen Namen. Deshalb darf sie nach ihren Fähigkeiten ausgewählt werden statt nach dem "
-      "Standort: Heute ist das Claude von Anthropic, betrieben außerhalb Europas. Die Supervisorin "
-      "sieht nur, wie die Arbeit gelaufen ist: was gefragt wurde, wie viele Dokumente, welches Wort "
-      "gefehlt hat. Ihr Material sieht sie nie."]),
+     ["Ihre Originale nicht. Die Kollegin, die Ihre Dokumente liest, läuft auf einem europäischen Modell, Mistral, betrieben in Europa unter europäischem Vertrag. Rechtliche Grundlage ist ein Auftragsverarbeitungsvertrag mit der Axon Trade ApS, einem dänischen Unternehmen. Scans gehen als verschlüsselte Kopie an einen Textleser aus Frankreich. Er bewahrt die Kopie dreißig Tage auf, um Missbrauch zu verhindern, und trainiert nicht damit.",
+      "In einem Fall verlässt Text Europa. Wenn sich die Kollegin nicht sicher ist, kann sie ein Expertenmodell fragen: Heute ist das Claude von Anthropic, betrieben außerhalb Europas. Es bekommt den Text mit Platzhaltern statt Namen, Adressen, Telefonnummern und Kontonummern. Ein zweites Programm prüft jede Seite, bevor sie hinausgeht, und die Liste, wer wer ist, bleibt bei Ihnen."]),
     ("Müssen wir unsere Dokumente migrieren oder das System wechseln?",
-     ["Nein. Eine tägliche Kopie der Archive, die Sie ohnehin führen, reicht aus: Datenraum, "
-      "Mailarchiv, Buchhaltungsexport, Netzlaufwerk. Es zieht nichts um, und Ihre Leute arbeiten "
-      "weiter genau dort, wo sie heute arbeiten."]),
+     ["Nein. Die Originale bleiben, wo sie sind. Das Recht, sie zu lesen, reicht aus: Datenraum, Mailarchiv, Buchhaltungsexport, Netzlaufwerk. Es zieht nichts um, und Ihre Leute arbeiten weiter genau dort, wo sie heute arbeiten."]),
     ("Welche Archive und Dateien kann die Kollegin lesen?",
      ["Verträge, Schriftverkehr, Rechnungen, Protokolle, Berichte und Scans, aus mehreren Archiven "
       "gleichzeitig. Gescanntes Papier wird als Text gelesen. Dokumente, die nie durchsuchbar waren, "
@@ -116,9 +94,7 @@ QUESTIONS_DE = [
      ["Ein allgemeiner Assistent antwortet aus dem, was er gefunden hat und woran er sich erinnert. "
       "Was er nicht gefunden hat, kann er Ihnen nicht sagen. In einer Akte, an der Geld oder Haftung "
       "hängt, ist genau das der Unterschied, der zählt.",
-      "Eine Dokumenten-Kollegin liest jedes Dokument, das dazugehört, führt ein Register darüber, "
-      "zitiert nur, was sie an der Quelle geprüft hat, und benennt die Lücken. Und sie hält die "
-      "Grenze: Ihre Dokumente bleiben innerhalb eines europäischen Vertrags."]),
+      "Eine Dokumenten-Kollegin liest jedes Dokument, das dazugehört, führt ein Register darüber, zitiert nur, was sie an der Quelle geprüft hat, und benennt die Lücken. Und Sie wissen, was hinausgeht: Ihre Originale bleiben in Ihren eigenen Systemen, und eine Seite verlässt sie nur aus einem Grund, den Sie kennen."]),
     ("Mit wem schließen wir den Vertrag, und wer haftet?",
      ["Mit der Axon Trade ApS, einer dänischen GmbH mit Sitz in Kopenhagen, Registernummer "
       "CVR 45 92 07 63. Neural Logic ist eine Marke dieses Unternehmens, keine eigene Gesellschaft. "
@@ -161,7 +137,7 @@ QUESTIONS_DE = [
 
 PROPERTY_DE = [
     ("h2", "Das Problem in dieser Branche"),
-    ("p", "Zu einer Immobilie gehören Jahrzehnte Papier: der Kauf, die Mietverträge samt "
+    ("p", "Zu einer Immobilie gehören Daten aus Jahrzehnten: der Kauf, die Mietverträge samt "
           "Nachträgen, die Übergabeprotokolle, die Mängellisten, der Schriftwechsel mit Mietern und "
           "Handwerkern, der Versicherungsfall, den nie jemand abgeschlossen hat, die Rechnungen zu "
           "einer Reparatur, an die sich jeder anders erinnert. Das alles liegt im Datenraum, im "
@@ -191,7 +167,7 @@ PROPERTY_DE = [
           "Antwort Sie kennen. Ehrlicher lässt sich eine solche Kollegin nicht prüfen."),
     ("p", "Nach der ersten Phase liegen Ihre Akten als geprüftes, maschinenlesbares Archiv vor. Es "
           "gehört Ihnen, egal wie Sie sich danach entscheiden. Immobilienbestände sind genau die Art "
-          "Papier, die früher oder später konvertiert werden muss. Das in einem kleinen Vertrag an "
+          "Archiv, die früher oder später konvertiert werden muss. Das in einem kleinen Vertrag an "
           "echten Fällen zu erledigen, ist der günstigste Weg, es hinter sich zu haben."),
     ("p", "Frida, die Dokumenten-Kollegin, ist in Vorbereitung; die erste Zusammenarbeit mit einem "
           "Kunden bereiten wir gerade vor. Wer sich jetzt meldet, bestimmt mit, an welchen Akten sie "
@@ -218,11 +194,8 @@ LAW_DE = [
         "<b>Eine belastbare Spur.</b> Jede Aussage trägt einen Verweis auf das Original. Die "
         "Begründung kann prüfen, wer nicht dabei war.",
     ]),
-    ("h2", "Vertraulichkeit und die Grenze"),
-    ("p", "Verarbeitet wird in Europa, auf Grundlage eines Auftragsverarbeitungsvertrags mit der "
-          "Axon Trade ApS. Die Supervisorin, die die Kollegin über Nacht besser macht, sieht weder "
-          "Dokument noch Namen. Gelesen werden nur die Archive, die Sie freigeben, und erst, wenn Sie "
-          "schriftlich zugestimmt haben."),
+    ("h2", "Vertraulichkeit und was hinausgeht"),
+    ("p", "Verarbeitet wird in Europa, auf Grundlage eines Auftragsverarbeitungsvertrags mit der Axon Trade ApS. Wenn sich die Kollegin nicht sicher ist, kann sie ein Expertenmodell außerhalb Europas fragen. Es bekommt den Text mit Platzhaltern statt Namen, Adressen und Nummern, und erst nach einer zweiten Kontrolle. Gelesen werden nur die Archive, die Sie freigeben, und erst, wenn Sie schriftlich zugestimmt haben."),
     ("p", "Die Kollegin urteilt nicht über Menschen und berät nicht. Sie legt dar, was in den "
           "Dokumenten steht und was nicht. Das fachliche Urteil bleibt, wo es hingehört. Die "
           "Verantwortung auch."),

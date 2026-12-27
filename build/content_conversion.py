@@ -64,8 +64,7 @@ CONVERSION_EN = [
     ("h2", "What it is not"),
     ("ul", [
         "<b>Not a system to move into.</b> Your people keep working exactly where they work now.",
-        "<b>Not a migration.</b> We work from a copy. Nothing in your systems is changed, moved or "
-        "written to.",
+        "<b>Not a migration.</b> The originals stay where they are. Nothing in your systems is changed, moved or written to.",
         "<b>Not a scanning service.</b> We work from digital copies; paper you already scanned is "
         "read as text like anything else.",
         "<b>Not a promise that AI then works miracles.</b> It is the groundwork that makes the "
@@ -135,8 +134,7 @@ CONVERSION_DE = [
     ("ul", [
         "<b>Kein System, in das Sie umziehen.</b> Ihre Leute arbeiten weiter genau dort, wo sie "
         "heute arbeiten.",
-        "<b>Keine Migration.</b> Wir arbeiten mit einer Kopie. In Ihren Systemen wird nichts "
-        "geändert, verschoben oder geschrieben.",
+        "<b>Keine Migration.</b> Die Originale bleiben, wo sie sind. In Ihren Systemen wird nichts geändert, verschoben oder geschrieben.",
         "<b>Kein Scandienst.</b> Wir arbeiten mit digitalen Kopien. Papier, das Sie schon gescannt "
         "haben, wird wie alles andere als Text gelesen.",
         "<b>Kein Versprechen, dass KI danach Wunder wirkt.</b> Es ist die Grundlage, ohne die sich "
@@ -205,8 +203,7 @@ CONVERSION_DA = [
     ("ul", [
         "<b>Ikke et system, du skal flytte ind i.</b> Dine folk arbejder videre præcis der, hvor de "
         "arbejder i dag.",
-        "<b>Ikke en migrering.</b> Vi arbejder ud fra en kopi. Der bliver hverken ændret, flyttet "
-        "eller skrevet noget i dine systemer.",
+        "<b>Ikke en migrering.</b> Originalerne bliver, hvor de er. Der bliver hverken ændret, flyttet eller skrevet noget i dine systemer.",
         "<b>Ikke en scanningsservice.</b> Vi arbejder ud fra digitale kopier. Papir, du allerede har "
         "scannet, bliver læst som tekst ligesom alt andet.",
         "<b>Ikke et løfte om, at AI derefter gør mirakler.</b> Det er det grundarbejde, der skal "

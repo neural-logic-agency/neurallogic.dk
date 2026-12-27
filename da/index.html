@@ -3,605 +3,132 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>(function(d){d.classList.add('js');/* If the scroll engine has not started within 8 s (blocked file, slow network, error),
-   show the page as it reads without script instead of ending it after the demo. */
-setTimeout(function(){if(!d.classList.contains('sc-ready'))d.classList.add('sc-off')},8000)})(document.documentElement)</script>
-<title>Neural Logic · AI-kolleger, der læser det, din virksomhed allerede ligger inde med</title>
-<meta name="description" content="Neural Logic bygger AI-kolleger, der læser en virksomheds arkiver, bygger den komplette sag op, citerer ord for ord og siger rent ud, hvad de ikke fandt. Et brand under Axon Trade ApS, København.">
+<script>document.documentElement.classList.add('js')</script>
+<title>Neural Logic · AI-kolleger, der har læst alle virksomhedens data</title>
+<meta name="description" content="Neural Logic bygger AI-kolleger, der læser en virksomheds data, lige fra mails, kontrakter og regneark til scannet papir. De samler hele sagen, citerer ord for ord og siger rent ud, hvad de ikke fandt. Fire korte film viser hvordan. Et brand under Axon Trade ApS, København.">
 <meta property="og:title" content="Neural Logic">
-<meta property="og:description" content="AI-kolleger, der læser det, du allerede har, citerer ord for ord og siger, hvad der mangler.">
+<meta property="og:description" content="AI-kolleger, der læser dine data, citerer ord for ord og siger, hvad der mangler. Se det i fire korte film.">
 <meta property="og:image" content="https://neurallogic.dk/og.png">
 <meta property="og:url" content="https://neurallogic.dk/da/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D1519">
 <link rel="canonical" href="https://neurallogic.dk/da/">
 <link rel="alternate" hreflang="en" href="https://neurallogic.dk/">
 <link rel="alternate" hreflang="de" href="https://neurallogic.dk/de/">
 <link rel="alternate" hreflang="da" href="https://neurallogic.dk/da/">
 <link rel="alternate" hreflang="x-default" href="https://neurallogic.dk/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B1F35'/><circle cx='11' cy='16' r='6' fill='%239FD1E8'/><circle cx='21.5' cy='16' r='6' fill='none' stroke='%239FD1E8' stroke-width='1.8'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/scrollcraft.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230D1519'/><path d='M4 9l9 5 15-8-9 12 2 8-7-5-6 2 2-6z' fill='%23F0B840'/></svg>">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/source-serif-600.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/instrument-sans-500.woff2">
+<link rel="stylesheet" href="/assets/site.css?v=d01cdf19">
+<link rel="stylesheet" href="/assets/front.css?v=c1b6ab6a">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
- {"@type":"WebSite","@id":"https://neurallogic.dk/#website","url":"https://neurallogic.dk/","name":"Neural Logic","inLanguage":["en","da","de"],"publisher":{"@id":"https://neurallogic.dk/#org"}},
- {"@type":"WebPage","@id":"https://neurallogic.dk/da/#page","url":"https://neurallogic.dk/da/","name":"Neural Logic · AI-kolleger, der læser det, din virksomhed allerede ligger inde med","description":"Neural Logic bygger AI-kolleger, der læser en virksomheds arkiver, bygger den komplette sag op, citerer ord for ord og siger rent ud, hvad de ikke fandt. Et brand under Axon Trade ApS, København.","isPartOf":{"@id":"https://neurallogic.dk/#website"},"about":{"@id":"https://neurallogic.dk/#org"},"publisher":{"@id":"https://neurallogic.dk/#org"},"inLanguage":"da"},
- {"@type":"Organization","@id":"https://neurallogic.dk/#org","name":"Neural Logic","alternateName":"Axon Trade ApS","legalName":"Axon Trade ApS","url":"https://neurallogic.dk/","logo":"https://neurallogic.dk/og.png","description":"Neural Logic builds AI colleagues that read what a company already holds, lay out the complete file for any case, quote it word for word, and state what was not found.","email":"info@neurallogic.dk","foundingDate":"2025-09-18","founder":{"@type":"Person","name":"Thomas Möller"},"address":{"@type":"PostalAddress","streetAddress":"Njalsgade 21F, 2.","postalCode":"2300","addressLocality":"København S","addressCountry":"DK"},"identifier":{"@type":"PropertyValue","propertyID":"CVR","value":"45920763"},"knowsLanguage":["da","de","en"],"areaServed":["DK","DE","EU"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"info@neurallogic.dk","availableLanguage":["Danish","German","English"]}},
- {"@type":"Service","@id":"https://neurallogic.dk/#service","name":"AI document colleagues for companies with large archives","provider":{"@id":"https://neurallogic.dk/#org"},"serviceType":"AI assistant that reads a company's archives and lays out the complete file for any case, quoted word for word, stating what was not found","areaServed":["DK","DE","EU"],"audience":{"@type":"BusinessAudience","name":"Businesses whose knowledge sits in files: property and asset management, law and accounting practices, insurance, trading and wholesale, engineering and construction, agencies"},"termsOfService":"Processing in Europe under a data-processing agreement; decisions stay with people; no statements about people; writing to client systems only by invitation."}
-]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://neurallogic.dk/#website","url":"https://neurallogic.dk/","name":"Neural Logic","inLanguage":["en","da","de"],"publisher":{"@id":"https://neurallogic.dk/#org"}},{"@type":"WebPage","@id":"https://neurallogic.dk/da/#page","url":"https://neurallogic.dk/da/","name":"Neural Logic · AI-kolleger, der har læst alle virksomhedens data","description":"Neural Logic bygger AI-kolleger, der læser en virksomheds data, lige fra mails, kontrakter og regneark til scannet papir. De samler hele sagen, citerer ord for ord og siger rent ud, hvad de ikke fandt. Fire korte film viser hvordan. Et brand under Axon Trade ApS, København.","isPartOf":{"@id":"https://neurallogic.dk/#website"},"about":{"@id":"https://neurallogic.dk/#org"},"publisher":{"@id":"https://neurallogic.dk/#org"},"inLanguage":"da"},{"@type":"Organization","@id":"https://neurallogic.dk/#org","name":"Neural Logic","alternateName":"Axon Trade ApS","legalName":"Axon Trade ApS","url":"https://neurallogic.dk/","logo":"https://neurallogic.dk/og.png","description":"Neural Logic builds AI colleagues that read what a company already holds, lay out the complete file for any case, quote it word for word, and state what was not found.","email":"info@neurallogic.dk","foundingDate":"2025-09-18","founder":{"@type":"Person","name":"Thomas Möller"},"address":{"@type":"PostalAddress","streetAddress":"Njalsgade 21F, 2.","postalCode":"2300","addressLocality":"København S","addressCountry":"DK"},"identifier":{"@type":"PropertyValue","propertyID":"CVR","value":"45920763"},"sameAs":["https://axontrade.dk/"]},{"@type":"Service","@id":"https://neurallogic.dk/#service","name":"AI colleagues for companies with a lot of data","provider":{"@id":"https://neurallogic.dk/#org"},"serviceType":"AI assistant that reads a company's archives and lays out the complete file for any case, quoted word for word, stating what was not found","areaServed":["DK","DE","EU"],"audience":{"@type":"BusinessAudience","name":"Businesses whose knowledge sits in data and files: property and asset management, law and accounting practices, insurance, trading and wholesale, engineering and construction, agencies"},"termsOfService":"Processed in Europe under a data-processing agreement; a difficult question can go to an expert model outside Europe with placeholders instead of personal data; decisions stay with people; the converted archive stays the client's."},{"@type":"VideoObject","@id":"https://neurallogic.dk/da/#film-1","name":"Hvem er Frida?","description":"Anna passer på en hel by af boliger. Alt om dem står skrevet et sted, hun kan bare ikke finde det. Så kommer Frida.","duration":"PT2M1S","thumbnailUrl":"https://neurallogic.dk/films/1.jpg","contentUrl":"https://neurallogic.dk/films/film1-da-1080.mp4","uploadDate":"2026-12-27","inLanguage":"en","publisher":{"@id":"https://neurallogic.dk/#org"},"transcript":"Hver eneste hoveddør dernede ... er min. Eller rettere: min at passe på. Og hver dør har en historie. Nogen har skrevet den ned et sted. I en mail. I en telefonsamtale. På et møde, jeg ikke var med til. I lejersystemet. I beskederne. I en mappe, der hedder: Ny, endelig, to. Det er der alt sammen. Det er der altid. [Dæmpede stemmer i munden på hinanden] Jeg kan bare ... ikke finde det. Det her er Frida. Hun har læst det hele. Og hun ved, hvor alting hører til. Altandøren. Jeg videresender én mail ... og hun kommer med hele historien. Og hun siger, hvad der mangler. Fyret. Vandskaden. Fireogtyve nye boliger. Hun finder. Jeg beslutter. Klokken er fire. Jeg går hjem. Anna? Det er genialt. Men hvor havner vores data?"},{"@type":"VideoObject","@id":"https://neurallogic.dk/da/#film-2","name":"Hvor havner vores data?","description":"Hvad der bliver i huset, hvad der sendes ud, og hvem der holder øje.","duration":"PT9M10S","thumbnailUrl":"https://neurallogic.dk/films/2.jpg","contentUrl":"https://neurallogic.dk/films/film2-1080.mp4","uploadDate":"2026-12-27","inLanguage":"en","publisher":{"@id":"https://neurallogic.dk/#org"},"transcript":"Anna? Det er genialt. Men hvor havner vores data? Du kender til huse, ikke? Jeg har ikke lavet andet i tredive år. Godt. Så bygger jeg et til dig. Her. Se. De her seks huse kender du. Vores mails. Lejersystemet. Vores beskeder. Viceværtens system med alle eftersyn. Det tilhører et andet firma. Datarummet med de digitale filer fra dengang, boligerne blev bygget. Og arkivet. Rigtigt papir i rigtige ringbind. Tag nu en enkelt altandør. Mailen ved, at den ikke kan lukke. Lejersystemet ved, hvem der bor der. Viceværten ved, hvornår den sidst blev efterset. Datarummet ved, hvem der satte den i. Og den gamle lejekontrakt ligger i arkivet. Og hvem samler alt det? Mig. Jeg løber fra hus til hus. Hver eneste gang. Så jeg bygger et hus mere. Lige ved siden af. Og så flytter det hele derind? Nej. Originalerne bliver, hvor de er. Intet flytter ud. Det her hus er vores. Det gemmer ikke vores papirer eller de originale filer. Det ved, hvad der står i dem, og hvor de er. Lad os begynde i stueetagen. Her ser et simpelt program på hvert dokument, dér hvor det ligger, og skriver ned, hvad der står. Med de fleste dokumenter er det let. Word-filer. Excel-ark. E-mails. Almindelige PDF'er. Teksten er der allerede. Det kræver ingen AI. Og intet forlader vores huse. Ud kommer en helt enkel tekstfil. Den kaldes en MD-fil. Intet logo, ingen spalter, ingen sidetal. Kun ordene, i den rigtige rækkefølge. Hvorfor ikke give hende PDF'en? En PDF er lavet til øjet. Den her er lavet til en maskine. Hun læser den hurtigere. Og der er mindre, der kan gå galt. Og de er ikke kun til Frida. Uanset hvilken AI vi bruger om fem år, er de her filer klar til den. Det er et biprodukt. Men et værdifuldt et. Men nogle dokumenter er kun billeder. En scanning fra arkivet. Et foto af en kvittering. Du og jeg kan læse det. For en computer er det kun prikker. Så nogen skal lave billedet om til tekst. Og til det skal en kopi af siden ud af vores hus. Stop. Forlader den huset? Ja. Så lad os gå med og se, hvad der sker. Kopien rejser krypteret, gennem en lukket linje. Og det er her, den ender. Læseren kommer fra et fransk AI-firma. Hvorfor lige den? To grunde. Den er europæisk. Så den er underlagt de samme databeskyttelsesregler som os. Og den er god til netop det her: at lave svære sider om til ren tekst. Der står i deres egne vilkår, hvad der sker med vores side. De læser den og sender teksten tilbage. Træning er slået fra. Så de lærer ikke af den. Og de beholder en kopi? I tredive dage, for at tjekke at ingen misbruger tjenesten. Så bliver den slettet. Og hvis vores compliance-folk siger: ikke én side må ud? Eller ejerne? Så sætter vi en læser ind i vores eget hus. Det er en større opgave, men det kan lade sig gøre. Nu har vi en tekstfil. Og den får en tråd. Den fører tilbage til originalen. Til præcis den side, i præcis det hus. Så kommer et sidste tjek. Mangler der en side? Er et tal svært at læse? Så bliver det markeret, og et menneske ser på det. Kun tekstfilen ryger ovenpå. Originalen har aldrig forladt datarummet. Det her er vores bibliotek. Kun tekstfiler, ingen originaler. Det er en database i et europæisk datacenter med vores navn på kontrakten. Den er sorteret efter hus, efter lejlighed, efter dør. Så når jeg spørger om én altandør, ser jeg, hvad alle seks huse ved om den. For første gang. Men nu står vores lejeres navne også deroppe. Ja. Teksten er lige så fortrolig som originalen. Så den er låst lige så godt inde. Alt er krypteret. Hvis nogen bar diskene ud af bygningen, ville de kun se det her. På øverste etage arbejder Frida. Jeg spørger hende: Hvornår blev altandøren sat i? Og hun læser alt, hvad vi har om den bolig. Hun giver mig svaret. Med den side, der beviser det. Det er originalen. I datarummet, hvor den altid har været. Jeg læser den. Og jeg beslutter. Hun siger også, hvad der mangler. Og når et manglende dokument dukker op, siger hun det næste morgen. Det kan hun ikke: ændre en fil, smide en ud eller skrive til nogen udenfor. Og hvem holder øje med Frida? Det kan du. Hver fil, hun åbner, bliver skrevet ned. Med klokkeslæt, og for hvem. Lad mig give et eksempel. En lejer skriver til mig: Altandøren kan ikke lukke. Så jeg spørger Frida: Hvem skal reparere den? Frida åbner lejekontrakten. Den er fra 1974, og den er svær. Én paragraf siger lejeren. En anden siger udlejeren. Frida er ikke sikker. Og når hun ikke er sikker, gætter hun ikke. Hun spørger en ekspert udefra. Vera. Vera er en af de mest avancerede AI-modeller i verden. Lige nu kommer hun fra et af de tre førende AI-firmaer. Hun er genial. Men hun arbejder uden for vores hus. Så hun må se problemet, men aldrig de personlige data. Derfor tager Frida først de personlige data ud. Navnet bliver til: Person 1. Adressen bliver til: Adresse 1. I vores branche er en adresse lige så god som et navn. Telefonnummeret. Bankkontoen. Det hele. Listen over, hvem der er hvem, bliver i huset. Vera får den aldrig. Og hvis Frida overser noget? Så er der et tjek mere. Ved lugen står en vagt. Han gør kun én ting: Han leder efter personlige data, som Frida har overset. Finder han nogen, forbliver lugen lukket. Den her side er ren. Så den bliver sendt ud. Vera læser hele lejekontrakten, og hun svarer. Paragraf 14 handler om lejligheden indvendigt. Paragraf 22 handler om yderdørene. En altandør er en yderdør. Så det er udlejeren. Så vi betaler. Vent. Frida er ikke færdig. Hun har også slået selve døren op. Heldigvis er der stadig garanti på døren. Her er dokumentet, der beviser det. Så tømreren, der satte den i, skal reparere den. Og vi betaler ingenting. Og hvad ved Vera så nu? At nogen et sted har en meget gammel lejekontrakt. Og indbrudstyve? De kommer. De prøver ved alle huse. Vores dør har to låse. En adgangskode og en kode på din telefon. Og indenfor ligger en gæstebog. Alle, der kommer ind, står i den. Og alle, der har prøvet. Ham her prøvede klokken 3.12. Han kom ikke ind. Og nogen blev ringet op. Og dem, der har bygget det? Håndværkere beholder altid en nøgle. Ikke de her. De har givet den tilbage. Hvis noget går i stykker, ringer de på. Vi åbner, de reparerer, vi lukker. Og det står i bogen. Og hvis vi ikke vil have dem mere? Så går de. Og huset bliver. Det er vores. Så hvor havner vores data? De bliver hjemme. Og når noget skal ud, ved du hvad, hvorhen og hvorfor. Hmmm. Og hvis hun tager fejl? Lavet med AI. Alle personer, navne og sager er opdigtede."},{"@type":"VideoObject","@id":"https://neurallogic.dk/da/#film-3","name":"Og hvis hun tager fejl?","description":"Chefen sætter en fælde for Frida: 36 lejekontrakter og ét spørgsmål om sne.","duration":"PT4M34S","thumbnailUrl":"https://neurallogic.dk/films/3.jpg","contentUrl":"https://neurallogic.dk/films/film3-1080.mp4","uploadDate":"2026-12-27","inLanguage":"en","publisher":{"@id":"https://neurallogic.dk/#org"},"transcript":"Og hvis hun tager fejl? Det gør hun. En gang imellem. Det siger du meget roligt. Vil du prøve det? Stil en fælde for hende. Med fornøjelse. Det er kopier af lejekontrakterne for én gade. Seksogtredive styk. Der står det samme i dem alle. Paragraf 9: Lejeren rydder sne. Undtagen i den her. Her har jeg taget paragraf 9 ud. Nu går den fra 8 direkte til 10. Det er lumsk. Tak. Frida? Vinteren kommer. Jeg vil minde alle 36 lejere om at rydde sne. Kan jeg gøre det? Ikke dem alle. I 35 lejekontrakter står det, i paragraf 9. I nummer 17 står der intet om sne. Hmmm. Hun er god. Det er hun. Men først tog hun fejl. Fejl? Hvornår? For lidt siden. Du så det bare aldrig. Det her var hendes første udkast. “Ja, send den til alle 36. Paragraf 9.” Men nummer 17 har ingen paragraf 9. Netop. Og derfor fik ingen nogensinde det udkast. 35 gange havde hun læst den samme sætning. Så hun satte den også ind ved nummer 17. Det gør mennesker også. Ja. Men hun lyder lige så sikker, når hun tager fejl. Det er det farlige. Så hun skal vise den præcise sætning for alt, hvad hun siger. Her én fra hver lejekontrakt. Og et simpelt program leder efter hver af dem i den originale tekst. Ord for ord. Endnu en AI? Nej. Det kan ikke tænke. Det kan kun sammenligne. Derfor løber fantasien aldrig af med det. 35 fundet. Nummer 17: ikke fundet. Så udkastet ryger tilbage til Frida. Så hun læser igen. Denne gang kun nummer 17, linje for linje. Paragraf 8. Paragraf 10. Der er ingen paragraf 9 i den her lejekontrakt. Kontrolprogrammet tjekker igen. Denne gang finder det hver sætning, hun citerer. Så det her svar bliver sendt. Og det er det, du fik. Med rigtige lejekontrakter var det blevet et forkert brev. Og hvis nogen glider foran nummer 17, er det vores problem. Og hvis andet udkast også er forkert? Så siger jeg: Det ved jeg ikke. Se venligst i originalen. Og det gør jeg. Og hvis der er noget, hun ikke kan læse? Jeg kan ikke læse det her tal. 3 eller 8? Se venligst i originalen. Og hvis et dokument mangler? Jeg har ledt i alle seks huse. Jeg fandt det ikke. Det betyder ikke, at det ikke findes. Og hvis sætningen er rigtig, men hun forstår den forkert? Det er det gode spørgsmål. Det fanger intet program. Derfor er jeg her. Hun lægger siden foran mig. Jeg læser den, og jeg beslutter. Frida kan ikke sende noget. Ikke skrive under. Hun kan ikke love nogen noget. Og hvis du tager fejl? Jeg har altid læst originalen, før jeg beslutter. Det bliver ved. Hvad ændrer sig så? Det at lede. I dag går jeg fra hus til hus, til jeg har den rigtige side. Med Frida er den rigtige side her med det samme. Så hvem rydder sne ved nummer 17? Det gør du. Mig? Det står ikke i hans lejekontrakt. Så det er din opgave. Hele vinteren? Hele vinteren. Vent. Den paragraf tog jeg selv ud. I den rigtige lejekontrakt står den der stadig. Så du kan godt stille skovlen væk. Okay, hun bestod. Og hvad får vi ud af det? Lavet med AI. Alle personer, navne og sager er opdigtede."},{"@type":"VideoObject","@id":"https://neurallogic.dk/da/#film-4","name":"Og hvad får vi ud af det?","description":"Det hurtige svar, det ærlige svar, og hvad Anna bruger tiden på.","duration":"PT3M33S","thumbnailUrl":"https://neurallogic.dk/films/4.jpg","contentUrl":"https://neurallogic.dk/films/film4-1080.mp4","uploadDate":"2026-12-27","inLanguage":"en","publisher":{"@id":"https://neurallogic.dk/#org"},"transcript":"Og hvad får vi ud af det? Hvilket svar vil du have? Det hurtige eller det ærlige? Det hurtige. Det sparer os tid. Hvor meget? Det ved jeg ikke. Ved du det ikke? Jeg kunne finde på et tal. Ville du tro på mig? Nej. Godt. Så lad os tælle. En lejer skriver: Altandøren kan ikke lukke. Sådan foregår det i dag. Jeg kigger i mailen. I lejersystemet. I beskederne. Jeg spørger viceværtfirmaet. Og jeg venter, til de ringer tilbage. Så arkivet. Så datarummet. Og der er det. Hvor mange trin var det? Seks huse, ét opkald og en masse trapper. Og nu den samme dør, med Frida. Jeg stiller ét spørgsmål. Der er stadig garanti på døren. Her er dokumentet, der beviser det. Jeg læser det, og jeg beslutter. Som altid. Så du skal stadig tænke. Men trapperne er væk. Netop. Det er én dør. Hvor mange har vi på et år? Døre. Radiatorer. Nøgler. Vandregninger. Du skriver under på dem. Sig du det. For mange. Og den her dør koster os ingenting. Fordi garantien blev fundet i tide. Og når du er på ferie? I dag ringer du til mig på stranden. Det var én gang. Tre gange. Med Frida spørger du hende. Og du får den samme side, som jeg ville få. Og hvad koster det? Penge at bygge det. Og penge hver måned. Ingen får det gratis. Hvordan ved jeg så, om det er det værd? Vi begynder i det små. Én gade. Vi tæller vores timer før, og vi tæller dem efter. Så har du et rigtigt tal. Og hvis tallet er dårligt? Så stopper vi. Og biblioteket er stadig vores. Det er fair. Og hvad vil du bruge al den tid til? Kom. Jeg viser dig det. Deroppefra kender jeg kun den her by fra dokumenter. Så du er Anna. Jeg kender dig kun fra breve. Og jeg kender kun dig fra din altandør. Kan den lukke nu? Tømreren var her i morges. Kaffe? Vi har tid. Er det nummer 17? Paragraf 9. Så det er det, vi får ud af det. Det her. Og tallet, når vi har talt det op. Lavet med AI. Alle personer, navne og sager er opdigtede."}]}
 </script>
-<style>
-:root{
-  --sc-canvas:#0B1F35; --sc-surface:#10294A; --sc-ink:#EEEAE0; --sc-ink-soft:#A9B3BF;
-  --sc-accent:#9FD1E8; --sc-accent-ink:#0B1F35;
-  --sc-font-display:"Instrument Sans",system-ui,sans-serif;
-  --sc-font-text:"Source Serif 4",Georgia,serif;
-  --ui:"Instrument Sans",system-ui,sans-serif; --serif:"Source Serif 4",Georgia,serif;
-  --line:rgba(238,234,224,.12); --line2:rgba(238,234,224,.22); --faint:#9AA6B6; --acc-dim:rgba(159,209,232,.14);
-}
-*{box-sizing:border-box}
-html{background:var(--sc-canvas);color:var(--sc-ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 15px/1.5 var(--ui);background:radial-gradient(1100px 640px at 16% -6%,rgba(159,209,232,.12),transparent 62%),var(--sc-canvas)}
-a{color:var(--sc-accent)}
-h1,h2,h3,p,ul,ol{margin:0}
-ul,ol{padding:0;list-style:none}
-:focus-visible{outline:2px solid var(--sc-accent);outline-offset:3px;border-radius:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
-
-/* Language chooser: fixed top right, quiet enough not to argue with the opening screen.
-   It switches, it never redirects — a reader who chose English keeps English. */
-.langs{position:fixed;z-index:40;top:calc(14px + env(safe-area-inset-top,0px));right:18px;
-  display:flex;gap:2px;padding:4px;border-radius:999px;border:1px solid var(--line);
-  background:rgba(11,31,53,.72);backdrop-filter:saturate(1.3) blur(10px);
-  font:500 11px/1 var(--ui);letter-spacing:.1em}
-.langs a{display:block;padding:6px 9px;border-radius:999px;color:var(--sc-ink-soft);
-  text-decoration:none;transition:color .2s,background .2s}
-.langs a:hover{color:var(--sc-ink)}
-.langs a[aria-current]{background:var(--acc-dim);color:var(--sc-accent)}
-@media (max-width:640px){.langs{top:calc(10px + env(safe-area-inset-top,0px));right:10px}
-  .langs a{padding:6px 8px}}
-@media print{.langs{display:none}}
-
-/* ================= the work: one pinned stage ================= */
-.stage{height:100vh;height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr);gap:20px;padding:24px 0 28px}
-.stage .wrap{width:100%}
-/* the file is the release: the stage opens to the file's full height and the page scrolls on through it (the act grows by the same amount in the script) */
-.stage.open{height:auto}
-.stage.open .reader{height:auto;max-height:none}
-.stage.open .rd-main{grid-template-rows:auto}
-.stage.open .rd-pane,.stage.open .docs{overflow:visible}
-.stage.open .rd-file{position:static;height:auto;overflow:visible}
-.stage.open .rd-reg{flex:0 0 auto}
-.stage.open .rd-reglist{max-height:300px}
-.narr{min-height:128px;display:grid;align-content:end;text-align:center}
-.narr .line{grid-area:1/1;align-self:end;opacity:0;transform:translateY(6px);transition:opacity .45s var(--sc-ease-out),transform .45s var(--sc-ease-out);visibility:hidden}
-.narr .line.on{opacity:1;transform:none;visibility:visible}
-.narr .who{display:flex;justify-content:center;align-items:center;gap:9px;font:500 11px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--sc-accent);margin-bottom:12px}
-.narr .who::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sc-accent);box-shadow:0 0 0 3px var(--acc-dim)}
-.narr h1,.narr .h{font:600 clamp(26px,2.6vw,36px)/1.15 var(--ui);letter-spacing:-.025em;text-wrap:balance}
-.narr p{margin:8px auto 0;font:400 clamp(16px,1.35vw,19px)/1.45 var(--serif);color:var(--sc-ink-soft);max-width:72ch;text-wrap:balance}
-.narr .line[data-line="idle"] p:not(.cue){max-width:none}
-.narr p b{color:var(--sc-ink);font-weight:400}
-/* the scroll cue: its own centred line. Pulses until the first scroll; after that its opacity follows the hand (set from progress in the script) */
-.narr .cue{margin:14px auto 0;font:500 16px/1.2 var(--ui);letter-spacing:.01em;color:var(--sc-accent);transition:opacity .25s linear}
-.narr .cue::after{content:"";display:block;width:9px;height:9px;margin:8px auto 0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
-.js .idle-live .narr .cue{animation:pulse 2.2s ease-in-out .6s infinite}
-@keyframes pulse{0%,100%{opacity:.38}50%{opacity:1}}
-
-.reader{position:relative;width:100%;height:100%;max-height:820px;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);
-  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02)),var(--sc-surface);
-  border:1px solid var(--line2);border-radius:14px;overflow:hidden;
-  box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 40px 120px -40px rgba(0,0,0,.75)}
-.js .idle-live .reader{animation:breathe 3.4s ease-in-out 1.2s infinite}
-@keyframes breathe{0%,100%{transform:none}50%{transform:translateY(-4px)}}
-.rd-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--line);background:rgba(0,0,0,.14)}
-.rd-brand{display:flex;align-items:center;gap:10px;color:var(--sc-ink);text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
-.rd-brand svg{color:var(--sc-accent)}
-.rd-brand span{font-weight:400;color:var(--sc-ink-soft);margin-left:4px}
-.rd-case{display:flex;align-items:center;gap:12px;min-width:0;background:rgba(0,0,0,.22);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
-.rd-lbl{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--sc-accent);white-space:nowrap}
-.rd-q{display:flex;align-items:center;min-width:0;font:500 14px/1.3 var(--ui);color:var(--sc-ink)}
-.rd-qtext{white-space:nowrap;overflow:hidden}
-.rd-qtext:empty::before{content:"Spørg om en sag, et produkt, en kunde, en kontrakt…";color:var(--faint);font-weight:400}
-.rd-caret{display:inline-block;width:8px;height:15px;margin-left:2px;background:var(--sc-accent);opacity:.9}
-.js .rd-caret{animation:blink 1.1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.rd-right{display:flex;align-items:center;gap:14px;white-space:nowrap}
-.rd-pill{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--sc-ink-soft);border:1px solid var(--line2);border-radius:999px;padding:4px 9px}
-.rd-clock{font-variant-numeric:tabular-nums;font-weight:600;font-size:14px;min-width:4.2ch;text-align:right}
-.rd-main{display:grid;grid-template-columns:264px minmax(0,1fr);min-height:0}
-.rd-rail{border-right:1px solid var(--line);padding:18px 18px 16px;display:flex;flex-direction:column;gap:22px;min-height:0;background:rgba(0,0,0,.08)}
-.rd-h{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sc-ink-soft);margin-bottom:10px;display:flex;justify-content:space-between}
-.rd-h b{color:var(--sc-accent);font-weight:600}
-.rd-src li{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 0;font-size:13.5px}
-.rd-src .n{font-variant-numeric:tabular-nums;color:var(--sc-ink-soft)}
-.rd-src .track{grid-column:1/-1;height:2px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden}
-.rd-src .fill{display:block;height:100%;width:100%;background:var(--sc-accent);transform-origin:left;transform:scaleX(var(--f,0));transition:transform .2s linear}
-.rd-reg{flex:1;min-height:0;display:flex;flex-direction:column}
-.rd-reglist{flex:1;min-height:0;overflow:hidden;font-size:12.5px;color:var(--sc-ink-soft);-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
-.rd-reglist li{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(6px)}
-.rd-reglist li.on{opacity:1;transform:none;transition:opacity .35s var(--sc-ease-out),transform .35s var(--sc-ease-out)}
-.rd-reglist .d{font-variant-numeric:tabular-nums;color:var(--faint)}
-.rd-reglist .s{color:var(--faint);font-size:11px}
-.rd-status{font-size:12.5px;color:var(--sc-ink-soft);border-top:1px solid var(--line);padding-top:12px;min-height:2.6em}
-.rd-status::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sc-accent);margin-right:8px;vertical-align:1px}
-.reader[data-state="search"] .rd-status::before,.idle-live .rd-status::before{animation:blink .9s steps(1) infinite}
-.rd-pane{position:relative;min-height:0;overflow:hidden}
-.rd-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.rd-pane .rd-layer{z-index:1}
-.rd-layer{position:absolute;inset:0;padding:30px 40px;overflow:hidden;opacity:0;visibility:hidden;transition:opacity .16s ease-out,visibility 0s .16s}
-.rd-layer.is-on{opacity:1;visibility:visible;transition:opacity .28s var(--sc-ease-out)}
-.rd-idle{display:block;padding-top:34px}
-.rd-idle .inner{max-width:52ch}
-.rd-idle h2{font:600 clamp(20px,1.7vw,24px)/1.25 var(--ui);letter-spacing:-.02em;margin-bottom:10px;color:var(--sc-ink)}
-.rd-idle h2 b{color:var(--sc-accent);font-weight:600;font-variant-numeric:tabular-nums}
-.rd-idle p{font:400 15.5px/1.5 var(--serif);color:var(--sc-ink-soft);margin-bottom:8px}
-.rd-idle .note{font:400 12px/1.5 var(--ui);color:var(--faint);margin-top:14px}
-.rd-scan{padding:0}
-.rd-scan .txt{position:absolute;left:0;right:0;bottom:0;padding:70px 40px 30px;font:400 15px/1.5 var(--ui);color:var(--sc-ink-soft);background:linear-gradient(180deg,rgba(16,41,74,0),rgba(16,41,74,.92) 45%)}
-.rd-scan .txt b{color:var(--sc-ink);font-variant-numeric:tabular-nums;font-weight:600;font-size:26px;display:block;letter-spacing:-.02em}
-.rd-scan .txt .sub{color:var(--faint);font-size:12.5px}
-.rd-file{display:flex;flex-direction:column;padding:26px 40px 22px}
-.rd-file header{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:baseline;padding-bottom:12px;border-bottom:1px solid var(--line2)}
-.rd-file header h2{font:600 15px/1.3 var(--ui);letter-spacing:-.01em}
-.rd-file header span{font-size:12.5px;color:var(--sc-ink-soft);font-variant-numeric:tabular-nums}
-.docs{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column}
-/* all 27 documents that touch the case, in date order: 22 plain one-liners, 5 decisive ones quoted, the not-found last */
-.doc{display:grid;grid-template-columns:92px minmax(0,1fr) 128px;gap:16px;padding:9px 8px;margin:0 -8px;border-radius:6px;border-bottom:1px solid var(--line);clip-path:inset(0 100% 0 0);opacity:0}
-.doc.dec{padding:13px 8px}
-.doc:hover{background:rgba(255,255,255,.028)}
-.doc .t{transition:color .15s}.doc:hover .t{color:#fff}
-.doc.on{clip-path:inset(0 0 0 0);opacity:1;transition:clip-path .3s var(--sc-ease-out),opacity .15s}
-.doc .d{font-variant-numeric:tabular-nums;font-size:13px;color:var(--faint);padding-top:2px}
-.doc .t{font:400 14.5px/1.35 var(--ui);letter-spacing:-.01em;color:var(--sc-ink-soft)}
-.doc.dec .t{font-weight:600;font-size:15px;color:var(--sc-ink);margin-bottom:3px}
-.doc.dec .d{color:var(--sc-accent)}
-.doc .q{font:400 15px/1.45 var(--serif);color:var(--sc-ink-soft)}
-.doc .src{font-size:11.5px;color:var(--faint);text-align:right;padding-top:3px}
-.doc .src b{display:block;color:var(--faint);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
-.doc.dec .src b{color:var(--sc-accent)}
-.doc.nf{border:1px dashed var(--line2);border-radius:8px;padding:12px 14px;margin-top:10px;background:rgba(159,209,232,.05)}
-.doc.nf .d{color:var(--sc-accent);font-weight:600}
-.doc.nf .t{font-weight:600;font-size:15px;color:var(--sc-ink);margin-bottom:3px}
-
-/* ================= the page below: ordinary sections ================= */
-.pg{padding:88px 0}
-.done-pg{padding:64px 0 72px}
-.done-pg h2{max-width:30ch}
-.done-pg h2 b{color:var(--sc-accent);font-weight:600;font-variant-numeric:tabular-nums}
-.pg + .pg{border-top:1px solid var(--line)}
-.pg h2{font:600 clamp(26px,2.6vw,36px)/1.12 var(--ui);letter-spacing:-.025em;max-width:24ch;text-wrap:balance}
-.pg .lede{margin-top:16px;font:400 18px/1.55 var(--serif);color:var(--sc-ink-soft);max-width:60ch}
-.pg .lede b{color:var(--sc-ink);font-weight:400}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:start}
-.roles{display:grid;gap:0}
-.role{border:1px solid var(--line2);border-radius:12px;padding:20px 22px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02))}
-.role .r{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sc-accent);margin-bottom:8px}
-.role h3{font:600 17px/1.3 var(--ui);letter-spacing:-.015em;margin-bottom:8px}
-.role p{font:400 15px/1.5 var(--serif);color:var(--sc-ink-soft)}
-.role .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
-.role .tags span{font-size:11.5px;letter-spacing:.03em;padding:5px 9px;border:1px solid var(--line);border-radius:6px;color:var(--sc-ink)}
-.bound{position:relative;height:60px;display:grid;place-items:center}
-.bound::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed var(--line2)}
-.bound span{position:relative;font-size:12px;letter-spacing:.04em;color:var(--sc-accent);background:var(--sc-canvas);padding:6px 12px;border:1px dashed var(--line2);border-radius:999px}
-.pol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:40px}
-.pol li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.pol .k{font:600 16px/1.3 var(--ui)}
-.pol .v{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--sc-accent);border:1px solid rgba(159,209,232,.4);border-radius:999px;padding:5px 10px;align-self:start;white-space:nowrap}
-.pol .e{grid-column:1/-1;font:400 15px/1.5 var(--serif);color:var(--sc-ink-soft)}
-.team{margin-top:40px;border-top:1px solid var(--line2)}
-.team li{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:8px 24px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.team .nm{font:600 18px/1.2 var(--ui);letter-spacing:-.015em}
-.team .wh{font:400 15.5px/1.5 var(--serif);color:var(--sc-ink-soft);max-width:60ch}
-.team .st{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--sc-accent);white-space:nowrap}
-.team .st.prep{color:var(--sc-ink-soft)}
-.sectors{margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;border-top:1px solid var(--line2)}
-.sectors li{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
-.sectors .sn{font:600 16px/1.3 var(--ui);letter-spacing:-.01em}
-.sectors .sd{font:400 15px/1.45 var(--serif);color:var(--sc-ink-soft)}
-/* list sections: heading rail left, the list across the rest (24 Sept 2026) */
-.rail-pg .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,80px);align-items:start}
-.rail-pg .sc-stack{position:sticky;top:40px}
-.rail-pg .pol,.rail-pg .team,.rail-pg .sectors{margin-top:4px}
-.rail-pg .team .wh{max-width:none}
-@media (max-width:900px){
-  .rail-pg .wrap{grid-template-columns:minmax(0,1fr);gap:0}
-  .rail-pg .sc-stack{position:static}
-  .rail-pg .pol,.rail-pg .team,.rail-pg .sectors{margin-top:32px}
-}
-.who .facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;font:400 13.5px/1.6 var(--ui);color:var(--sc-ink-soft);padding:26px 28px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
-.who .facts b{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sc-accent);margin-bottom:6px;font-weight:600}
-.who .facts span{color:var(--sc-ink)}
-.write{margin-top:28px}
-.write label{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sc-ink-soft);margin-bottom:10px}
-.write .field{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;background:rgba(0,0,0,.25);border:1px solid var(--line2);border-radius:10px;padding:6px 6px 6px 16px;max-width:640px}
-.write .field:focus-within{border-color:var(--sc-accent)}
-.write .field:focus-within{outline:2px solid var(--sc-accent);outline-offset:3px}
-.write input{flex:1;min-width:220px;background:none;border:0;color:var(--sc-ink);font:400 16px/1.4 var(--ui);padding:10px 0;outline:none;text-overflow:ellipsis}
-.write input::placeholder{color:var(--faint)}
-.write button{background:var(--sc-ink);color:var(--sc-accent-ink);border:0;border-radius:7px;padding:12px 16px;font:600 14px/1 var(--ui);cursor:pointer;white-space:nowrap;transition:transform .12s,background .15s}
-.write button:hover{background:#fff}
-.write button:active{transform:scale(.97)}
-.write small{display:block;margin-top:10px;font-size:12.5px;color:var(--faint)}
-footer.foot{border-top:1px solid var(--line);padding:26px 0 44px;font:400 12.5px/1.8 var(--ui);color:var(--faint)}
-footer.foot .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-
-/* no script: readable in order */
-html:not(.js) .stage,html.sc-off .stage{height:auto;display:block}
-html:not(.js) .narr .line,html.sc-off .narr .line{position:static;opacity:1;visibility:visible;transform:none;margin-bottom:12px}
-html:not(.js) .reader,html.sc-off .reader{height:auto;display:block}
-html:not(.js) .rd-main,html.sc-off .rd-main{grid-template-columns:1fr}
-html:not(.js) .rd-layer,html.sc-off .rd-layer{position:static;opacity:1;visibility:visible;overflow:visible;border-top:1px solid var(--line)}
-html:not(.js) .rd-scan,html:not(.js) .rd-reg,html.sc-off .rd-scan,html.sc-off .rd-reg{display:none}
-html:not(.js) .doc,html:not(.js) .rd-reglist li,html.sc-off .doc,html.sc-off .rd-reglist li{opacity:1;transform:none;clip-path:none}
-html:not(.js) [data-sc-in],html:not(.js) [data-sc-stagger]>*,html.sc-off [data-sc-in],html.sc-off [data-sc-stagger]>*{opacity:1!important;transform:none!important}
-@media (prefers-reduced-motion:reduce){
-  .rd-layer,.doc,.doc.on,.rd-reglist li.on,.rd-src .fill,.narr .line{transition:none}
-  .rd-caret,.rd-status::before,.reader,.narr .cue{animation:none!important}
-}
-/* ================= phone (design pass 2026-09-04): the reader becomes one column, the rail a compact strip above the pane ================= */
-@media (max-width:760px){
-  .wrap{padding:0 18px}
-  .stage{padding:18px 0 16px;gap:14px}
-  /* the opening screen starts below the language chooser instead of under it (20 September) */
-  .stage:first-of-type{padding-top:60px}
-  .narr{min-height:0}
-  .narr h1,.narr .h{font-size:24px}
-  .narr p{font-size:16px}
-  .narr .cue{margin-top:10px;font-size:15px}
-  .reader{border-radius:12px}
-  .rd-bar{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:10px 12px}
-  .rd-case{grid-column:1/-1;order:3;padding:7px 10px}
-  .rd-pill{display:none}
-  .rd-brand{font-size:14px}
-  .rd-main{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}
-  .rd-rail{border-right:0;border-bottom:1px solid var(--line);padding:12px 14px 10px;gap:8px}
-  .rd-src{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-  .rd-src li{padding:4px 0;font-size:12.5px}
-  .rd-reg{display:none}
-  .rd-status{border-top:0;padding-top:2px;min-height:0;font-size:12px}
-  .rd-layer{padding:18px 16px}
-  .rd-idle{padding-top:14px}
-  .rd-idle h2{font-size:18px}
-  .rd-idle p{font-size:14.5px}
-  .rd-scan .txt{padding:50px 16px 18px;font-size:13.5px}
-  .rd-scan .txt b{font-size:22px}
-  .rd-file{padding:16px 14px 14px}
-  .rd-file header{gap:4px 12px}
-  .rd-file header h2{font-size:14px}
-  .rd-file header span{font-size:11.5px}
-  .doc{grid-template-columns:74px minmax(0,1fr);gap:4px 10px;padding:9px 4px;margin:0 -4px}
-  .doc .d{font-size:12px}
-  .doc .t{font-size:14px}
-  .doc.dec .t{font-size:14.5px}
-  .doc .q{font-size:14px}
-  .doc .src{grid-column:2;text-align:left;padding-top:0;font-size:11px}
-  .doc .src b{display:inline;margin-right:6px}
-  .doc.nf{padding:10px}
-  .pg{padding:56px 0}
-  .done-pg{padding:44px 0 48px}
-  .two{grid-template-columns:1fr;gap:32px}
-  .pol,.sectors{grid-template-columns:1fr}
-  .team li{grid-template-columns:1fr;gap:4px}
-  .team .st{order:-1}
-  .who .facts{grid-template-columns:1fr;padding:20px}
-  .write .field{max-width:none}
-  footer.foot .wrap{flex-direction:column;gap:4px}
-}
-</style>
 </head>
-<body>
-<nav class="langs" aria-label="Sprog"><a href="https://neurallogic.dk/" hreflang="en" lang="en">EN</a><a href="https://neurallogic.dk/de/" hreflang="de" lang="de">DE</a><a href="https://neurallogic.dk/da/" hreflang="da" lang="da" aria-current="page">DA</a></nav>
-
-<span data-sc-progress></span>
-<div class="sc-grain" aria-hidden="true"></div>
-
-<main id="top">
-
-<!-- ============ THE WORK: Vera narrates, Frida reads ============ -->
-<section data-sc-act="pin" data-sc-span="2.8" id="work">
-  <div data-sc-stage class="stage idle-live" id="stage">
-    <div class="wrap">
-      <div class="narr" aria-live="polite">
-        <div class="line on" data-line="idle"><span class="who">Vera · supervisor</span><h1>Hej, jeg hedder Vera. Jeg holder øje med de AI-kolleger, Neural Logic bygger.</h1><p>Herunder ser du Frida, min kollega. Foran hende ligger fire arkiver fra én virksomhed.</p><p class="cue" id="cue">Scroll, og se hende arbejde.</p></div>
-        <div class="line" data-line="search"><span class="who">Vera</span><p class="h">Ét spørgsmål. Seksten tusind dokumenter i fire arkiver.</p><p>Frida læser præcis så hurtigt, som du scroller. Stopper du, venter hun. Hvert dokument havner i den sag, det hører til. Ingenting bliver sprunget over i det stille.</p></div>
-        <div class="line" data-line="file"><span class="who">Vera</span><p class="h">Få sekunder senere ligger sagen der. Komplet.</p><p>I kronologisk orden, citeret ord for ord, med originalen ét klik væk. <b>Og det ene, hun ikke kunne finde, siger hun rent ud.</b></p></div>
-      </div>
-    </div>
-    <div class="wrap" style="min-height:0;display:grid">
-    <div class="reader" id="reader" data-state="idle">
-      <header class="rd-bar">
-        <div class="rd-brand"><svg viewBox="0 0 28 28" width="22" height="22" aria-hidden="true"><circle cx="9.5" cy="14" r="6.5" fill="currentColor"/><circle cx="19" cy="14" r="6.5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg><b>Frida</b><span>Sagslæser</span></div>
-        <div class="rd-case"><span class="rd-lbl">Sag</span><span class="rd-q"><span class="rd-qtext" id="qtext"></span><span class="rd-caret"></span></span></div>
-        <div class="rd-right"><span class="rd-pill">Eksempeldata</span><span class="rd-clock" id="clock">0.0 s</span></div>
-      </header>
-      <div class="rd-main">
-        <aside class="rd-rail" aria-label="Tilknyttede arkiver og register">
-          <div>
-            <h2 class="rd-h">Arkiver <b>16.863</b></h2>
-            <ul class="rd-src" id="src">
-              <li data-total="1204"><span>Datarum</span><span class="n">1.204</span><span class="track"><span class="fill"></span></span></li>
-              <li data-total="8930"><span>Mailarkiv</span><span class="n">8.930</span><span class="track"><span class="fill"></span></span></li>
-              <li data-total="2318"><span>Bogføringseksport</span><span class="n">2.318</span><span class="track"><span class="fill"></span></span></li>
-              <li data-total="4411"><span>Fællesdrev</span><span class="n">4.411</span><span class="track"><span class="fill"></span></span></li>
-            </ul>
-          </div>
-          <div class="rd-reg">
-            <h2 class="rd-h">Register <b id="regcount"></b></h2>
-            <ol class="rd-reglist" id="reglist" aria-label="Dokumenter, der vedrører denne sag"></ol>
-          </div>
-          <p class="rd-status" id="status">Klar. Scroll, så går vi i gang.</p>
-        </aside>
-        <section class="rd-pane" aria-label="Læserude">
-          <canvas class="rd-canvas" id="rain" aria-hidden="true"></canvas>
-          <div class="rd-layer rd-idle is-on" data-layer="idle"><div class="inner">
-            <h2><b>16.863</b> dokumenter i fire arkiver. Ingen har tid til at læse dem alle.</h2>
-            <p>Kontrakter, mails, fakturaer, referater, scanninger. Svaret på næsten ethvert spørgsmål ligger derinde et sted. At lede sig frem til det tager timer, og om der mangler noget, kan ingen sige med sikkerhed.</p>
-            <p class="note">Demonstration med eksempeldata. Arkiverne og sagen er opdigtede, mekanismen er ægte.</p>
-          </div></div>
-          <div class="rd-layer rd-scan" data-layer="search" aria-hidden="true">
-            <div class="txt"><b id="scanned">0</b>dokumenter læst i fire arkiver<br><span class="sub">Hvert dokument bliver knyttet til sin sag, mens det læses. Ingenting bliver sprunget over i det stille.</span></div>
-          </div>
-          <article class="rd-layer rd-file" data-layer="file">
-            <header><h2>Leverandørkontrakt · Nordvik Components</h2><span>27 dokumenter hører til sagen</span><span>5 afgørende · 1 ikke fundet</span><span>kronologisk</span></header>
-            <ol class="docs">
-              <li class="doc"><span class="d">21.02.2022</span><div><div class="t">Tilbud, Nordvik Components</div></div><span class="src"><b>Mailarkiv</b></span></li>
-              <li class="doc"><span class="d">03.03.2022</span><div><div class="t">Mail: udkast til aftale</div></div><span class="src"><b>Mailarkiv</b></span></li>
-              <li class="doc dec"><span class="d">14.03.2022</span><div><div class="t">Rammeaftale, § 4 priser</div><div class="q">“…priserne er faste i tolv måneder fra første levering…”</div></div><span class="src"><b>Datarum</b>Kontrakter / Nordvik / 2022</span></li>
-              <li class="doc"><span class="d">28.03.2022</span><div><div class="t">Ordrebekræftelse 2022-041</div></div><span class="src"><b>Fællesdrev</b></span></li>
-              <li class="doc"><span class="d">12.04.2022</span><div><div class="t">Følgeseddel</div></div><span class="src"><b>Fællesdrev</b></span></li>
-              <li class="doc"><span class="d">19.04.2022</span><div><div class="t">Faktura 3902</div></div><span class="src"><b>Bogføring</b></span></li>
-              <li class="doc"><span class="d">30.05.2022</span><div><div class="t">Kvalitetsrapport, batch 7</div></div><span class="src"><b>Fællesdrev</b></span></li>
-              <li class="doc"><span class="d">08.09.2022</span><div><div class="t">Mail: leveringsdatoer Q4</div></div><span class="src"><b>Mailarkiv</b></span></li>
-              <li class="doc"><span class="d">17.11.2022</span><div><div class="t">Prisliste 2023</div></div><span class="src"><b>Datarum</b></span></li>
-              <li class="doc"><span class="d">24.01.2023</span><div><div class="t">Faktura 4108</div></div><span class="src"><b>Bogføring</b></span></li>
-              <li class="doc"><span class="d">06.03.2023</span><div><div class="t">Mail: prisforespørgsel</div></div><span class="src"><b>Mailarkiv</b></span></li>
-              <li class="doc"><span class="d">22.06.2023</span><div><div class="t">Referat af leverandørmøde</div></div><span class="src"><b>Fællesdrev</b></span></li>
-              <li class="doc"><span class="d">04.09.2023</span><div><div class="t">Mail: forslag om prisindeksering</div></div><span class="src"><b>Mailarkiv</b></span></li>
-              <li class="doc dec"><span class="d">02.11.2023</span><div><div class="t">Tillæg til § 4</div><div class="q">“…reguleres én gang om året efter producentprisindekset…”</div></div><span class="src"><b>Datarum</b>Kontrakter / Nordvik / 2023</span></li>
-              <li class="doc dec"><span class="d">09.11.2023</span><div><div class="t">Mail fra Nordvik: “underskrevet eksemplar følger”</div><div class="q">“…det medunderskrevne tillæg sender vi med posten i denne uge…”</div></div><span class="src"><b>Mailarkiv</b>indkoeb@ · indbakke</span></li>
-              <li class="doc"><span class="d">13.12.2023</span><div><div class="t">Kreditnota 2023-19</div></div><span class="src"><b>Bogføring</b></span></li>
-              <li class="doc dec"><span class="d">15.01.2024</span><div><div class="t">Referat af indkøbsmøde</div><div class="q">“…Nordvik bekræfter den indekserede pris fra januar; det underskrevne tillæg mangler stadig…”</div></div><span class="src"><b>Fællesdrev</b>Indkøb / Nordvik / 2024</span></li>
-              <li class="doc"><span class="d">07.02.2024</span><div><div class="t">Ordrebekræftelse 2024-006</div></div><span class="src"><b>Fællesdrev</b></span></li>
-              <li class="doc"><span class="d">26.02.2024</span><div><div class="t">Følgeseddel</div></div><span class="src"><b>Fællesdrev</b></span></li>
-              <li class="doc"><span class="d">11.03.2024</span><div><div class="t">Mail: leveringen er forsinket</div></div><span class="src"><b>Mailarkiv</b></span></li>
-              <li class="doc"><span class="d">29.04.2024</span><div><div class="t">Kvalitetsrapport, batch 12</div></div><span class="src"><b>Fællesdrev</b></span></li>
-              <li class="doc dec"><span class="d">21.05.2024</span><div><div class="t">Faktura 4471</div><div class="q">“…stykpris 38,40 jf. tillæg 2023…”</div></div><span class="src"><b>Bogføring</b>Kreditorbogholderi · 2024</span></li>
-              <li class="doc"><span class="d">03.06.2024</span><div><div class="t">Betaling bogført, faktura 4471</div></div><span class="src"><b>Bogføring</b></span></li>
-              <li class="doc"><span class="d">18.06.2024</span><div><div class="t">Mail: rykker for underskrevet eksemplar</div></div><span class="src"><b>Mailarkiv</b></span></li>
-              <li class="doc"><span class="d">09.07.2024</span><div><div class="t">Prisliste 2024/25</div></div><span class="src"><b>Datarum</b></span></li>
-              <li class="doc"><span class="d">22.08.2024</span><div><div class="t">Faktura 4530</div></div><span class="src"><b>Bogføring</b></span></li>
-              <li class="doc"><span class="d">05.09.2024</span><div><div class="t">Mail: årligt statusmøde</div></div><span class="src"><b>Mailarkiv</b></span></li>
-              <li class="doc nf"><span class="d">Ikke fundet</span><div><div class="t">Et underskrevet eksemplar af tillægget fra 2023.</div><div class="q">“Mailen fra 9. november 2023 lover det, og rykkeren fra 18. juni 2024 efterlyser det igen. Det ligger hverken i kontraktmappen eller i mailarkivet. Hvis det findes, var det ikke med i det materiale, jeg fik.”</div></div><span class="src"><b>Søgt i</b>Datarum · Mailarkiv</span></li>
-            </ol>
-          </article>
-        </section>
-      </div>
-    </div>
-    </div>
+<body class="front">
+<a class="skip" href="#main">Gå til indholdet</a>
+<header class="top over"><div class="wrap">
+  <a class="mark" href="/da/"><svg class="bird" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8l10 6-3 5z" fill="#C98F22"/><path d="M13 14L29 5 19 18z" fill="#F7D680"/><path d="M13 14l6 4 2 8-8-5-5 2 2-4z" fill="#F0B840"/></svg>Neural Logic</a>
+  <nav class="links" aria-label="Sider"><a href="#films">Film</a><a href="/da/saadan-virker-det/">Sådan virker det</a><a href="/da/arkiv-konvertering/">Arkivkonvertering</a><a href="/da/spoergsmaal/">Spørgsmål</a></nav>
+  <nav class="langs" aria-label="Sprog"><a href="/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a><a href="/da/" hreflang="da" lang="da" aria-current="page">DA</a></nav><a class="write" href="#contact">Skriv til os</a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Sider"><a href="#films">Film</a><a href="/da/saadan-virker-det/">Sådan virker det</a><a href="/da/arkiv-konvertering/">Arkivkonvertering</a><a href="/da/spoergsmaal/">Spørgsmål</a><a class="write" href="#contact">Skriv til os</a></nav></details>
+</div></header>
+<main id="main">
+<section class="hero" id="film-1">
+  <div class="sky" aria-hidden="true"><video muted loop playsinline preload="none" poster="/films/opening.jpg" data-wide="/films/opening.mp4" data-phone="/films/opening-phone.mp4"></video></div>
+  <div class="wrap words">
+    <h1>Svaret ligger<br>i dine data.<br>Frida finder det.</h1>
+    <p>Mails, kontrakter, regneark, PDF’er, fællesdrev og alt det papir, nogen engang fik scannet: Frida er en AI-kollega, og hun har læst det hele. Spørg hende om en sag, så får du hele forløbet, citeret ord for ord, og besked om, hvad der mangler. Du beslutter.</p>
+    <div class="act"><a class="btn big" href="#film-1-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Se filmen</span><small>2 minutter, med lyd</small></a></div>
   </div>
+  <button class="still" type="button" data-pause="Stop baggrunden" data-play="Afspil baggrunden" hidden>Stop baggrunden</button>
+  <div class="screen"><div class="player" data-film="1">
+      <video controls playsinline preload="none" poster="/films/1.jpg" aria-label="Hvem er Frida?"><source src="/films/film1-da-720.mp4" type="video/mp4" media="(max-width:800px)"><source src="/films/film1-da-1080.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="/films/film1-en.vtt"><track kind="subtitles" srclang="de" label="Deutsch" src="/films/film1-de.vtt"><track kind="subtitles" srclang="da" label="Dansk" src="/films/film1-da.vtt" default></video>
+      <a class="start" href="#film-1-0"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="lbl">Afspil film · 2 min.</span></a>
+      <div class="end" hidden><a class="btn" href="#film-2-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Næste film: Hvor havner vores data?</span></a><a class="quiet" href="#film-1-0">Se den igen</a></div>
+    </div><button class="shut" type="button">Luk filmen</button></div>
 </section>
+<nav class="programme" id="films" aria-label="Fire film, fire spørgsmål"><div class="wrap"><h2>Fire film, fire spørgsmål</h2><ol><li><a href="#film-1-0"><img src="/films/1-s.jpg" width="480" height="270" alt=""><span class="q">Hvem er Frida?</span><span class="len">2 min.</span></a></li><li><a href="#film-2-0"><img src="/films/2-s.jpg" width="480" height="270" alt=""><span class="q">Hvor havner vores data?</span><span class="len">9 min.</span></a></li><li><a href="#film-3-0"><img src="/films/3-s.jpg" width="480" height="270" alt=""><span class="q">Og hvis hun tager fejl?</span><span class="len">4½ min.</span></a></li><li><a href="#film-4-0"><img src="/films/4-s.jpg" width="480" height="270" alt=""><span class="q">Og hvad får vi ud af det?</span><span class="len">3½ min.</span></a></li></ol>
+  <p class="note">Filmene viser idéen. Personer og sager er opdigtede, billederne er lavet med AI, og der tales engelsk med danske undertekster. Hvor langt det rigtige arbejde er, kan du se <a href="#colleagues">længere nede</a>.</p><details class="script"><summary>Læs filmen som tekst</summary><div><p><a href="#film-1-1">0:01</a> Hver eneste hoveddør dernede ... er min. Eller rettere: min at passe på. Og hver dør har en historie. Nogen har skrevet den ned et sted. I en mail. I en telefonsamtale. På et møde, jeg ikke var med til. I lejersystemet. I beskederne. I en mappe, der hedder: Ny, endelig, to.</p><p><a href="#film-1-25">0:25</a> Det er der alt sammen. Det er der altid. [Dæmpede stemmer i munden på hinanden] Jeg kan bare ... ikke finde det. Det her er Frida. Hun har læst det hele. Og hun ved, hvor alting hører til.</p><p><a href="#film-1-75">1:15</a> Altandøren. Jeg videresender én mail ... og hun kommer med hele historien. Og hun siger, hvad der mangler. Fyret. Vandskaden. Fireogtyve nye boliger. Hun finder. Jeg beslutter. Klokken er fire. Jeg går hjem.</p><p><a href="#film-1-116">1:56</a> Anna? Det er genialt. Men hvor havner vores data?</p></div></details></div></nav>
 
-<!-- ============ what just happened: the explanation, under the reader, on the ordinary page ============ -->
-<section class="pg done-pg" data-sc-act="flow"><div class="wrap">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Færdig på <b>4,2 sekunder</b>. Ved håndkraft, i en rigtig sag: over en time.</h2>
-    <p class="lede">16.863 dokumenter læst, 27 knyttet til sagen, de fem afgørende citeret ord for ord, og ét hul sagt højt i stedet for sprunget over. Eksempeldata, opdigtet sag, ægte mekanisme.</p>
-  </div>
+<section class="case" id="case"><div class="wrap">
+  <div class="say"><h2>Én mail ind.<br>Hele historien ud.</h2><p>En lejer skriver, at altandøren stadig ikke kan lukke. Anna sender mailen videre. Mere skal hun ikke gøre.</p><p>Frida leder alle de steder, virksomheden har data: i mailbokse, i lejersystemet, på fællesdrevet og i de scannede mapper. Alt om døren lægger hun frem i datoorden. Ét dokument kan hun ikke finde. Det siger hun også.</p><a class="more" href="/da/saadan-virker-det/">Sådan arbejder en dokumentkollega</a></div>
+  <figure class="desk">
+    <div class="mail"><small>Fra en lejer, Birkevej 14</small><span class="sent">Sendt videre</span><b>Altandøren lukker stadig ikke</b><p>Hej, døren lukker stadig ikke ordentligt. Der var en og kigge på den sidste år. Hvad sker der nu?</p></div>
+    <ol class="papers"><li><small>2. april 2025 · PDF</small><b>Entreprenørens rapport</b><mark>mangel nr. 14</mark><i></i><i></i><i></i></li><li><small>1. maj 2025 · Scanning</small><b>Indflytningsrapport</b><mark>døren binder</mark><i></i><i></i><i></i></li><li><small>4. maj 2026 · Mail</small><b>1-års gennemgang</b><mark>døren justeret</mark><i></i><i></i><i></i></li><li class="gone"><b>Fakturaen på reparationen</b><span>mangler</span></li></ol>
+    <div class="answer"><svg class="bird" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8l10 6-3 5z" fill="#A87414"/><path d="M13 14L29 5 19 18z" fill="#EDBE55"/><path d="M13 14l6 4 2 8-8-5-5 2 2-4z" fill="#D2982B"/></svg><p>Manglen blev meldt før indflytning, og døren blev justeret ved 1-års gennemgangen. Jeg kan ikke finde fakturaen på reparationen. Jeg foreslår, at vi beder entreprenøren om den. Du beslutter.</p></div>
+    <figcaption>En opdigtet sag fra den første film.</figcaption>
+  </figure>
 </div></section>
 
-<!-- ============ THE PAGE: ordinary scroll from here ============ -->
-<section class="pg roles-pg" data-sc-act="flow"><div class="wrap two">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>To roller, én grænse.</h2>
-    <p class="lede">Frida læser dine dokumenter. Derfor er det afgørende, <b>hvor</b> hun gør det: på en europæisk model, <b>Mistral</b>, der kører i Europa under en europæisk kontrakt. Dine dokumenter kommer ikke ud over den grænse.</p>
-    <p class="lede">Jeg ser aldrig et dokument, og jeg ser aldrig et navn. Jeg ser kun, hvordan arbejdet gik: hvilken slags spørgsmål, hvor mange dokumenter, hvilket ord der manglede. Derfor kan man vælge mig efter noget andet: <b>hvor godt jeg tænker</b>. I dag er jeg <b>Claude</b> fra Anthropic. Hver nat ser jeg, hvordan Frida har arbejdet, og gør hende bedre, før det bliver morgen.</p>
-    <p class="lede">Én grænse, to roller, og en god grund til hver. Sådan bygger vi hver eneste kollega hos Neural Logic.</p>
-  </div>
-  <div class="roles" data-sc-in data-sc-stagger="90">
-    <div class="role"><div class="r">Vera · supervisor</div><h3>Ser, hvordan der blev arbejdet. Aldrig hvad det handlede om.</h3><p>Gør kollegaen bedre natten over: nye ord, bedre vaner, færre fejl.</p><div class="tags"><span>Claude · den stærkeste model</span><span>ser ingen dokumenter</span><span>ser ingen navne</span></div></div>
-    <div class="bound"><span>ingen dokumenter, ingen navne kommer over denne linje</span></div>
-    <div class="role"><div class="r">Frida · kollega</div><h3>Læser dine dokumenter. Citerer dem. Siger, hvad der mangler.</h3><p>Svarer ud fra et kontrolleret register, aldrig efter hukommelsen.</p><div class="tags"><span>Europæisk model · Mistral</span><span>behandlet i Europa</span><span>europæisk kontrakt</span></div></div>
-  </div>
+<section class="film f2" id="film-2"><div class="wrap">
+    <div class="intro"><h2>Hvor havner vores data?</h2><p>Det er det første, den databeskyttelsesansvarlige spørger om. Så Anna bygger et hus til chefen, etage for etage, og viser ham, hvad der sker med en enkelt side.</p></div>
+    <div class="player" data-film="2">
+      <video controls playsinline preload="none" poster="/films/2.jpg" aria-label="Hvor havner vores data?"><source src="/films/film2-720.mp4" type="video/mp4" media="(max-width:800px)"><source src="/films/film2-1080.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="/films/film2-en.vtt"><track kind="subtitles" srclang="de" label="Deutsch" src="/films/film2-de.vtt"><track kind="subtitles" srclang="da" label="Dansk" src="/films/film2-da.vtt" default></video>
+      <a class="start" href="#film-2-0"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="lbl">Afspil film · 9 min.</span></a>
+      <div class="end" hidden><a class="btn" href="#film-3-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Næste film: Og hvis hun tager fejl?</span></a><a class="quiet" href="#film-2-0">Se den igen</a></div>
+    </div>
+    <ol class="claims" aria-label="Vis mig det i filmen"><li><a href="#film-2-72" data-t="72"><span>Originalerne bliver, hvor de er. Intet flytter ud.</span><time title="Vis mig det i filmen">1:12</time></a></li><li><a href="#film-2-89" data-t="89"><span>Almindelige filer læses af et simpelt program inden for jeres egne vægge. Det kræver ingen AI.</span><time title="Vis mig det i filmen">1:29</time></a></li><li><a href="#film-2-171" data-t="171"><span>En scanning sendes krypteret til en tekstlæser i Frankrig. Den bruges ikke til træning, og kopien slettes efter tredive dage.</span><time title="Vis mig det i filmen">2:51</time></a></li><li><a href="#film-2-217" data-t="217"><span>Må ikke en eneste side forlade huset, flytter læseren ind hos jer.</span><time title="Vis mig det i filmen">3:37</time></a></li><li><a href="#film-2-338" data-t="338"><span>Hver fil, Frida åbner, bliver skrevet ned: hvornår og for hvem.</span><time title="Vis mig det i filmen">5:38</time></a></li><li><a href="#film-2-375" data-t="375"><span>Når hun må spørge en ekspert udefra, bliver navne, adresser og kontonumre hjemme. Et andet program tjekker, at de gør det.</span><time title="Vis mig det i filmen">6:15</time></a></li><li><a href="#film-2-516" data-t="516"><span>Vil I ikke have os mere, så går vi. Huset bliver stående, og det er jeres.</span><time title="Vis mig det i filmen">8:36</time></a></li></ol>
+    <details class="script"><summary>Læs filmen som tekst</summary><div><p><a href="#film-2-0">0:00</a> Anna? Det er genialt. Men hvor havner vores data? Du kender til huse, ikke? Jeg har ikke lavet andet i tredive år. Godt. Så bygger jeg et til dig. Her. Se. De her seks huse kender du. Vores mails. Lejersystemet. Vores beskeder.</p><p><a href="#film-2-26">0:26</a> Viceværtens system med alle eftersyn. Det tilhører et andet firma. Datarummet med de digitale filer fra dengang, boligerne blev bygget. Og arkivet. Rigtigt papir i rigtige ringbind. Tag nu en enkelt altandør. Mailen ved, at den ikke kan lukke. Lejersystemet ved, hvem der bor der. Viceværten ved, hvornår den sidst blev efterset. Datarummet ved, hvem der satte den i. Og den gamle lejekontrakt ligger i arkivet.</p><p><a href="#film-2-57">0:57</a> Og hvem samler alt det? Mig. Jeg løber fra hus til hus. Hver eneste gang. Så jeg bygger et hus mere. Lige ved siden af. Og så flytter det hele derind? Nej. Originalerne bliver, hvor de er. Intet flytter ud. Det her hus er vores. Det gemmer ikke vores papirer eller de originale filer. Det ved, hvad der står i dem, og hvor de er.</p><p><a href="#film-2-87">1:27</a> Lad os begynde i stueetagen. Her ser et simpelt program på hvert dokument, dér hvor det ligger, og skriver ned, hvad der står. Med de fleste dokumenter er det let. Word-filer. Excel-ark. E-mails. Almindelige PDF'er. Teksten er der allerede. Det kræver ingen AI. Og intet forlader vores huse. Ud kommer en helt enkel tekstfil. Den kaldes en MD-fil.</p><p><a href="#film-2-115">1:55</a> Intet logo, ingen spalter, ingen sidetal. Kun ordene, i den rigtige rækkefølge. Hvorfor ikke give hende PDF'en? En PDF er lavet til øjet. Den her er lavet til en maskine. Hun læser den hurtigere. Og der er mindre, der kan gå galt. Og de er ikke kun til Frida. Uanset hvilken AI vi bruger om fem år, er de her filer klar til den. Det er et biprodukt. Men et værdifuldt et.</p><p><a href="#film-2-144">2:24</a> Men nogle dokumenter er kun billeder. En scanning fra arkivet. Et foto af en kvittering. Du og jeg kan læse det. For en computer er det kun prikker. Så nogen skal lave billedet om til tekst. Og til det skal en kopi af siden ud af vores hus. Stop. Forlader den huset? Ja. Så lad os gå med og se, hvad der sker.</p><p><a href="#film-2-171">2:51</a> Kopien rejser krypteret, gennem en lukket linje. Og det er her, den ender. Læseren kommer fra et fransk AI-firma. Hvorfor lige den? To grunde. Den er europæisk. Så den er underlagt de samme databeskyttelsesregler som os. Og den er god til netop det her: at lave svære sider om til ren tekst. Der står i deres egne vilkår, hvad der sker med vores side. De læser den og sender teksten tilbage.</p><p><a href="#film-2-203">3:23</a> Træning er slået fra. Så de lærer ikke af den. Og de beholder en kopi? I tredive dage, for at tjekke at ingen misbruger tjenesten. Så bliver den slettet.</p><p><a href="#film-2-217">3:37</a> Og hvis vores compliance-folk siger: ikke én side må ud? Eller ejerne? Så sætter vi en læser ind i vores eget hus. Det er en større opgave, men det kan lade sig gøre. Nu har vi en tekstfil. Og den får en tråd. Den fører tilbage til originalen. Til præcis den side, i præcis det hus. Så kommer et sidste tjek. Mangler der en side? Er et tal svært at læse? Så bliver det markeret, og et menneske ser på det.</p><p><a href="#film-2-248">4:08</a> Kun tekstfilen ryger ovenpå. Originalen har aldrig forladt datarummet. Det her er vores bibliotek. Kun tekstfiler, ingen originaler. Det er en database i et europæisk datacenter med vores navn på kontrakten.</p><p><a href="#film-2-265">4:25</a> Den er sorteret efter hus, efter lejlighed, efter dør. Så når jeg spørger om én altandør, ser jeg, hvad alle seks huse ved om den. For første gang. Men nu står vores lejeres navne også deroppe. Ja. Teksten er lige så fortrolig som originalen. Så den er låst lige så godt inde. Alt er krypteret. Hvis nogen bar diskene ud af bygningen, ville de kun se det her.</p><p><a href="#film-2-295">4:55</a> På øverste etage arbejder Frida. Jeg spørger hende: Hvornår blev altandøren sat i? Og hun læser alt, hvad vi har om den bolig. Hun giver mig svaret. Med den side, der beviser det. Det er originalen. I datarummet, hvor den altid har været.</p><p><a href="#film-2-317">5:17</a> Jeg læser den. Og jeg beslutter. Hun siger også, hvad der mangler. Og når et manglende dokument dukker op, siger hun det næste morgen. Det kan hun ikke: ændre en fil, smide en ud eller skrive til nogen udenfor.</p><p><a href="#film-2-338">5:38</a> Og hvem holder øje med Frida? Det kan du. Hver fil, hun åbner, bliver skrevet ned. Med klokkeslæt, og for hvem. Lad mig give et eksempel. En lejer skriver til mig: Altandøren kan ikke lukke. Så jeg spørger Frida: Hvem skal reparere den? Frida åbner lejekontrakten. Den er fra 1974, og den er svær.</p><p><a href="#film-2-364">6:04</a> Én paragraf siger lejeren. En anden siger udlejeren. Frida er ikke sikker. Og når hun ikke er sikker, gætter hun ikke. Hun spørger en ekspert udefra. Vera. Vera er en af de mest avancerede AI-modeller i verden. Lige nu kommer hun fra et af de tre førende AI-firmaer. Hun er genial. Men hun arbejder uden for vores hus. Så hun må se problemet, men aldrig de personlige data. Derfor tager Frida først de personlige data ud.</p><p><a href="#film-2-399">6:39</a> Navnet bliver til: Person 1. Adressen bliver til: Adresse 1. I vores branche er en adresse lige så god som et navn. Telefonnummeret. Bankkontoen. Det hele. Listen over, hvem der er hvem, bliver i huset. Vera får den aldrig. Og hvis Frida overser noget? Så er der et tjek mere. Ved lugen står en vagt. Han gør kun én ting: Han leder efter personlige data, som Frida har overset.</p><p><a href="#film-2-428">7:08</a> Finder han nogen, forbliver lugen lukket. Den her side er ren. Så den bliver sendt ud. Vera læser hele lejekontrakten, og hun svarer. Paragraf 14 handler om lejligheden indvendigt. Paragraf 22 handler om yderdørene. En altandør er en yderdør. Så det er udlejeren. Så vi betaler. Vent. Frida er ikke færdig. Hun har også slået selve døren op.</p><p><a href="#film-2-458">7:38</a> Heldigvis er der stadig garanti på døren. Her er dokumentet, der beviser det. Så tømreren, der satte den i, skal reparere den. Og vi betaler ingenting. Og hvad ved Vera så nu? At nogen et sted har en meget gammel lejekontrakt.</p><p><a href="#film-2-479">7:59</a> Og indbrudstyve? De kommer. De prøver ved alle huse. Vores dør har to låse. En adgangskode og en kode på din telefon. Og indenfor ligger en gæstebog. Alle, der kommer ind, står i den. Og alle, der har prøvet. Ham her prøvede klokken 3.12. Han kom ikke ind. Og nogen blev ringet op. Og dem, der har bygget det?</p><p><a href="#film-2-504">8:24</a> Håndværkere beholder altid en nøgle. Ikke de her. De har givet den tilbage. Hvis noget går i stykker, ringer de på. Vi åbner, de reparerer, vi lukker. Og det står i bogen. Og hvis vi ikke vil have dem mere? Så går de. Og huset bliver. Det er vores.</p><p><a href="#film-2-524">8:44</a> Så hvor havner vores data? De bliver hjemme. Og når noget skal ud, ved du hvad, hvorhen og hvorfor. Hmmm. Og hvis hun tager fejl?</p><p><a href="#film-2-547">9:07</a> Lavet med AI. Alle personer, navne og sager er opdigtede.</p></div></details>
+  </div></section>
+<section class="film f3" id="film-3"><div class="wrap">
+    <div class="intro"><h2>Og hvis hun tager fejl?</h2><p>Det gør hun en gang imellem. Det afgørende er, hvad der så sker. Chefen prøver hende selv af.</p></div>
+    <div class="player" data-film="3">
+      <video controls playsinline preload="none" poster="/films/3.jpg" aria-label="Og hvis hun tager fejl?"><source src="/films/film3-720.mp4" type="video/mp4" media="(max-width:800px)"><source src="/films/film3-1080.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="/films/film3-en.vtt"><track kind="subtitles" srclang="de" label="Deutsch" src="/films/film3-de.vtt"><track kind="subtitles" srclang="da" label="Dansk" src="/films/film3-da.vtt" default></video>
+      <a class="start" href="#film-3-0"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="lbl">Afspil film · 4½ min.</span></a>
+      <div class="end" hidden><a class="btn" href="#film-4-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Næste film: Og hvad får vi ud af det?</span></a><a class="quiet" href="#film-3-0">Se den igen</a></div>
+    </div>
+    <ol class="claims" aria-label="Vis mig det i filmen"><li><a href="#film-3-93" data-t="93"><span>Hun lyder lige så sikker, når hun tager fejl. Det er det farlige.</span><time title="Vis mig det i filmen">1:33</time></a></li><li><a href="#film-3-100" data-t="100"><span>Derfor skal hun vise den præcise sætning bag alt, hvad hun siger.</span><time title="Vis mig det i filmen">1:40</time></a></li><li><a href="#film-3-107" data-t="107"><span>Et program, der ikke kan tænke, kun sammenligne, leder efter sætningen i originalen. Ord for ord.</span><time title="Vis mig det i filmen">1:47</time></a></li><li><a href="#film-3-126" data-t="126"><span>Ikke fundet? Så ryger udkastet tilbage. Du får det aldrig at se.</span><time title="Vis mig det i filmen">2:06</time></a></li><li><a href="#film-3-162" data-t="162"><span>Går det galt to gange, siger hun: Jeg ved det ikke, kig i originalen.</span><time title="Vis mig det i filmen">2:42</time></a></li><li><a href="#film-3-192" data-t="192"><span>Også en rigtig sætning kan misforstås. Derfor er det et menneske, der læser siden og beslutter.</span><time title="Vis mig det i filmen">3:12</time></a></li></ol>
+    <details class="script"><summary>Læs filmen som tekst</summary><div><p><a href="#film-3-1">0:01</a> Og hvis hun tager fejl? Det gør hun. En gang imellem. Det siger du meget roligt. Vil du prøve det? Stil en fælde for hende. Med fornøjelse. Det er kopier af lejekontrakterne for én gade. Seksogtredive styk. Der står det samme i dem alle.</p><p><a href="#film-3-21">0:21</a> Paragraf 9: Lejeren rydder sne. Undtagen i den her. Her har jeg taget paragraf 9 ud. Nu går den fra 8 direkte til 10. Det er lumsk. Tak. Frida? Vinteren kommer. Jeg vil minde alle 36 lejere om at rydde sne.</p><p><a href="#film-3-40">0:40</a> Kan jeg gøre det? Ikke dem alle. I 35 lejekontrakter står det, i paragraf 9. I nummer 17 står der intet om sne. Hmmm. Hun er god. Det er hun. Men først tog hun fejl. Fejl? Hvornår? For lidt siden. Du så det bare aldrig.</p><p><a href="#film-3-68">1:08</a> Det her var hendes første udkast. “Ja, send den til alle 36. Paragraf 9.” Men nummer 17 har ingen paragraf 9. Netop. Og derfor fik ingen nogensinde det udkast.</p><p><a href="#film-3-85">1:25</a> 35 gange havde hun læst den samme sætning. Så hun satte den også ind ved nummer 17. Det gør mennesker også. Ja. Men hun lyder lige så sikker, når hun tager fejl. Det er det farlige. Så hun skal vise den præcise sætning for alt, hvad hun siger. Her én fra hver lejekontrakt. Og et simpelt program leder efter hver af dem i den originale tekst. Ord for ord. Endnu en AI?</p><p><a href="#film-3-115">1:55</a> Nej. Det kan ikke tænke. Det kan kun sammenligne. Derfor løber fantasien aldrig af med det. 35 fundet. Nummer 17: ikke fundet. Så udkastet ryger tilbage til Frida. Så hun læser igen. Denne gang kun nummer 17, linje for linje. Paragraf 8. Paragraf 10. Der er ingen paragraf 9 i den her lejekontrakt. Kontrolprogrammet tjekker igen. Denne gang finder det hver sætning, hun citerer.</p><p><a href="#film-3-148">2:28</a> Så det her svar bliver sendt. Og det er det, du fik. Med rigtige lejekontrakter var det blevet et forkert brev. Og hvis nogen glider foran nummer 17, er det vores problem.</p><p><a href="#film-3-162">2:42</a> Og hvis andet udkast også er forkert? Så siger jeg: Det ved jeg ikke. Se venligst i originalen. Og det gør jeg. Og hvis der er noget, hun ikke kan læse? Jeg kan ikke læse det her tal. 3 eller 8? Se venligst i originalen. Og hvis et dokument mangler? Jeg har ledt i alle seks huse. Jeg fandt det ikke. Det betyder ikke, at det ikke findes.</p><p><a href="#film-3-192">3:12</a> Og hvis sætningen er rigtig, men hun forstår den forkert? Det er det gode spørgsmål. Det fanger intet program. Derfor er jeg her. Hun lægger siden foran mig. Jeg læser den, og jeg beslutter. Frida kan ikke sende noget. Ikke skrive under. Hun kan ikke love nogen noget. Og hvis du tager fejl? Jeg har altid læst originalen, før jeg beslutter. Det bliver ved.</p><p><a href="#film-3-222">3:42</a> Hvad ændrer sig så? Det at lede. I dag går jeg fra hus til hus, til jeg har den rigtige side. Med Frida er den rigtige side her med det samme. Så hvem rydder sne ved nummer 17? Det gør du. Mig? Det står ikke i hans lejekontrakt. Så det er din opgave. Hele vinteren? Hele vinteren. Vent. Den paragraf tog jeg selv ud.</p><p><a href="#film-3-253">4:13</a> I den rigtige lejekontrakt står den der stadig. Så du kan godt stille skovlen væk. Okay, hun bestod. Og hvad får vi ud af det?</p><p><a href="#film-3-270">4:30</a> Lavet med AI. Alle personer, navne og sager er opdigtede.</p></div></details>
+  </div></section>
+<section class="film f4" id="film-4"><div class="wrap">
+    <div class="intro"><h2>Og hvad får vi ud af det?</h2><p>Vi kunne finde på et tal for, hvor mange timer du sparer. Du ville ikke tro på det, og det ville du have ret i. Så vi tæller.</p></div>
+    <div class="player" data-film="4">
+      <video controls playsinline preload="none" poster="/films/4.jpg" aria-label="Og hvad får vi ud af det?"><source src="/films/film4-720.mp4" type="video/mp4" media="(max-width:800px)"><source src="/films/film4-1080.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="/films/film4-en.vtt"><track kind="subtitles" srclang="de" label="Deutsch" src="/films/film4-de.vtt"><track kind="subtitles" srclang="da" label="Dansk" src="/films/film4-da.vtt" default></video>
+      <a class="start" href="#film-4-0"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="lbl">Afspil film · 3½ min.</span></a>
+      <div class="end" hidden><a class="btn" href="#contact">Hvad skal en kollega finde for dig?</a><a class="quiet" href="#film-4-0">Se den igen</a></div>
+    </div>
+    <ol class="claims" aria-label="Vis mig det i filmen"><li><a href="#film-4-25" data-t="25"><span>I dag: seks steder at lede, et telefonopkald og en masse trapper.</span><time title="Vis mig det i filmen">0:25</time></a></li><li><a href="#film-4-58" data-t="58"><span>Med Frida: ét spørgsmål. Du tænker stadig selv, men trapperne slipper du for.</span><time title="Vis mig det i filmen">0:58</time></a></li><li><a href="#film-4-93" data-t="93"><span>En garanti, der dukker op i tide, er en reparation, du ikke skal betale.</span><time title="Vis mig det i filmen">1:33</time></a></li><li><a href="#film-4-122" data-t="122"><span>Vi tæller jeres timer før, og vi tæller dem bagefter.</span><time title="Vis mig det i filmen">2:02</time></a></li><li><a href="#film-4-135" data-t="135"><span>Er tallet dårligt, stopper vi. Biblioteket er stadig jeres.</span><time title="Vis mig det i filmen">2:15</time></a></li><li><a href="#film-4-152" data-t="152"><span>Og tiden går til mennesker.</span><time title="Vis mig det i filmen">2:32</time></a></li></ol>
+    <details class="script"><summary>Læs filmen som tekst</summary><div><p><a href="#film-4-0">0:00</a> Og hvad får vi ud af det? Hvilket svar vil du have? Det hurtige eller det ærlige? Det hurtige. Det sparer os tid. Hvor meget? Det ved jeg ikke. Ved du det ikke? Jeg kunne finde på et tal. Ville du tro på mig?</p><p><a href="#film-4-18">0:18</a> Nej. Godt. Så lad os tælle. En lejer skriver: Altandøren kan ikke lukke. Sådan foregår det i dag. Jeg kigger i mailen. I lejersystemet. I beskederne. Jeg spørger viceværtfirmaet. Og jeg venter, til de ringer tilbage. Så arkivet.</p><p><a href="#film-4-47">0:47</a> Så datarummet. Og der er det. Hvor mange trin var det? Seks huse, ét opkald og en masse trapper. Og nu den samme dør, med Frida. Jeg stiller ét spørgsmål. Der er stadig garanti på døren. Her er dokumentet, der beviser det. Jeg læser det, og jeg beslutter. Som altid. Så du skal stadig tænke. Men trapperne er væk.</p><p><a href="#film-4-76">1:16</a> Netop. Det er én dør. Hvor mange har vi på et år? Døre. Radiatorer. Nøgler. Vandregninger. Du skriver under på dem. Sig du det. For mange. Og den her dør koster os ingenting. Fordi garantien blev fundet i tide. Og når du er på ferie? I dag ringer du til mig på stranden. Det var én gang.</p><p><a href="#film-4-106">1:46</a> Tre gange. Med Frida spørger du hende. Og du får den samme side, som jeg ville få. Og hvad koster det? Penge at bygge det. Og penge hver måned. Ingen får det gratis. Hvordan ved jeg så, om det er det værd? Vi begynder i det små. Én gade. Vi tæller vores timer før, og vi tæller dem efter. Så har du et rigtigt tal.</p><p><a href="#film-4-135">2:15</a> Og hvis tallet er dårligt? Så stopper vi. Og biblioteket er stadig vores. Det er fair. Og hvad vil du bruge al den tid til?</p><p><a href="#film-4-152">2:32</a> Kom. Jeg viser dig det. Deroppefra kender jeg kun den her by fra dokumenter. Så du er Anna. Jeg kender dig kun fra breve. Og jeg kender kun dig fra din altandør. Kan den lukke nu?</p><p><a href="#film-4-176">2:56</a> Tømreren var her i morges. Kaffe? Vi har tid. Er det nummer 17? Paragraf 9. Så det er det, vi får ud af det. Det her. Og tallet, når vi har talt det op.</p><p><a href="#film-4-209">3:29</a> Lavet med AI. Alle personer, navne og sager er opdigtede.</p></div></details>
+  </div></section>
+
+<section class="begin" id="start"><div class="wrap">
+  <div class="intro"><h2>Begynd med én gade.</h2><p>Den første kontrakt er lille med vilje: en rigtig del af dine data, rigtige sager og en aftalt slutdato. Du beslutter ud fra det, der bliver fundet i dine egne data, ikke ud fra slides.</p></div>
+  <ol class="steps"><li><h3>Vælg</h3><p>Én gade, én kundegruppe, én produktlinje. Du siger på skrift, hvilke data der må læses. Resten bliver der ikke rørt ved.</p></li><li><h3>Tæl</h3><p>Dine folk skriver ned, hvor mange timer de bruger på at lede i dag. Så laver de det samme arbejde med Frida og skriver ned igen.</p></li><li><h3>Beslut</h3><p>Nu har du et rigtigt tal. Fortsæt, eller stop og behold det konverterede arkiv, registeret og ordlisten. De virker med enhver AI, du vælger senere.</p></li></ol>
+  <p class="links"><a class="more" href="/da/arkiv-konvertering/">Det har du efter første fase</a><a class="more" href="/da/spoergsmaal/">Pris, ansvar og andre spørgsmål</a></p>
 </div></section>
 
-<section class="pg rail-pg" data-sc-act="flow"><div class="wrap">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Bygget til at stole på.</h2>
-    <p class="lede">Syv løfter, der står i hver eneste kontrakt.</p>
-  </div>
-  <ul class="pol" data-sc-in data-sc-stagger="60">
-    <!-- The commitments come from commitments.json through build/front.py. -->
-    <li><span class="k">Beslutninger</span><span class="v">Mennesker</span><span class="e">Kollegaen lægger fakta på bordet. Det er et menneske, der beslutter.</span></li>
-    <li><span class="k">Skrivning i dine systemer</span><span class="v">Slået fra</span><span class="e">Bliver kun slået til, hvis du beder om det, og reglerne tillader det.</span></li>
-    <li><span class="k">Udsagn om personer</span><span class="v">Aldrig</span><span class="e">Sager om ting: bygninger, produkter, kontrakter, forløb. Ingen karakterer, ingen ranglister, ingen forudsigelser om mennesker.</span></li>
-    <li><span class="k">Behandling</span><span class="v">Europa</span><span class="e">Under en databehandleraftale. Der læses først, når du har sagt ja på skrift.</span></li>
-    <li><span class="k">Hvert citat</span><span class="v">Kontrolleret</span><span class="e">Holdt op mod kilden ord for ord, før det når dig. Passer det ikke, bliver det holdt tilbage, og du får det at vide.</span></li>
-    <li><span class="k">Arkivet</span><span class="v">Dit</span><span class="e">Konverteringen gør dine sager til et kontrolleret, adresserbart arkiv, der virker med enhver sprogmodel. Skilles vores veje, beholder du det hele.</span></li>
-    <li><span class="k">Første fase</span><span class="v">Kan stå alene</span><span class="e">Den gør dine sager til det kontrollerede, maskinlæsbare arkiv, som enhver AI de næste år får brug for alligevel. Lille kontrakt, dine rigtige sager, og efter hver fase kan du stoppe og beholde det, der er bygget.</span></li>
-  </ul>
+<section class="vows" id="commitments"><div class="wrap">
+  <h2>Syv løfter, der står i hver eneste kontrakt.</h2>
+  <dl><div><dt>Beslutninger<b>Mennesker</b></dt><dd>Kollegaen lægger fakta på bordet. Det er et menneske, der beslutter.</dd></div><div><dt>Skrivning i dine systemer<b>Slået fra</b></dt><dd>Bliver kun slået til, hvis du beder om det, og reglerne tillader det.</dd></div><div><dt>Udsagn om personer<b>Aldrig</b></dt><dd>Sager om ting: bygninger, produkter, kontrakter, forløb. Ingen karakterer, ingen ranglister, ingen forudsigelser om mennesker.</dd></div><div><dt>Behandling<b>Europa, én undtagelse</b></dt><dd>Under en databehandleraftale, og først når du har sagt ja på skrift. Undtagelsen: Et svært spørgsmål kan sendes til en ekspertmodel uden for Europa, med pladsholdere i stedet for navne, adresser og numre.</dd></div><div><dt>Hvert citat<b>Kontrolleret</b></dt><dd>Holdt op mod kilden ord for ord, før det når dig. Passer det ikke, bliver det holdt tilbage, og du får det at vide.</dd></div><div><dt>Arkivet<b>Dit</b></dt><dd>Konverteringen gør dine sager til et kontrolleret, adresserbart arkiv, der virker med enhver sprogmodel. Skilles vores veje, beholder du det hele.</dd></div><div><dt>Første fase<b>Kan stå alene</b></dt><dd>Den gør dine sager til det kontrollerede, maskinlæsbare arkiv, som enhver AI de næste år får brug for alligevel. Lille kontrakt, dine rigtige sager, og efter hver fase kan du stoppe og beholde det, der er bygget.</dd></div></dl>
 </div></section>
 
-<section class="pg rail-pg" data-sc-act="flow"><div class="wrap">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Det arbejder vi på lige nu.</h2>
-    <p class="lede">Rigtigt arbejde, som det faktisk står til.</p>
-  </div>
-  <ul class="team" data-sc-in data-sc-stagger="70">
-    <li><span class="nm">Frida</span><span class="wh">En dokumentkollega til alle, der forvalter aktiver og alt papiret omkring dem: kontrakter, referater, korrespondance, fakturaer. Beviset kommer med den første kontrakt, på rigtige sager.</span><span class="st prep">Under forberedelse</span></li>
-    <li><span class="nm">Vera</span><span class="wh">Fridas supervisor. Ser hver nat, hvordan arbejdet gik, aldrig et dokument, aldrig et navn, og gør Frida bedre, før det bliver morgen. Den rolle kommer til at stå bag hver eneste kollega, vi leverer.</span><span class="st prep">Under forberedelse</span></li>
-    <li><span class="nm">Pia</span><span class="wh">En katalogkollega til webshops, der lever af leverandørdata. Hver dag læser hun leverandørens feed, holder shoppens varer opdateret efter det og melder tilbage, hvad der har ændret sig, og hvad hun ikke kunne afklare. Kører hver dag i en webshop, vi selv ejer.</span><span class="st">Live, hver dag</span></li>
-    <li><span class="nm">Næste</span><span class="wh">En kollega, der arbejder på et kundeemnes egen sag inden for få dage, så beslutningen bygger på resultater og ikke på slides. Og Pia til andre shops end vores egen.</span><span class="st prep">Vi tester på os selv</span></li>
-  </ul>
+<section class="team" id="colleagues"><div class="wrap">
+  <h2>Hvem der arbejder her, og hvor langt de er.</h2>
+  <ul><li><h3>Frida</h3><p>Dokumentkollega til alle, der forvalter aktiver og alle de data, der følger med, fra mails til scannede kontrakter. Beviset kommer med den første kontrakt, på rigtige sager.</p><span class="st">Under forberedelse</span></li><li><h3>Vera</h3><p>Eksperten udefra. Når to klausuler ser ud til at modsige hinanden, spørger Frida hende. Vera læser teksten med pladsholdere i stedet for navne og svarer.</p><span class="st">Under forberedelse</span></li><li class=live><h3>Pia</h3><p>Katalogkollega til webshops, der lever af leverandørdata. Hun læser leverandørens feed hver dag, holder varerne opdateret og melder tilbage, hvad hun ikke kunne afklare. <a href="/prices/" hreflang="en">Priser på drift af webshop (på engelsk)</a></p><span class="st">Live, hver dag, i vores egen shop</span></li><li><h3>Næste</h3><p>En kollega, der arbejder på din egen sag inden for få dage, så det er resultater, der afgør det. Og Pia til andre shops end vores egen.</p><span class="st">Vi tester på os selv</span></li></ul>
 </div></section>
 
-<section class="pg rail-pg" data-sc-act="flow"><div class="wrap">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Her hører det hjemme.</h2>
-    <p class="lede">I enhver virksomhed, hvor viden ligger i sager, ingen når at læse. Dokumenterne er forskellige, mekanismen er den samme.</p>
-    <p class="lede">Og uanset hvad du beslutter om en kollega: Efter første fase har du sager, en maskine kan læse. Det arbejde skal alle virksomheder igennem før eller siden.</p>
-  </div>
-  <ul class="sectors" data-sc-in data-sc-stagger="50">
-    <li><span class="sn">Ejendomsadministration og asset management</span><span class="sd">lejekontrakter, ind- og fraflytningsrapporter, tilsynsrapporter, korrespondance med lejere</span></li>
-    <li><span class="sn">Advokat- og revisionsvirksomheder</span><span class="sd">klientsager, indberetninger, aftalebreve, årevis af korrespondance</span></li>
-    <li><span class="sn">Forsikring</span><span class="sd">policer, skadesager, sagkyndige erklæringer, tillæg</span></li>
-    <li><span class="sn">Handel og engros</span><span class="sd">leverandørkontrakter, prislister, ordrebekræftelser, fakturaer</span></li>
-    <li><span class="sn">Rådgivende ingeniører og byggeri</span><span class="sd">styklister, tegninger, byggemødereferater, ændringsordrer</span></li>
-    <li><span class="sn">Bureauer og studier</span><span class="sd">briefs, tilbud, godkendelser, ændringsønsker</span></li>
-  </ul>
+<section class="fits" id="fits"><div class="wrap">
+  <h2>Overalt, hvor svaret ligger i data, ingen når at læse.</h2>
+  <ul><li><a href="/da/for/ejendomsadministration/"><h3>Ejendomsadministration og asset management</h3><p>lejekontrakter, ind- og fraflytningsrapporter, tilsynsrapporter</p></a></li><li><a href="/da/for/advokater-og-revisorer/"><h3>Advokat- og revisionsvirksomheder</h3><p>klientsager, indberetninger, årevis af korrespondance</p></a></li><li><div><h3>Forsikring</h3><p>policer, skadesager, sagkyndige erklæringer</p></div></li><li><div><h3>Handel og engros</h3><p>leverandørkontrakter, prislister, fakturaer</p></div></li><li><div><h3>Rådgivende ingeniører og byggeri</h3><p>tegninger, byggemødereferater, ændringsordrer</p></div></li><li><div><h3>Bureauer og studier</h3><p>briefs, tilbud, godkendelser</p></div></li></ul>
 </div></section>
 
-<section class="pg who" data-sc-act="flow"><div class="wrap two">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Ét selskab, to navne.</h2>
-    <p class="lede">Bag Neural Logic står Thomas Möller, stifter og direktør i Axon Trade ApS i København. Vi arbejder på dansk, tysk og engelsk. Og vi vil hellere vise dig en kollega, der arbejder på din egen sag, end en slide om det.</p>
-    <form class="write" action="mailto:info@neurallogic.dk" method="get" enctype="text/plain">
-      <label for="msg">Skriv til os</label>
-      <div class="field"><input id="msg" name="subject" type="text" placeholder="Hvad skal en kollega finde for dig?" autocomplete="off"><button type="submit">Send</button></div>
-      <small>Åbner dit mailprogram med en besked til info@neurallogic.dk; linjen ovenfor bliver emnet. Her gemmes ingenting.</small>
-    </form>
-  </div>
-  <div class="facts" data-sc-in data-sc-stagger="50">
-    <div><b>Selskab</b><span>Axon Trade ApS</span></div>
-    <div><b>CVR-nummer</b><span>CVR 45 92 07 63</span></div>
-    <div><b>Adresse</b><span>Njalsgade 21F, 2.<br>2300 København S · Danmark</span></div>
-    <div><b>Kontakt</b><span><a href="mailto:info@neurallogic.dk">info@neurallogic.dk</a></span></div>
-    <div><b>Registreret</b><span>Erhvervsstyrelsen · stiftet 18. september 2025</span></div>
-    <div><b>Brand</b><span>Neural Logic er et brand under Axon Trade ApS. Kontrakter, fakturaer og databehandleraftalen står i selskabets navn.</span></div>
-  </div>
+<section class="contact" id="contact"><div class="wrap">
+  <div class="card"><h2>Hvad skal en kollega finde for dig?</h2><p>Fortæl os, hvilke data du har, og hvad du gerne vil have svar på. Thomas Möller, der har stiftet Neural Logic, læser det og skriver tilbage. På dansk, tysk eller engelsk.</p>
+  <form action="mailto:info@neurallogic.dk" method="get"><label for="q">Dit spørgsmål</label>
+    <div><input id="q" name="subject" type="text" autocomplete="off" placeholder="Alt, hvad vi har om …"><button class="btn" type="submit">Skriv mailen</button></div>
+    <small>Åbner dit mailprogram med en besked til info@neurallogic.dk. Her gemmes ingenting.</small></form></div>
 </div></section>
-
 </main>
-
-<footer class="foot"><div class="wrap"><span><a href="/da/saadan-virker-det/">Sådan virker det</a> · <a href="/da/arkiv-konvertering/">Gør jeres arkiv maskinlæsbart</a> · <a href="/da/spoergsmaal/">Spørgsmål og svar</a> · <a href="/da/for/ejendomsadministration/">Til ejendomsadministration og asset management</a> · <a href="/da/for/advokater-og-revisorer/">Til advokat- og revisionsvirksomheder</a></span></div><div class="wrap"><span>© Axon Trade ApS · Neural Logic</span><span>København · info@neurallogic.dk</span></div></footer>
-
-<script src="/scrollcraft.js" onerror="document.documentElement.classList.add('sc-off')"></script>
-<script>
-if (window.ScrollCraft) { document.documentElement.classList.remove('sc-off'); ScrollCraft.mount(document.body); }
-else document.documentElement.classList.add('sc-off');
-if (window.ScrollCraft)
-(function () {
-  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var act = document.getElementById('work'), stage = document.getElementById('stage'), reader = document.getElementById('reader');
-  var q = document.getElementById('qtext'), clock = document.getElementById('clock'), status = document.getElementById('status'), cue = document.getElementById('cue');
-  var scanned = document.getElementById('scanned'), regcount = document.getElementById('regcount'), reglist = document.getElementById('reglist');
-  var srcs = Array.prototype.slice.call(document.querySelectorAll('#src li'));
-  var rows = Array.prototype.slice.call(document.querySelectorAll('.doc'));
-  var layers = {}; Array.prototype.forEach.call(reader.querySelectorAll('.rd-layer'), function (l) { layers[l.dataset.layer] = l; });
-  var lines = {}; Array.prototype.forEach.call(document.querySelectorAll('.narr .line'), function (l) { lines[l.dataset.line] = l; });
-  var QUERY = 'Alt, hvad vi har om leverandørkontrakten med Nordvik Components.';
-  var fmt = function (n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }; /* 16.863: the reader is Danish or German (Lead, 2026-09-04) */
-  var clamp = function (x, a, b) { return x < a ? a : x > b ? b : x; };
-  var ease = function (t) { return 1 - Math.pow(1 - t, 3); };
-  var smooth = function (t) { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); };
-
-  /* The register in the rail is the same 27 documents as the file, one line each, read from the file's own markup. */
-  rows.forEach(function (r) {
-    if (r.classList.contains('nf')) return;
-    var li = document.createElement('li');
-    li.innerHTML = '<span class="d">' + r.querySelector('.d').textContent + '</span><span>' + r.querySelector('.t').textContent + ' <span class="s">· ' + r.querySelector('.src b').textContent + '</span></span>';
-    reglist.appendChild(li);
-  });
-  var regs = Array.prototype.slice.call(reglist.children);
-
-  /* The rain (Lead, 2026-09-04): nothing in the idle pane. It starts the moment the question is complete, falls as fast
-     as the hand scrolls and hangs when the hand stops, lasts exactly as long as the counting, and fades on its own clock
-     from the moment the counter reaches 16.863. Streams respawn at the top: it never runs dry. */
-  var canvas = document.getElementById('rain'), ctx = canvas.getContext('2d'), cols = [], rainA = 0, lastA = -1, cleared = true, lastY = scrollY, tail = 0;
-  var GLYPHS = '0123456789§.,:;/-ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzæøå€';
-  function sizeRain() {
-    var r = canvas.parentElement.getBoundingClientRect(); canvas.width = Math.max(1, Math.round(r.width)); canvas.height = Math.max(1, Math.round(Math.min(r.height, innerHeight)));
-    cols = []; var n = Math.floor(canvas.width / 20);
-    for (var i = 0; i < n; i++) cols.push({ x: 10 + i * 20, y: Math.random() * canvas.height, v: 0.6 + Math.random() * 0.8, len: 8 + Math.floor(Math.random() * 10), seed: Math.floor(Math.random() * 997) });
-    lastA = -1;
-  }
-  function drawRain() {
-    var dy = scrollY - lastY; lastY = scrollY;
-    var step = Math.abs(dy) * 1.15 + tail; tail = Math.abs(dy) * 0.35 + tail * 0.86; if (tail < 0.05) tail = 0;
-    var moving = step > 0.2;
-    if (rainA <= 0.005) { if (!cleared) { ctx.clearRect(0, 0, canvas.width, canvas.height); cleared = true; } lastA = rainA; return; }
-    if (!moving && rainA === lastA) return; /* the hand is still: the rain hangs where it is */
-    lastA = rainA; cleared = false;
-    var H = canvas.height; ctx.clearRect(0, 0, canvas.width, H); ctx.font = '13px ui-monospace, Menlo, monospace'; ctx.textAlign = 'center';
-    for (var i = 0; i < cols.length; i++) {
-      var c = cols[i]; if (moving) c.y += step * c.v;
-      if (c.y - c.len * 16 > H) { c.y = -Math.random() * 300; c.v = 0.6 + Math.random() * 0.8; }
-      var row = Math.floor(c.y / 16);
-      for (var k = 0; k < c.len; k++) {
-        var yy = c.y - k * 16; if (yy < -16 || yy > H + 16) continue;
-        var a = (k === 0 ? 0.55 : 0.28 * (1 - k / c.len)) * rainA;
-        ctx.fillStyle = 'rgba(150,223,201,' + a.toFixed(3) + ')';
-        ctx.fillText(GLYPHS[(i * 7 + k * 3 + c.seed + row) % GLYPHS.length], c.x, yy); /* the glyphs turn over as the column advances, not with the clock */
-      }
-    }
-  }
-
-  var lastState = '', lastQ = -1, lastReg = -1, moved = false, open = false, pinTravel = 1, landed = 0, landAt = 0;
-  var spanVh = (parseFloat(act.getAttribute('data-sc-span')) || 2.8) * 100;
-  function setState(name) { for (var k in layers) layers[k].classList.toggle('is-on', k === name); for (var k2 in lines) lines[k2].classList.toggle('on', k2 === name); reader.dataset.state = name; }
-  function on(list, n) { list.forEach(function (el, i) { el.classList.toggle('on', i < n); }); }
-  addEventListener('scroll', function () { if (!moved && scrollY > 8) { moved = true; stage.classList.remove('idle-live'); } }, { passive: true });
-
-  /* The pinned act holds idle and search. The file is the release: the stage opens to the file's full height and the page
-     scrolls on through it. The act grows by exactly the stage's extra height, so the pin lets go at the same scroll
-     position as before and nothing jumps. Closing (the reader scrolls back up) hands the height back to the engine's span. */
-  function setOpen(o) {
-    if (o === open) return; open = o; stage.classList.toggle('open', o);
-    act.style.height = o ? (pinTravel + stage.offsetHeight) + 'px' : spanVh + 'vh';
-  }
-  addEventListener('resize', function () { sizeRain(); pinTravel = Math.max(1, act.offsetHeight - innerHeight); if (open) act.style.height = (pinTravel + stage.offsetHeight) + 'px'; }, { passive: true });
-
-  /* Timeline of the pinned act: idle (the question types itself, from the first pixel of scroll) 0..0.36, search (the
-     counting; the rain) 0.36..0.93, file (the landing, then the release) 0.93..1. No dead scroll anywhere in it. */
-  function frame(t) {
-    var vh = innerHeight, r = act.getBoundingClientRect();
-    if (!open) pinTravel = Math.max(1, act.offsetHeight - vh);
-    var p = clamp(-r.top / pinTravel, 0, 1), st, lp, elapsed = 0;
-    if (p < 0.36) { st = 'idle'; lp = p / 0.36; } else if (p < 0.93) { st = 'search'; lp = (p - 0.36) / 0.57; } else { st = 'file'; lp = (p - 0.93) / 0.07; }
-    if (st !== lastState) { setState(st); lastState = st; }
-    setOpen(st === 'file');
-    if (open && Math.abs(act.offsetHeight - (pinTravel + stage.offsetHeight)) > 2) act.style.height = (pinTravel + stage.offsetHeight) + 'px';
-    if (st === 'idle') {
-      var n = Math.floor(clamp(lp / 0.97, 0, 1) * QUERY.length); if (n !== lastQ) { q.textContent = QUERY.slice(0, n); lastQ = n; }
-      status.textContent = !moved ? 'Klar. Scroll, så går vi i gang.' : n < QUERY.length ? 'Skriver spørgsmålet…' : 'Ready.';
-      /* the cue fades at the speed of the hand: gone within the first third of the idle span, back if the reader returns to the top */
-      if (moved) cue.style.opacity = (1 - clamp(lp / 0.4, 0, 1)).toFixed(2);
-      srcs.forEach(function (li) { li.style.setProperty('--f', 0); li.querySelector('.n').textContent = fmt(+li.dataset.total); });
-      scanned.textContent = '0'; on(regs, 0); regcount.textContent = '';
-    } else if (st === 'search') {
-      if (lastQ !== QUERY.length) { q.textContent = QUERY; lastQ = QUERY.length; }
-      var read = 0; srcs.forEach(function (li, k) { var tot = +li.dataset.total, f = ease(clamp((lp - k * 0.19) / 0.35, 0, 1)); li.style.setProperty('--f', f.toFixed(3)); li.querySelector('.n').textContent = fmt(tot * f) + ' / ' + fmt(tot); read += tot * f; });
-      scanned.textContent = fmt(read);
-      var nr = Math.floor(smooth((lp - 0.03) / 0.85) * regs.length); if (nr !== lastReg) { on(regs, nr); lastReg = nr; } regcount.textContent = nr ? nr + ' of 27' : '';
-      status.textContent = lp < 0.22 ? 'Læser datarummet…' : lp < 0.42 ? 'Læser mailarkivet…' : lp < 0.61 ? 'Læser bogføringseksporten…' : lp < 0.8 ? 'Læser fællesdrevet…' : lp < 0.92 ? '27 dokumenter hører til sagen.' : 'Sorterer 27 dokumenter efter dato.';
-      elapsed = 0.3 + lp * 3.3;
-    } else {
-      if (lastReg !== regs.length) { on(regs, regs.length); lastReg = regs.length; } regcount.textContent = '27';
-      srcs.forEach(function (li) { li.style.setProperty('--f', 1); li.querySelector('.n').textContent = fmt(+li.dataset.total); });
-      /* the file lands as one cascade on its own clock: a row every 45 ms, each as soon as it is in view. Rows below the fold land when the page brings them up. */
-      var lim = vh * 0.96;
-      while (landed < rows.length && t - landAt >= 45 && rows[landed].getBoundingClientRect().top < lim) { rows[landed].classList.add('on'); landed++; landAt = t; }
-      elapsed = 3.6 + 0.6 * landed / rows.length;
-      status.textContent = landed < rows.length ? 'Bygger sagen op kronologisk…' : 'Færdig. 5 afgørende dokumenter, 1 ikke fundet.';
-    }
-    if (st !== 'file' && landed) { rows.forEach(function (el) { el.classList.remove('on'); }); landed = 0; }
-    clock.textContent = elapsed.toFixed(1) + ' s';
-    reader.setAttribute('data-sc-verify-state', [st, q.textContent.length, scanned.textContent, regcount.textContent, landed, clock.textContent, status.textContent].join('|'));
-    if (st === 'file' && landed === rows.length) reader.setAttribute('data-sc-verify-hold', 'true'); else reader.removeAttribute('data-sc-verify-hold');
-    /* rain only while reading: in quickly once the question stands, full through the counting, and OFF the moment the
-       counter reaches 16.863 (lp 0.92). The fade-out runs on its own clock (~0.4 s), not on the scroll: a reader who
-       stops exactly at 16.863 must see the rain go, and a scroll-driven fade could never finish for them. */
-    var target = st === 'search' && lp < 0.92 ? smooth(lp / 0.08) : 0;
-    rainA += (target - rainA) * 0.14; if (Math.abs(target - rainA) < 0.004) rainA = target;
-    if (!reduced) drawRain(); else rainA = 0;
-    requestAnimationFrame(frame);
-  }
-  sizeRain();
-  requestAnimationFrame(frame);
-})();
-</script>
+<footer class="foot"><div class="wrap">
+  <div><a class="mark" href="/da/"><svg class="bird" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8l10 6-3 5z" fill="#C98F22"/><path d="M13 14L29 5 19 18z" fill="#F7D680"/><path d="M13 14l6 4 2 8-8-5-5 2 2-4z" fill="#F0B840"/></svg>Neural Logic</a><p>Neural Logic er et brand under Axon Trade ApS. Kontrakter, fakturaer og databehandleraftalen står i selskabets navn.</p></div>
+  <ul><li><a href="/da/saadan-virker-det/">Sådan virker det</a></li><li><a href="/da/arkiv-konvertering/">Arkivkonvertering</a></li><li><a href="/da/spoergsmaal/">Spørgsmål</a></li></ul>
+  <ul><li><a href="/da/for/ejendomsadministration/">Ejendomsadministration</a></li><li><a href="/da/for/advokater-og-revisorer/">Advokater og revisorer</a></li><li><a href="/prices/">Priser på drift af webshop (EN)</a></li></ul>
+  <address>Axon Trade ApS<br>Njalsgade 21F, 2.<br>2300 København S · Danmark<br>CVR 45 92 07 63<br>Stiftet 18. september 2025<br><a href="mailto:info@neurallogic.dk">info@neurallogic.dk</a></address>
+</div></footer>
+<script src="/assets/front.js?v=2aa1acb1" defer></script>
 <!-- Visitor counter, our own and cookieless: sends the page path, the referring site and the browser
      language to our own brain. No cookie, no identifier, no IP address stored; nothing personal, so the
      page needs no consent banner. Source: Supabase edge function web-hit. -->

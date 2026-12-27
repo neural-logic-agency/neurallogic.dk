@@ -1,0 +1,569 @@
+WEBVTT
+
+00:00:00.810 --> 00:00:02.248
+Anna? That's brilliant.
+
+00:00:02.330 --> 00:00:04.018
+But where does our data go?
+
+00:00:06.390 --> 00:00:08.170
+You know houses, don't you?
+
+00:00:08.250 --> 00:00:10.410
+I've done nothing else for thirty years.
+
+00:00:10.490 --> 00:00:12.850
+Good. Then I'll build you one.
+
+00:00:15.070 --> 00:00:17.590
+Here. Look.
+
+00:00:20.950 --> 00:00:22.950
+These six houses, you know.
+
+00:00:23.130 --> 00:00:24.130
+Our mail.
+
+00:00:24.210 --> 00:00:25.570
+The tenant system.
+
+00:00:25.690 --> 00:00:26.830
+Our messages.
+
+00:00:26.910 --> 00:00:29.619
+The caretaker's system,
+with all the inspections.
+
+00:00:29.699 --> 00:00:32.490
+That one belongs to another company.
+
+00:00:32.650 --> 00:00:37.130
+The data room, with the digital files
+from the time when the homes were built.
+
+00:00:37.210 --> 00:00:41.470
+And the archive.
+Real paper, in real binders.
+
+00:00:42.830 --> 00:00:44.730
+Now take one balcony door.
+
+00:00:45.110 --> 00:00:47.490
+The mail knows that it doesn't close.
+
+00:00:47.570 --> 00:00:49.930
+The tenant system knows who lives there.
+
+00:00:50.010 --> 00:00:52.550
+The caretaker knows
+when it was last checked.
+
+00:00:52.630 --> 00:00:54.710
+The data room knows who fitted it.
+
+00:00:54.790 --> 00:00:57.470
+And the old lease lies in the archive.
+
+00:00:57.950 --> 00:00:59.750
+And who puts all that together?
+
+00:00:59.830 --> 00:01:04.210
+Me. I run from house to house.
+Every single time.
+
+00:01:06.450 --> 00:01:09.890
+So I'm building one more house.
+Right next to them.
+
+00:01:10.270 --> 00:01:11.930
+And everything moves in there?
+
+00:01:12.010 --> 00:01:14.590
+No. The originals stay where they are.
+
+00:01:14.670 --> 00:01:16.210
+Nothing moves out.
+
+00:01:16.730 --> 00:01:18.376
+This house belongs to us.
+
+00:01:18.456 --> 00:01:21.483
+It doesn't keep our
+papers or the original files.
+
+00:01:21.563 --> 00:01:25.070
+It knows what they say,
+and where they are.
+
+00:01:27.070 --> 00:01:29.010
+Let's start on the ground floor.
+
+00:01:29.090 --> 00:01:31.928
+Here, a simple program
+looks at every document,
+
+00:01:32.008 --> 00:01:35.690
+where it lies,
+and writes down what it says.
+
+00:01:36.030 --> 00:01:38.385
+With most documents, that's easy.
+
+00:01:38.465 --> 00:01:41.795
+Word files. Excel sheets.
+Emails. Normal PDFs.
+
+00:01:41.875 --> 00:01:44.710
+The text is already inside.
+
+00:01:45.050 --> 00:01:46.730
+No AI is needed for that.
+
+00:01:46.810 --> 00:01:49.130
+And nothing leaves our houses.
+
+00:01:50.590 --> 00:01:53.184
+What comes out is a plain text file.
+
+00:01:53.264 --> 00:01:55.150
+It's called an MD file.
+
+00:01:55.430 --> 00:01:58.699
+No logo, no columns, no page numbers.
+
+00:01:58.937 --> 00:02:01.190
+Just the words, in the right order.
+
+00:02:01.590 --> 00:02:03.153
+Why not give her the PDF?
+
+00:02:03.450 --> 00:02:05.430
+A PDF is made for the eye.
+
+00:02:05.730 --> 00:02:07.810
+This one is made for a machine.
+
+00:02:07.890 --> 00:02:09.436
+She reads it faster.
+
+00:02:09.860 --> 00:02:12.210
+And there is less that can go wrong.
+
+00:02:13.690 --> 00:02:15.630
+And they're not only for Frida.
+
+00:02:15.910 --> 00:02:20.290
+Whatever AI we use in five years,
+these files are ready for it.
+
+00:02:20.450 --> 00:02:23.250
+That's a side product. But a valuable one.
+
+00:02:24.810 --> 00:02:27.160
+But some documents are only pictures.
+
+00:02:27.240 --> 00:02:31.690
+A scan from the archive.
+A photo of a receipt.
+
+00:02:31.950 --> 00:02:33.390
+You and I can read it.
+
+00:02:33.530 --> 00:02:35.950
+For a computer, it's only dots.
+
+00:02:36.290 --> 00:02:39.210
+So somebody has to turn
+the picture into text.
+
+00:02:39.650 --> 00:02:43.150
+And for that, a copy of the page
+has to leave our house.
+
+00:02:43.370 --> 00:02:45.250
+Stop. It leaves the house?
+
+00:02:45.770 --> 00:02:49.310
+Yes. So let's go with it,
+and see what happens.
+
+00:02:51.170 --> 00:02:54.530
+The copy travels encrypted,
+through a closed line.
+
+00:02:55.710 --> 00:02:57.481
+And this is where it goes.
+
+00:02:57.561 --> 00:03:00.430
+The reader comes from a French AI company.
+
+00:03:01.890 --> 00:03:03.010
+Why this one?
+
+00:03:03.890 --> 00:03:04.990
+Two reasons.
+
+00:03:05.230 --> 00:03:10.490
+It's European. So it lives under
+the same data protection law as we do.
+
+00:03:10.770 --> 00:03:13.130
+And it's good at exactly this.
+
+00:03:13.210 --> 00:03:16.050
+Turning difficult pages into clean text.
+
+00:03:17.450 --> 00:03:20.450
+Their own terms say
+what happens with our page.
+
+00:03:20.710 --> 00:03:23.335
+They read it, and they send back the text.
+
+00:03:23.590 --> 00:03:25.006
+Training is switched off.
+
+00:03:25.086 --> 00:03:27.730
+So they don't learn from it.
+
+00:03:28.170 --> 00:03:29.550
+And they keep a copy?
+
+00:03:30.030 --> 00:03:32.859
+For thirty days,
+to check that nobody misuses
+
+00:03:32.939 --> 00:03:35.590
+the service. Then it's deleted.
+
+00:03:37.850 --> 00:03:40.064
+And if our compliance officers say:
+
+00:03:40.302 --> 00:03:44.070
+not one page may leave?
+Or the shareholders?
+
+00:03:44.350 --> 00:03:46.990
+Then we put a reader into our own house.
+
+00:03:47.330 --> 00:03:49.767
+That's a bigger job, but it's possible.
+
+00:03:51.230 --> 00:03:54.670
+Now we have a text file.
+And it gets a thread.
+
+00:03:54.930 --> 00:03:56.805
+It leads back to the original.
+
+00:03:57.070 --> 00:04:00.450
+To the exact page, in the exact house.
+
+00:04:00.810 --> 00:04:02.374
+Then comes a last check.
+
+00:04:02.454 --> 00:04:05.461
+Is a page missing?
+Is a number hard to read?
+
+00:04:05.823 --> 00:04:08.650
+Then it's marked,
+and a person takes a look.
+
+00:04:08.950 --> 00:04:10.975
+Only the text file goes upstairs.
+
+00:04:11.055 --> 00:04:13.910
+The original never left the data room.
+
+00:04:15.770 --> 00:04:17.317
+This is our library.
+
+00:04:17.397 --> 00:04:19.830
+Only text files, no originals.
+
+00:04:19.990 --> 00:04:24.810
+It's a database, in a European data centre,
+with our name on the contract.
+
+00:04:25.050 --> 00:04:28.030
+It's sorted by house, by flat, by door.
+
+00:04:28.310 --> 00:04:33.379
+So when I ask about one balcony door,
+I see what all six houses know about it.
+
+00:04:33.459 --> 00:04:35.070
+For the first time.
+
+00:04:36.930 --> 00:04:39.810
+But now our tenants'
+names are up there as well.
+
+00:04:39.890 --> 00:04:43.373
+Yes. The text is just as
+private as the original.
+
+00:04:43.452 --> 00:04:45.990
+So it's locked just as well.
+
+00:04:46.270 --> 00:04:47.806
+Everything is encrypted.
+
+00:04:48.184 --> 00:04:50.874
+If somebody carried the
+disks out of the building,
+
+00:04:50.954 --> 00:04:52.590
+this is all he'd see.
+
+00:04:55.630 --> 00:04:58.310
+On the top floor, Frida works.
+
+00:04:58.570 --> 00:05:01.382
+I ask her: when was
+this balcony door fitted?
+
+00:05:01.750 --> 00:05:04.812
+And she reads everything
+we have about that home.
+
+00:05:06.190 --> 00:05:07.910
+She gives me the answer.
+
+00:05:08.170 --> 00:05:10.010
+With the page that proves it.
+
+00:05:10.370 --> 00:05:11.646
+It's the original.
+
+00:05:11.942 --> 00:05:14.790
+In the data room, where it always was.
+
+00:05:17.630 --> 00:05:20.050
+I read it. And I decide.
+
+00:05:22.010 --> 00:05:24.310
+She also tells me what's missing.
+
+00:05:24.690 --> 00:05:28.940
+And when a missing document turns up,
+she tells me the next morning.
+
+00:05:30.950 --> 00:05:36.890
+What she can't do: change a file,
+throw one away, or write to anybody outside.
+
+00:05:38.450 --> 00:05:39.970
+And who watches Frida?
+
+00:05:40.330 --> 00:05:44.290
+You can.
+Every file she opens is written down.
+
+00:05:44.410 --> 00:05:46.550
+With the time, and for whom.
+
+00:05:48.490 --> 00:05:51.630
+Let me give you an example.
+A tenant writes to me:
+
+00:05:51.710 --> 00:05:53.710
+the balcony door doesn't close.
+
+00:05:54.070 --> 00:05:56.970
+So I ask Frida: who has to repair it?
+
+00:05:58.710 --> 00:06:04.430
+Frida opens the lease. It's from 1974,
+and it's a difficult one.
+
+00:06:04.670 --> 00:06:06.710
+One paragraph says the tenant.
+
+00:06:06.870 --> 00:06:09.110
+Another one says the landlord.
+
+00:06:09.450 --> 00:06:11.030
+Frida isn't sure.
+
+00:06:11.210 --> 00:06:14.010
+And when she isn't sure,
+she doesn't guess.
+
+00:06:15.850 --> 00:06:18.930
+She asks an outside expert. Vera.
+
+00:06:19.270 --> 00:06:24.318
+Vera is one of the most advanced AI models
+in the world. Right now, she comes from
+
+00:06:24.398 --> 00:06:26.910
+one of the top three AI companies.
+
+00:06:27.250 --> 00:06:30.312
+She's brilliant.
+But she works outside our house.
+
+00:06:30.470 --> 00:06:34.050
+So she may see the problem,
+but never the personal data.
+
+00:06:35.650 --> 00:06:38.930
+That's why Frida takes
+the personal data out first.
+
+00:06:39.270 --> 00:06:41.390
+The name becomes: Person 1.
+
+00:06:41.570 --> 00:06:43.962
+The address becomes: Address 1.
+
+00:06:44.100 --> 00:06:47.250
+In our business,
+an address is as good as a name.
+
+00:06:47.410 --> 00:06:50.490
+The phone number.
+The bank account. All of it.
+
+00:06:50.830 --> 00:06:53.702
+The list of who is who stays in the house.
+
+00:06:54.005 --> 00:06:55.510
+Vera never gets it.
+
+00:06:57.310 --> 00:06:58.810
+And if Frida misses one?
+
+00:06:59.070 --> 00:07:00.670
+Then there's a second check.
+
+00:07:00.750 --> 00:07:02.790
+At the hatch stands a watcher.
+
+00:07:02.950 --> 00:07:07.930
+He does only one thing: he looks for
+personal data that Frida has missed.
+
+00:07:08.170 --> 00:07:10.770
+If he finds any, the hatch stays shut.
+
+00:07:11.610 --> 00:07:14.920
+This page is clean. So it goes out.
+
+00:07:17.170 --> 00:07:20.070
+Vera reads the whole
+lease, and she answers.
+
+00:07:20.610 --> 00:07:23.423
+Paragraph 14 is about
+the inside of the flat.
+
+00:07:23.698 --> 00:07:26.210
+Paragraph 22 is about the outer doors.
+
+00:07:26.570 --> 00:07:28.824
+A balcony door is an outer door.
+
+00:07:28.904 --> 00:07:30.290
+So it's the landlord.
+
+00:07:30.970 --> 00:07:32.070
+So we pay.
+
+00:07:33.490 --> 00:07:35.956
+Wait. Frida isn't finished.
+
+00:07:36.036 --> 00:07:38.370
+She also looked up the door itself.
+
+00:07:38.850 --> 00:07:41.704
+Luckily for us, the door
+is still under warranty.
+
+00:07:41.784 --> 00:07:44.034
+Here is the document that proves it.
+
+00:07:44.210 --> 00:07:47.130
+So the carpenter who
+fitted it has to repair it.
+
+00:07:47.210 --> 00:07:49.010
+And we don't pay anything.
+
+00:07:51.050 --> 00:07:52.800
+And what does Vera know now?
+
+00:07:53.330 --> 00:07:56.690
+That somebody, somewhere,
+has a very old lease.
+
+00:07:59.130 --> 00:08:00.230
+And burglars?
+
+00:08:00.630 --> 00:08:03.390
+They'll come. They try every house.
+
+00:08:03.650 --> 00:08:05.142
+Our door has two locks.
+
+00:08:05.222 --> 00:08:07.850
+A password, and a code on your phone.
+
+00:08:08.210 --> 00:08:10.570
+And inside lies a visitors' book.
+
+00:08:10.650 --> 00:08:12.870
+Everybody who comes in is in it.
+
+00:08:12.950 --> 00:08:14.690
+And everybody who tried.
+
+00:08:15.250 --> 00:08:18.110
+This one tried at
+twelve minutes past three.
+
+00:08:18.250 --> 00:08:21.170
+He didn't get in. And somebody got a call.
+
+00:08:22.950 --> 00:08:24.450
+And the people who built it?
+
+00:08:24.530 --> 00:08:26.218
+Builders always keep a key.
+
+00:08:26.450 --> 00:08:28.710
+Not these. They gave it back.
+
+00:08:29.050 --> 00:08:31.402
+If something breaks, they ring the bell.
+
+00:08:31.482 --> 00:08:34.253
+We open, they repair, we close.
+
+00:08:34.333 --> 00:08:35.645
+And it's in the book.
+
+00:08:36.030 --> 00:08:37.990
+And if we don't want them any more?
+
+00:08:38.070 --> 00:08:41.570
+Then they go.
+And the house stays. It's ours.
+
+00:08:44.230 --> 00:08:45.970
+So, where does our data go?
+
+00:08:46.470 --> 00:08:47.890
+It stays at home.
+
+00:08:48.350 --> 00:08:52.750
+And when something has to go out,
+you know what, where to, and why.
+
+00:08:57.570 --> 00:08:58.590
+Hmmm.
+
+00:08:58.670 --> 00:09:00.530
+And if she gets it wrong?

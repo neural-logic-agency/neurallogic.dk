@@ -3,605 +3,132 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>(function(d){d.classList.add('js');/* If the scroll engine has not started within 8 s (blocked file, slow network, error),
-   show the page as it reads without script instead of ending it after the demo. */
-setTimeout(function(){if(!d.classList.contains('sc-ready'))d.classList.add('sc-off')},8000)})(document.documentElement)</script>
-<title>Neural Logic · KI-Kollegen, die Ihre Akten wirklich kennen</title>
-<meta name="description" content="Neural Logic baut KI-Kollegen, die die Archive eines Unternehmens lesen, zu jedem Vorgang die vollständige Akte aufbauen, wörtlich zitieren und offen sagen, was sie nicht gefunden haben. Eine Marke der Axon Trade ApS, Kopenhagen.">
+<script>document.documentElement.classList.add('js')</script>
+<title>Neural Logic · KI-Kollegen, die alle Daten Ihres Unternehmens gelesen haben</title>
+<meta name="description" content="Neural Logic baut KI-Kollegen, die die Daten eines Unternehmens lesen, von E-Mails, Verträgen und Tabellen bis zum eingescannten Papier. Sie stellen zu jedem Vorgang alles zusammen, zitieren wörtlich und sagen offen, was sie nicht gefunden haben. Vier kurze Filme zeigen, wie. Eine Marke der Axon Trade ApS, Kopenhagen.">
 <meta property="og:title" content="Neural Logic">
-<meta property="og:description" content="KI-Kollegen, die Ihre Akten wirklich lesen, wörtlich zitieren und sagen, was fehlt.">
+<meta property="og:description" content="KI-Kollegen, die Ihre Daten wirklich lesen, wörtlich zitieren und sagen, was fehlt. Zu sehen in vier kurzen Filmen.">
 <meta property="og:image" content="https://neurallogic.dk/og.png">
 <meta property="og:url" content="https://neurallogic.dk/de/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D1519">
 <link rel="canonical" href="https://neurallogic.dk/de/">
 <link rel="alternate" hreflang="en" href="https://neurallogic.dk/">
 <link rel="alternate" hreflang="de" href="https://neurallogic.dk/de/">
 <link rel="alternate" hreflang="da" href="https://neurallogic.dk/da/">
 <link rel="alternate" hreflang="x-default" href="https://neurallogic.dk/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B1F35'/><circle cx='11' cy='16' r='6' fill='%239FD1E8'/><circle cx='21.5' cy='16' r='6' fill='none' stroke='%239FD1E8' stroke-width='1.8'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/scrollcraft.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230D1519'/><path d='M4 9l9 5 15-8-9 12 2 8-7-5-6 2 2-6z' fill='%23F0B840'/></svg>">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/source-serif-600.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/instrument-sans-500.woff2">
+<link rel="stylesheet" href="/assets/site.css?v=d01cdf19">
+<link rel="stylesheet" href="/assets/front.css?v=c1b6ab6a">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
- {"@type":"WebSite","@id":"https://neurallogic.dk/#website","url":"https://neurallogic.dk/","name":"Neural Logic","inLanguage":["en","da","de"],"publisher":{"@id":"https://neurallogic.dk/#org"}},
- {"@type":"WebPage","@id":"https://neurallogic.dk/de/#page","url":"https://neurallogic.dk/de/","name":"Neural Logic · KI-Kollegen, die Ihre Akten wirklich kennen","description":"Neural Logic baut KI-Kollegen, die die Archive eines Unternehmens lesen, zu jedem Vorgang die vollständige Akte aufbauen, wörtlich zitieren und offen sagen, was sie nicht gefunden haben. Eine Marke der Axon Trade ApS, Kopenhagen.","isPartOf":{"@id":"https://neurallogic.dk/#website"},"about":{"@id":"https://neurallogic.dk/#org"},"publisher":{"@id":"https://neurallogic.dk/#org"},"inLanguage":"de"},
- {"@type":"Organization","@id":"https://neurallogic.dk/#org","name":"Neural Logic","alternateName":"Axon Trade ApS","legalName":"Axon Trade ApS","url":"https://neurallogic.dk/","logo":"https://neurallogic.dk/og.png","description":"Neural Logic builds AI colleagues that read what a company already holds, lay out the complete file for any case, quote it word for word, and state what was not found.","email":"info@neurallogic.dk","foundingDate":"2025-09-18","founder":{"@type":"Person","name":"Thomas Möller"},"address":{"@type":"PostalAddress","streetAddress":"Njalsgade 21F, 2.","postalCode":"2300","addressLocality":"København S","addressCountry":"DK"},"identifier":{"@type":"PropertyValue","propertyID":"CVR","value":"45920763"},"knowsLanguage":["da","de","en"],"areaServed":["DK","DE","EU"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"info@neurallogic.dk","availableLanguage":["Danish","German","English"]}},
- {"@type":"Service","@id":"https://neurallogic.dk/#service","name":"AI document colleagues for companies with large archives","provider":{"@id":"https://neurallogic.dk/#org"},"serviceType":"AI assistant that reads a company's archives and lays out the complete file for any case, quoted word for word, stating what was not found","areaServed":["DK","DE","EU"],"audience":{"@type":"BusinessAudience","name":"Businesses whose knowledge sits in files: property and asset management, law and accounting practices, insurance, trading and wholesale, engineering and construction, agencies"},"termsOfService":"Processing in Europe under a data-processing agreement; decisions stay with people; no statements about people; writing to client systems only by invitation."}
-]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://neurallogic.dk/#website","url":"https://neurallogic.dk/","name":"Neural Logic","inLanguage":["en","da","de"],"publisher":{"@id":"https://neurallogic.dk/#org"}},{"@type":"WebPage","@id":"https://neurallogic.dk/de/#page","url":"https://neurallogic.dk/de/","name":"Neural Logic · KI-Kollegen, die alle Daten Ihres Unternehmens gelesen haben","description":"Neural Logic baut KI-Kollegen, die die Daten eines Unternehmens lesen, von E-Mails, Verträgen und Tabellen bis zum eingescannten Papier. Sie stellen zu jedem Vorgang alles zusammen, zitieren wörtlich und sagen offen, was sie nicht gefunden haben. Vier kurze Filme zeigen, wie. Eine Marke der Axon Trade ApS, Kopenhagen.","isPartOf":{"@id":"https://neurallogic.dk/#website"},"about":{"@id":"https://neurallogic.dk/#org"},"publisher":{"@id":"https://neurallogic.dk/#org"},"inLanguage":"de"},{"@type":"Organization","@id":"https://neurallogic.dk/#org","name":"Neural Logic","alternateName":"Axon Trade ApS","legalName":"Axon Trade ApS","url":"https://neurallogic.dk/","logo":"https://neurallogic.dk/og.png","description":"Neural Logic builds AI colleagues that read what a company already holds, lay out the complete file for any case, quote it word for word, and state what was not found.","email":"info@neurallogic.dk","foundingDate":"2025-09-18","founder":{"@type":"Person","name":"Thomas Möller"},"address":{"@type":"PostalAddress","streetAddress":"Njalsgade 21F, 2.","postalCode":"2300","addressLocality":"København S","addressCountry":"DK"},"identifier":{"@type":"PropertyValue","propertyID":"CVR","value":"45920763"},"sameAs":["https://axontrade.dk/"]},{"@type":"Service","@id":"https://neurallogic.dk/#service","name":"AI colleagues for companies with a lot of data","provider":{"@id":"https://neurallogic.dk/#org"},"serviceType":"AI assistant that reads a company's archives and lays out the complete file for any case, quoted word for word, stating what was not found","areaServed":["DK","DE","EU"],"audience":{"@type":"BusinessAudience","name":"Businesses whose knowledge sits in data and files: property and asset management, law and accounting practices, insurance, trading and wholesale, engineering and construction, agencies"},"termsOfService":"Processed in Europe under a data-processing agreement; a difficult question can go to an expert model outside Europe with placeholders instead of personal data; decisions stay with people; the converted archive stays the client's."},{"@type":"VideoObject","@id":"https://neurallogic.dk/de/#film-1","name":"Wer ist Frida?","description":"Anna kümmert sich um eine ganze Stadt voller Wohnungen. Alles darüber steht irgendwo, nur findet sie es nicht. Dann kommt Frida.","duration":"PT2M1S","thumbnailUrl":"https://neurallogic.dk/films/1.jpg","contentUrl":"https://neurallogic.dk/films/film1-de-1080.mp4","uploadDate":"2026-12-27","inLanguage":"en","publisher":{"@id":"https://neurallogic.dk/#org"},"transcript":"Jede Haustür da unten ... gehört mir. Na ja. Ich kümmere mich darum. Und jede Tür hat eine Geschichte. Irgendwer hat sie irgendwo aufgeschrieben. In einer Mail. In einem Telefonat. In einem verpassten Meeting. Im Mietersystem. In den Nachrichten. In einem Ordner namens: Neu, final, zwei. Es ist alles da. Es ist immer alles da. [Dumpfes Stimmengewirr] Ich finde es nur ... nicht. Das ist Frida. Sie hat alles gelesen. Und sie weiß, wohin alles gehört. Die Balkontür. Ich leite eine Mail weiter ... und sie bringt mir die ganze Geschichte. Und sie sagt mir, was fehlt. Die Heizung. Der Wasserschaden. Vierundzwanzig neue Wohnungen. Sie findet. Ich entscheide. Es ist vier Uhr. Ich gehe nach Hause. Anna? Das ist genial. Aber wo gehen unsere Daten hin?"},{"@type":"VideoObject","@id":"https://neurallogic.dk/de/#film-2","name":"Wohin gehen unsere Daten?","description":"Was im Haus bleibt, was hinausgeht und wer das kontrolliert.","duration":"PT9M10S","thumbnailUrl":"https://neurallogic.dk/films/2.jpg","contentUrl":"https://neurallogic.dk/films/film2-1080.mp4","uploadDate":"2026-12-27","inLanguage":"en","publisher":{"@id":"https://neurallogic.dk/#org"},"transcript":"Anna? Das ist genial. Aber wo gehen unsere Daten hin? Mit Häusern kennst du dich aus, oder? Ich mache seit 30 Jahren nichts anderes. Gut. Dann baue ich dir eins. Hier. Schau. Diese sechs Häuser kennst du. Unsere Mails. Das Mietersystem. Unsere Nachrichten. Das System des Hausmeisters mit allen Kontrollen. Es gehört einer anderen Firma. Der Datenraum mit den digitalen Akten aus der Zeit, als die Wohnungen gebaut wurden. Und das Archiv. Echtes Papier in echten Ordnern. Nimm jetzt eine einzige Balkontür. Die Mail weiß, dass sie nicht schließt. Das Mietersystem weiß, wer dort wohnt. Der Hausmeister kennt die letzte Prüfung. Der Datenraum weiß, wer sie eingebaut hat. Und der alte Mietvertrag liegt im Archiv. Und wer bringt das alles zusammen? Ich. Ich laufe von Haus zu Haus. Jedes einzelne Mal. Also baue ich noch ein Haus. Direkt daneben. Und da zieht alles ein? Nein. Die Originale bleiben, wo sie sind. Nichts zieht aus. Dieses Haus gehört uns. Unsere Papiere und Originaldateien liegen nicht darin. Es weiß, was drinsteht und wo sie sind. Fangen wir im Erdgeschoss an. Hier sieht sich ein einfaches Programm jedes Dokument an, dort, wo es liegt, und schreibt auf, was drinsteht. Bei den meisten Dokumenten ist das einfach. Word-Dateien. Excel-Tabellen. E-Mails. Normale PDFs. Der Text ist schon drin. Dafür braucht man keine KI. Und nichts verlässt unsere Häuser. Heraus kommt eine einfache Textdatei. Man nennt sie MD-Datei. Kein Logo, keine Spalten, keine Seitenzahlen. Nur die Wörter, in der richtigen Reihenfolge. Warum gibst du ihr nicht das PDF? Ein PDF ist fürs Auge gemacht. Das hier ist für eine Maschine gemacht. Sie liest es schneller. Und es kann weniger schiefgehen. Und sie sind nicht nur für Frida. Egal, welche KI wir in fünf Jahren nutzen: Diese Dateien sind bereit dafür. Ein Nebenprodukt. Aber ein wertvolles. Aber manche Dokumente sind nur Bilder. Ein Scan aus dem Archiv. Ein Foto von einer Quittung. Du und ich können es lesen. Für einen Computer sind es nur Punkte. Also muss jemand aus dem Bild Text machen. Und dafür muss eine Kopie der Seite unser Haus verlassen. Halt. Sie verlässt das Haus? Ja. Also gehen wir mit und sehen, was passiert. Die Kopie reist verschlüsselt, durch eine geschlossene Leitung. Und hier kommt sie an. Der Leser stammt von einer französischen KI-Firma. Warum gerade dieser? Zwei Gründe. Er ist europäisch. Also gilt für ihn dasselbe Datenschutzrecht wie für uns. Und genau das kann er gut: aus schwierigen Seiten sauberen Text machen. In deren Bedingungen steht, was mit unserer Seite passiert. Sie lesen sie und schicken den Text zurück. Das Training ist abgeschaltet. Sie lernen also nichts daraus. Und sie behalten eine Kopie? Dreißig Tage, um Missbrauch des Dienstes zu erkennen. Dann wird sie gelöscht. Und wenn unsere Compliance-Leute sagen: Keine einzige Seite darf raus? Oder die Eigentümer? Dann stellen wir einen Leser in unser eigenes Haus. Das ist mehr Arbeit, aber es geht. Jetzt haben wir eine Textdatei. Und sie bekommt einen Faden. Er führt zurück zum Original. Genau zu der Seite, genau in dem Haus. Dann kommt eine letzte Kontrolle. Fehlt eine Seite? Ist eine Zahl schwer lesbar? Dann wird das markiert, und ein Mensch sieht nach. Nur die Textdatei geht nach oben. Das Original hat den Datenraum nie verlassen. Das ist unsere Bibliothek. Nur Textdateien, keine Originale. Es ist eine Datenbank in einem europäischen Rechenzentrum, mit unserem Namen auf dem Vertrag. Sortiert nach Haus, nach Wohnung, nach Tür. Wenn ich also nach einer Balkontür frage, sehe ich, was alle sechs Häuser darüber wissen. Zum ersten Mal. Aber jetzt stehen da oben auch die Namen unserer Mieter. Ja. Der Text ist genauso vertraulich wie das Original. Also ist er genauso gut verschlossen. Alles ist verschlüsselt. Trüge jemand die Festplatten aus dem Gebäude, sähe er nur das hier. Ganz oben arbeitet Frida. Ich frage sie: Wann wurde diese Balkontür eingebaut? Und sie liest alles, was wir über diese Wohnung haben. Sie gibt mir die Antwort. Mit der Seite, die es belegt. Es ist das Original. Im Datenraum, wo es immer war. Ich lese es. Und ich entscheide. Sie sagt mir auch, was fehlt. Und wenn ein fehlendes Dokument auftaucht, sagt sie es mir am nächsten Morgen. Was sie nicht kann: eine Datei ändern, eine wegwerfen oder jemandem draußen schreiben. Und wer passt auf Frida auf? Das kannst du. Jede Datei, die sie öffnet, wird notiert. Mit Uhrzeit und für wen. Ein Beispiel. Ein Mieter schreibt mir: Die Balkontür schließt nicht. Also frage ich Frida: Wer muss sie reparieren? Frida öffnet den Mietvertrag. Er ist von 1974 und nicht ganz einfach. In einem Paragrafen steht: der Mieter. In einem anderen: der Vermieter. Frida ist sich nicht sicher. Und wenn sie nicht sicher ist, rät sie nicht. Sie fragt eine Expertin von außen. Vera. Vera ist eines der fortschrittlichsten KI-Modelle der Welt. Zurzeit kommt sie von einer der drei führenden KI-Firmen. Sie ist brillant. Aber sie arbeitet außerhalb unseres Hauses. Also darf sie das Problem sehen, aber nie die persönlichen Daten. Deshalb nimmt Frida zuerst die persönlichen Daten heraus. Aus dem Namen wird: Person 1. Aus der Adresse wird: Adresse 1. In unserer Branche ist eine Adresse so gut wie ein Name. Die Telefonnummer. Das Bankkonto. Einfach alles. Die Liste, wer wer ist, bleibt im Haus. Vera bekommt sie nie. Und wenn Frida etwas übersieht? Es gibt eine zweite Kontrolle. An der Luke steht ein Wächter. Er tut nur eins: Er sucht nach persönlichen Daten, die Frida übersehen hat. Findet er welche, bleibt die Luke zu. Diese Seite ist sauber. Also geht sie raus. Vera liest den ganzen Mietvertrag und antwortet. In Paragraf 14 geht es um das Innere der Wohnung. In Paragraf 22 um die Außentüren. Eine Balkontür ist eine Außentür. Also ist es der Vermieter. Also zahlen wir. Warte. Frida ist noch nicht fertig. Sie hat auch die Tür selbst nachgeschlagen. Zum Glück hat die Tür noch Garantie. Hier ist das Dokument, das es belegt. Also muss der Tischler ran, der sie eingebaut hat. Und wir zahlen nichts. Und was weiß Vera jetzt? Dass irgendwer irgendwo einen sehr alten Mietvertrag hat. Und Einbrecher? Die kommen. Sie versuchen es bei jedem Haus. Unsere Tür hat zwei Schlösser. Ein Passwort und einen Code auf dem Handy. Und drinnen liegt ein Besucherbuch. Jeder, der hereinkommt, steht darin. Und jeder, der es versucht hat. Der hier hat es um 3:12 Uhr versucht. Er kam nicht rein. Und jemand bekam einen Anruf. Und die Leute, die es gebaut haben? Die behalten immer einen Schlüssel. Diese nicht. Sie haben ihn zurückgegeben. Wenn etwas kaputtgeht, klingeln sie. Wir öffnen, sie reparieren, wir schließen. Und es steht im Buch. Und wenn wir sie nicht mehr wollen? Dann gehen sie. Und das Haus bleibt. Es gehört uns. Also, wo gehen unsere Daten hin? Sie bleiben zu Hause. Und wenn etwas hinausmuss, weißt du, was, wohin und warum. Hmmm. Und wenn sie sich irrt? Mit KI gemacht. Alle Personen, Namen und Fälle sind erfunden."},{"@type":"VideoObject","@id":"https://neurallogic.dk/de/#film-3","name":"Und wenn sie sich irrt?","description":"Der Chef stellt Frida eine Falle: 36 Mietverträge und eine Frage zum Schnee.","duration":"PT4M34S","thumbnailUrl":"https://neurallogic.dk/films/3.jpg","contentUrl":"https://neurallogic.dk/films/film3-1080.mp4","uploadDate":"2026-12-27","inLanguage":"en","publisher":{"@id":"https://neurallogic.dk/#org"},"transcript":"Und wenn sie sich irrt? Das wird sie. Manchmal. Das sagst du sehr ruhig. Willst du es ausprobieren? Stell ihr eine Falle. Mit Vergnügen. Das sind Kopien der Mietverträge einer Straße. Sechsunddreißig Stück. In allen steht dasselbe. Paragraf 9: Der Mieter räumt den Schnee. Außer in diesem hier. Hier fehlt Paragraf 9. Das war ich. Jetzt geht es von 8 direkt zu 10. Das ist gemein. Danke. Frida? Der Winter kommt. Ich möchte alle 36 Mieter daran erinnern, Schnee zu räumen. Kann ich das machen? Nicht alle. In 35 Mietverträgen steht es so, in Paragraf 9. In Nummer 17 steht nichts über Schnee. Hmmm. Sie ist gut. Ist sie. Aber zuerst lag sie falsch. Falsch? Wann? Gerade eben. Du hast es nur nie gesehen. Das war ihr erster Entwurf. „Ja, schick es an alle 36. Paragraf 9.“ Aber Nummer 17 hat keinen Paragrafen 9. Genau. Und deshalb hat diesen Entwurf nie jemand bekommen. 35-mal hatte sie denselben Satz gelesen. Also hat sie ihn auch bei Nummer 17 ergänzt. Menschen machen das auch. Ja. Aber sie klingt genauso sicher, wenn sie falschliegt. Das ist das Gefährliche. Also muss sie für alles, was sie sagt, den genauen Satz zeigen. Hier einen aus jedem Mietvertrag. Und ein einfaches Programm sucht jeden davon im Originaltext. Wort für Wort. Noch eine KI? Nein. Es kann nicht denken. Es kann nur vergleichen. Deshalb geht nie die Fantasie mit ihm durch. 35 gefunden. Nummer 17: nicht gefunden. Also geht der Entwurf zurück an Frida. Also liest sie noch einmal. Diesmal nur Nummer 17, Zeile für Zeile. Paragraf 8. Paragraf 10. In diesem Mietvertrag gibt es keinen Paragrafen 9. Das Prüfprogramm prüft noch einmal. Diesmal findet es jeden Satz, den sie zitiert. Also geht diese Antwort raus. Und das ist die, die du bekommen hast. Mit echten Mietverträgen wäre das ein falscher Brief gewesen. Und wenn vor Nummer 17 jemand ausrutscht, ist es unser Problem. Und wenn der zweite Entwurf auch falsch ist? Dann sage ich: Ich weiß es nicht. Bitte sieh im Original nach. Und das tue ich. Und wenn sie etwas nicht lesen kann? Diese Zahl kann ich nicht lesen. 3 oder 8? Bitte sieh im Original nach. Und wenn ein Dokument fehlt? Ich habe in allen sechs Häusern gesucht. Nicht gefunden. Das heißt nicht, dass es das nicht gibt. Und wenn der Satz stimmt, sie ihn aber falsch versteht? Das ist die gute Frage. Das merkt kein Programm. Deshalb bin ich da. Sie legt mir die Seite vor. Ich lese sie, und ich entscheide. Frida kann nichts verschicken. Nichts unterschreiben. Sie kann niemandem etwas versprechen. Und wenn du dich irrst? Ich habe immer das Original gelesen, bevor ich entscheide. Das bleibt so. Was ändert sich dann? Das Suchen. Heute gehe ich von Haus zu Haus, bis ich die richtige Seite habe. Mit Frida ist die richtige Seite sofort da. Und wer räumt jetzt den Schnee vor Nummer 17? Du. Ich? Es steht nicht in seinem Mietvertrag. Also ist es deine Aufgabe. Den ganzen Winter? Den ganzen Winter. Moment. Den Paragrafen habe ich selbst herausgenommen. Im echten Mietvertrag steht er noch. Du kannst die Schaufel also wegstellen. Na gut, sie hat bestanden. Und was haben wir davon? Mit KI gemacht. Alle Personen, Namen und Fälle sind erfunden."},{"@type":"VideoObject","@id":"https://neurallogic.dk/de/#film-4","name":"Und was haben wir davon?","description":"Die schnelle Antwort, die ehrliche Antwort und was Anna mit der Zeit anfängt.","duration":"PT3M33S","thumbnailUrl":"https://neurallogic.dk/films/4.jpg","contentUrl":"https://neurallogic.dk/films/film4-1080.mp4","uploadDate":"2026-12-27","inLanguage":"en","publisher":{"@id":"https://neurallogic.dk/#org"},"transcript":"Und was haben wir davon? Welche Antwort willst du? Die schnelle oder die ehrliche? Die schnelle. Es spart uns Zeit. Wie viel? Ich weiß es nicht. Du weißt es nicht? Ich könnte eine Zahl erfinden. Würdest du mir glauben? Nein. Gut. Dann zählen wir. Ein Mieter schreibt: Die Balkontür schließt nicht. So läuft das heute. Ich sehe in den Mails nach. Im Mietersystem. In den Nachrichten. Ich frage die Hausmeisterfirma. Und ich warte, bis sie zurückrufen. Dann das Archiv. Dann der Datenraum. Und da ist es. Wie viele Schritte waren das? Sechs Häuser, ein Anruf und viele Treppen. Und jetzt dieselbe Tür, mit Frida. Ich stelle eine einzige Frage. Die Tür hat noch Garantie. Hier ist das Dokument, das es belegt. Ich lese es, und ich entscheide. Wie immer. Das Denken bleibt also. Und die Treppen fallen weg. Genau. Das ist eine Tür. Wie viele haben wir im Jahr? Türen. Heizungen. Schlüssel. Wasserrechnungen. Du unterschreibst sie. Sag du es mir. Zu viele. Und diese Tür kostet uns nichts. Weil die Garantie rechtzeitig gefunden wurde. Und wenn du im Urlaub bist? Heute rufst du mich am Strand an. Das war ein einziges Mal. Dreimal. Mit Frida fragst du sie. Und du bekommst dieselbe Seite wie ich. Und was kostet das? Geld, um es zu bauen. Und Geld jeden Monat. Umsonst bekommt das niemand. Woher weiß ich dann, ob es sich lohnt? Wir fangen klein an. Eine Straße. Wir zählen unsere Stunden vorher, und wir zählen sie nachher. Dann hast du eine echte Zahl. Und wenn die Zahl schlecht ist? Dann hören wir auf. Und die Bibliothek gehört trotzdem uns. Das ist fair. Und was machst du mit der ganzen Zeit? Komm. Ich zeige es dir. Von da oben kenne ich diese Stadt nur aus Dokumenten. Sie sind also Anna. Ich kenne Sie nur aus Briefen. Und ich kenne Sie nur von Ihrer Balkontür. Schließt sie jetzt? Der Tischler war heute Morgen da. Kaffee? Wir haben Zeit. Ist das Nummer 17? Paragraf 9. Das haben wir also davon. Das hier. Und die Zahl, wenn wir gezählt haben. Mit KI gemacht. Alle Personen, Namen und Fälle sind erfunden."}]}
 </script>
-<style>
-:root{
-  --sc-canvas:#0B1F35; --sc-surface:#10294A; --sc-ink:#EEEAE0; --sc-ink-soft:#A9B3BF;
-  --sc-accent:#9FD1E8; --sc-accent-ink:#0B1F35;
-  --sc-font-display:"Instrument Sans",system-ui,sans-serif;
-  --sc-font-text:"Source Serif 4",Georgia,serif;
-  --ui:"Instrument Sans",system-ui,sans-serif; --serif:"Source Serif 4",Georgia,serif;
-  --line:rgba(238,234,224,.12); --line2:rgba(238,234,224,.22); --faint:#9AA6B6; --acc-dim:rgba(159,209,232,.14);
-}
-*{box-sizing:border-box}
-html{background:var(--sc-canvas);color:var(--sc-ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 15px/1.5 var(--ui);background:radial-gradient(1100px 640px at 16% -6%,rgba(159,209,232,.12),transparent 62%),var(--sc-canvas)}
-a{color:var(--sc-accent)}
-h1,h2,h3,p,ul,ol{margin:0}
-ul,ol{padding:0;list-style:none}
-:focus-visible{outline:2px solid var(--sc-accent);outline-offset:3px;border-radius:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
-
-/* Language chooser: fixed top right, quiet enough not to argue with the opening screen.
-   It switches, it never redirects — a reader who chose English keeps English. */
-.langs{position:fixed;z-index:40;top:calc(14px + env(safe-area-inset-top,0px));right:18px;
-  display:flex;gap:2px;padding:4px;border-radius:999px;border:1px solid var(--line);
-  background:rgba(11,31,53,.72);backdrop-filter:saturate(1.3) blur(10px);
-  font:500 11px/1 var(--ui);letter-spacing:.1em}
-.langs a{display:block;padding:6px 9px;border-radius:999px;color:var(--sc-ink-soft);
-  text-decoration:none;transition:color .2s,background .2s}
-.langs a:hover{color:var(--sc-ink)}
-.langs a[aria-current]{background:var(--acc-dim);color:var(--sc-accent)}
-@media (max-width:640px){.langs{top:calc(10px + env(safe-area-inset-top,0px));right:10px}
-  .langs a{padding:6px 8px}}
-@media print{.langs{display:none}}
-
-/* ================= the work: one pinned stage ================= */
-.stage{height:100vh;height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr);gap:20px;padding:24px 0 28px}
-.stage .wrap{width:100%}
-/* the file is the release: the stage opens to the file's full height and the page scrolls on through it (the act grows by the same amount in the script) */
-.stage.open{height:auto}
-.stage.open .reader{height:auto;max-height:none}
-.stage.open .rd-main{grid-template-rows:auto}
-.stage.open .rd-pane,.stage.open .docs{overflow:visible}
-.stage.open .rd-file{position:static;height:auto;overflow:visible}
-.stage.open .rd-reg{flex:0 0 auto}
-.stage.open .rd-reglist{max-height:300px}
-.narr{min-height:128px;display:grid;align-content:end;text-align:center}
-.narr .line{grid-area:1/1;align-self:end;opacity:0;transform:translateY(6px);transition:opacity .45s var(--sc-ease-out),transform .45s var(--sc-ease-out);visibility:hidden}
-.narr .line.on{opacity:1;transform:none;visibility:visible}
-.narr .who{display:flex;justify-content:center;align-items:center;gap:9px;font:500 11px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--sc-accent);margin-bottom:12px}
-.narr .who::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sc-accent);box-shadow:0 0 0 3px var(--acc-dim)}
-.narr h1,.narr .h{font:600 clamp(26px,2.6vw,36px)/1.15 var(--ui);letter-spacing:-.025em;text-wrap:balance}
-.narr p{margin:8px auto 0;font:400 clamp(16px,1.35vw,19px)/1.45 var(--serif);color:var(--sc-ink-soft);max-width:72ch;text-wrap:balance}
-.narr .line[data-line="idle"] p:not(.cue){max-width:none}
-.narr p b{color:var(--sc-ink);font-weight:400}
-/* the scroll cue: its own centred line. Pulses until the first scroll; after that its opacity follows the hand (set from progress in the script) */
-.narr .cue{margin:14px auto 0;font:500 16px/1.2 var(--ui);letter-spacing:.01em;color:var(--sc-accent);transition:opacity .25s linear}
-.narr .cue::after{content:"";display:block;width:9px;height:9px;margin:8px auto 0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
-.js .idle-live .narr .cue{animation:pulse 2.2s ease-in-out .6s infinite}
-@keyframes pulse{0%,100%{opacity:.38}50%{opacity:1}}
-
-.reader{position:relative;width:100%;height:100%;max-height:820px;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);
-  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02)),var(--sc-surface);
-  border:1px solid var(--line2);border-radius:14px;overflow:hidden;
-  box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 40px 120px -40px rgba(0,0,0,.75)}
-.js .idle-live .reader{animation:breathe 3.4s ease-in-out 1.2s infinite}
-@keyframes breathe{0%,100%{transform:none}50%{transform:translateY(-4px)}}
-.rd-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--line);background:rgba(0,0,0,.14)}
-.rd-brand{display:flex;align-items:center;gap:10px;color:var(--sc-ink);text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
-.rd-brand svg{color:var(--sc-accent)}
-.rd-brand span{font-weight:400;color:var(--sc-ink-soft);margin-left:4px}
-.rd-case{display:flex;align-items:center;gap:12px;min-width:0;background:rgba(0,0,0,.22);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
-.rd-lbl{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--sc-accent);white-space:nowrap}
-.rd-q{display:flex;align-items:center;min-width:0;font:500 14px/1.3 var(--ui);color:var(--sc-ink)}
-.rd-qtext{white-space:nowrap;overflow:hidden}
-.rd-qtext:empty::before{content:"Fragen Sie nach einem Vorgang, einem Produkt, einem Kunden, einem Vertrag…";color:var(--faint);font-weight:400}
-.rd-caret{display:inline-block;width:8px;height:15px;margin-left:2px;background:var(--sc-accent);opacity:.9}
-.js .rd-caret{animation:blink 1.1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.rd-right{display:flex;align-items:center;gap:14px;white-space:nowrap}
-.rd-pill{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--sc-ink-soft);border:1px solid var(--line2);border-radius:999px;padding:4px 9px}
-.rd-clock{font-variant-numeric:tabular-nums;font-weight:600;font-size:14px;min-width:4.2ch;text-align:right}
-.rd-main{display:grid;grid-template-columns:264px minmax(0,1fr);min-height:0}
-.rd-rail{border-right:1px solid var(--line);padding:18px 18px 16px;display:flex;flex-direction:column;gap:22px;min-height:0;background:rgba(0,0,0,.08)}
-.rd-h{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sc-ink-soft);margin-bottom:10px;display:flex;justify-content:space-between}
-.rd-h b{color:var(--sc-accent);font-weight:600}
-.rd-src li{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 0;font-size:13.5px}
-.rd-src .n{font-variant-numeric:tabular-nums;color:var(--sc-ink-soft)}
-.rd-src .track{grid-column:1/-1;height:2px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden}
-.rd-src .fill{display:block;height:100%;width:100%;background:var(--sc-accent);transform-origin:left;transform:scaleX(var(--f,0));transition:transform .2s linear}
-.rd-reg{flex:1;min-height:0;display:flex;flex-direction:column}
-.rd-reglist{flex:1;min-height:0;overflow:hidden;font-size:12.5px;color:var(--sc-ink-soft);-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
-.rd-reglist li{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(6px)}
-.rd-reglist li.on{opacity:1;transform:none;transition:opacity .35s var(--sc-ease-out),transform .35s var(--sc-ease-out)}
-.rd-reglist .d{font-variant-numeric:tabular-nums;color:var(--faint)}
-.rd-reglist .s{color:var(--faint);font-size:11px}
-.rd-status{font-size:12.5px;color:var(--sc-ink-soft);border-top:1px solid var(--line);padding-top:12px;min-height:2.6em}
-.rd-status::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sc-accent);margin-right:8px;vertical-align:1px}
-.reader[data-state="search"] .rd-status::before,.idle-live .rd-status::before{animation:blink .9s steps(1) infinite}
-.rd-pane{position:relative;min-height:0;overflow:hidden}
-.rd-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.rd-pane .rd-layer{z-index:1}
-.rd-layer{position:absolute;inset:0;padding:30px 40px;overflow:hidden;opacity:0;visibility:hidden;transition:opacity .16s ease-out,visibility 0s .16s}
-.rd-layer.is-on{opacity:1;visibility:visible;transition:opacity .28s var(--sc-ease-out)}
-.rd-idle{display:block;padding-top:34px}
-.rd-idle .inner{max-width:52ch}
-.rd-idle h2{font:600 clamp(20px,1.7vw,24px)/1.25 var(--ui);letter-spacing:-.02em;margin-bottom:10px;color:var(--sc-ink)}
-.rd-idle h2 b{color:var(--sc-accent);font-weight:600;font-variant-numeric:tabular-nums}
-.rd-idle p{font:400 15.5px/1.5 var(--serif);color:var(--sc-ink-soft);margin-bottom:8px}
-.rd-idle .note{font:400 12px/1.5 var(--ui);color:var(--faint);margin-top:14px}
-.rd-scan{padding:0}
-.rd-scan .txt{position:absolute;left:0;right:0;bottom:0;padding:70px 40px 30px;font:400 15px/1.5 var(--ui);color:var(--sc-ink-soft);background:linear-gradient(180deg,rgba(16,41,74,0),rgba(16,41,74,.92) 45%)}
-.rd-scan .txt b{color:var(--sc-ink);font-variant-numeric:tabular-nums;font-weight:600;font-size:26px;display:block;letter-spacing:-.02em}
-.rd-scan .txt .sub{color:var(--faint);font-size:12.5px}
-.rd-file{display:flex;flex-direction:column;padding:26px 40px 22px}
-.rd-file header{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:baseline;padding-bottom:12px;border-bottom:1px solid var(--line2)}
-.rd-file header h2{font:600 15px/1.3 var(--ui);letter-spacing:-.01em}
-.rd-file header span{font-size:12.5px;color:var(--sc-ink-soft);font-variant-numeric:tabular-nums}
-.docs{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column}
-/* all 27 documents that touch the case, in date order: 22 plain one-liners, 5 decisive ones quoted, the not-found last */
-.doc{display:grid;grid-template-columns:92px minmax(0,1fr) 128px;gap:16px;padding:9px 8px;margin:0 -8px;border-radius:6px;border-bottom:1px solid var(--line);clip-path:inset(0 100% 0 0);opacity:0}
-.doc.dec{padding:13px 8px}
-.doc:hover{background:rgba(255,255,255,.028)}
-.doc .t{transition:color .15s}.doc:hover .t{color:#fff}
-.doc.on{clip-path:inset(0 0 0 0);opacity:1;transition:clip-path .3s var(--sc-ease-out),opacity .15s}
-.doc .d{font-variant-numeric:tabular-nums;font-size:13px;color:var(--faint);padding-top:2px}
-.doc .t{font:400 14.5px/1.35 var(--ui);letter-spacing:-.01em;color:var(--sc-ink-soft)}
-.doc.dec .t{font-weight:600;font-size:15px;color:var(--sc-ink);margin-bottom:3px}
-.doc.dec .d{color:var(--sc-accent)}
-.doc .q{font:400 15px/1.45 var(--serif);color:var(--sc-ink-soft)}
-.doc .src{font-size:11.5px;color:var(--faint);text-align:right;padding-top:3px}
-.doc .src b{display:block;color:var(--faint);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
-.doc.dec .src b{color:var(--sc-accent)}
-.doc.nf{border:1px dashed var(--line2);border-radius:8px;padding:12px 14px;margin-top:10px;background:rgba(159,209,232,.05)}
-.doc.nf .d{color:var(--sc-accent);font-weight:600}
-.doc.nf .t{font-weight:600;font-size:15px;color:var(--sc-ink);margin-bottom:3px}
-
-/* ================= the page below: ordinary sections ================= */
-.pg{padding:88px 0}
-.done-pg{padding:64px 0 72px}
-.done-pg h2{max-width:30ch}
-.done-pg h2 b{color:var(--sc-accent);font-weight:600;font-variant-numeric:tabular-nums}
-.pg + .pg{border-top:1px solid var(--line)}
-.pg h2{font:600 clamp(26px,2.6vw,36px)/1.12 var(--ui);letter-spacing:-.025em;max-width:24ch;text-wrap:balance}
-.pg .lede{margin-top:16px;font:400 18px/1.55 var(--serif);color:var(--sc-ink-soft);max-width:60ch}
-.pg .lede b{color:var(--sc-ink);font-weight:400}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:start}
-.roles{display:grid;gap:0}
-.role{border:1px solid var(--line2);border-radius:12px;padding:20px 22px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02))}
-.role .r{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sc-accent);margin-bottom:8px}
-.role h3{font:600 17px/1.3 var(--ui);letter-spacing:-.015em;margin-bottom:8px}
-.role p{font:400 15px/1.5 var(--serif);color:var(--sc-ink-soft)}
-.role .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
-.role .tags span{font-size:11.5px;letter-spacing:.03em;padding:5px 9px;border:1px solid var(--line);border-radius:6px;color:var(--sc-ink)}
-.bound{position:relative;height:60px;display:grid;place-items:center}
-.bound::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed var(--line2)}
-.bound span{position:relative;font-size:12px;letter-spacing:.04em;color:var(--sc-accent);background:var(--sc-canvas);padding:6px 12px;border:1px dashed var(--line2);border-radius:999px}
-.pol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:40px}
-.pol li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.pol .k{font:600 16px/1.3 var(--ui)}
-.pol .v{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--sc-accent);border:1px solid rgba(159,209,232,.4);border-radius:999px;padding:5px 10px;align-self:start;white-space:nowrap}
-.pol .e{grid-column:1/-1;font:400 15px/1.5 var(--serif);color:var(--sc-ink-soft)}
-.team{margin-top:40px;border-top:1px solid var(--line2)}
-.team li{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:8px 24px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.team .nm{font:600 18px/1.2 var(--ui);letter-spacing:-.015em}
-.team .wh{font:400 15.5px/1.5 var(--serif);color:var(--sc-ink-soft);max-width:60ch}
-.team .st{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--sc-accent);white-space:nowrap}
-.team .st.prep{color:var(--sc-ink-soft)}
-.sectors{margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;border-top:1px solid var(--line2)}
-.sectors li{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
-.sectors .sn{font:600 16px/1.3 var(--ui);letter-spacing:-.01em}
-.sectors .sd{font:400 15px/1.45 var(--serif);color:var(--sc-ink-soft)}
-/* list sections: heading rail left, the list across the rest (24 Sept 2026) */
-.rail-pg .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,80px);align-items:start}
-.rail-pg .sc-stack{position:sticky;top:40px}
-.rail-pg .pol,.rail-pg .team,.rail-pg .sectors{margin-top:4px}
-.rail-pg .team .wh{max-width:none}
-@media (max-width:900px){
-  .rail-pg .wrap{grid-template-columns:minmax(0,1fr);gap:0}
-  .rail-pg .sc-stack{position:static}
-  .rail-pg .pol,.rail-pg .team,.rail-pg .sectors{margin-top:32px}
-}
-.who .facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;font:400 13.5px/1.6 var(--ui);color:var(--sc-ink-soft);padding:26px 28px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
-.who .facts b{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sc-accent);margin-bottom:6px;font-weight:600}
-.who .facts span{color:var(--sc-ink)}
-.write{margin-top:28px}
-.write label{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sc-ink-soft);margin-bottom:10px}
-.write .field{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;background:rgba(0,0,0,.25);border:1px solid var(--line2);border-radius:10px;padding:6px 6px 6px 16px;max-width:640px}
-.write .field:focus-within{border-color:var(--sc-accent)}
-.write .field:focus-within{outline:2px solid var(--sc-accent);outline-offset:3px}
-.write input{flex:1;min-width:220px;background:none;border:0;color:var(--sc-ink);font:400 16px/1.4 var(--ui);padding:10px 0;outline:none;text-overflow:ellipsis}
-.write input::placeholder{color:var(--faint)}
-.write button{background:var(--sc-ink);color:var(--sc-accent-ink);border:0;border-radius:7px;padding:12px 16px;font:600 14px/1 var(--ui);cursor:pointer;white-space:nowrap;transition:transform .12s,background .15s}
-.write button:hover{background:#fff}
-.write button:active{transform:scale(.97)}
-.write small{display:block;margin-top:10px;font-size:12.5px;color:var(--faint)}
-footer.foot{border-top:1px solid var(--line);padding:26px 0 44px;font:400 12.5px/1.8 var(--ui);color:var(--faint)}
-footer.foot .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-
-/* no script: readable in order */
-html:not(.js) .stage,html.sc-off .stage{height:auto;display:block}
-html:not(.js) .narr .line,html.sc-off .narr .line{position:static;opacity:1;visibility:visible;transform:none;margin-bottom:12px}
-html:not(.js) .reader,html.sc-off .reader{height:auto;display:block}
-html:not(.js) .rd-main,html.sc-off .rd-main{grid-template-columns:1fr}
-html:not(.js) .rd-layer,html.sc-off .rd-layer{position:static;opacity:1;visibility:visible;overflow:visible;border-top:1px solid var(--line)}
-html:not(.js) .rd-scan,html:not(.js) .rd-reg,html.sc-off .rd-scan,html.sc-off .rd-reg{display:none}
-html:not(.js) .doc,html:not(.js) .rd-reglist li,html.sc-off .doc,html.sc-off .rd-reglist li{opacity:1;transform:none;clip-path:none}
-html:not(.js) [data-sc-in],html:not(.js) [data-sc-stagger]>*,html.sc-off [data-sc-in],html.sc-off [data-sc-stagger]>*{opacity:1!important;transform:none!important}
-@media (prefers-reduced-motion:reduce){
-  .rd-layer,.doc,.doc.on,.rd-reglist li.on,.rd-src .fill,.narr .line{transition:none}
-  .rd-caret,.rd-status::before,.reader,.narr .cue{animation:none!important}
-}
-/* ================= phone (design pass 2026-09-04): the reader becomes one column, the rail a compact strip above the pane ================= */
-@media (max-width:760px){
-  .wrap{padding:0 18px}
-  .stage{padding:18px 0 16px;gap:14px}
-  /* the opening screen starts below the language chooser instead of under it (20 September) */
-  .stage:first-of-type{padding-top:60px}
-  .narr{min-height:0}
-  .narr h1,.narr .h{font-size:24px}
-  .narr p{font-size:16px}
-  .narr .cue{margin-top:10px;font-size:15px}
-  .reader{border-radius:12px}
-  .rd-bar{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:10px 12px}
-  .rd-case{grid-column:1/-1;order:3;padding:7px 10px}
-  .rd-pill{display:none}
-  .rd-brand{font-size:14px}
-  .rd-main{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}
-  .rd-rail{border-right:0;border-bottom:1px solid var(--line);padding:12px 14px 10px;gap:8px}
-  .rd-src{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-  .rd-src li{padding:4px 0;font-size:12.5px}
-  .rd-reg{display:none}
-  .rd-status{border-top:0;padding-top:2px;min-height:0;font-size:12px}
-  .rd-layer{padding:18px 16px}
-  .rd-idle{padding-top:14px}
-  .rd-idle h2{font-size:18px}
-  .rd-idle p{font-size:14.5px}
-  .rd-scan .txt{padding:50px 16px 18px;font-size:13.5px}
-  .rd-scan .txt b{font-size:22px}
-  .rd-file{padding:16px 14px 14px}
-  .rd-file header{gap:4px 12px}
-  .rd-file header h2{font-size:14px}
-  .rd-file header span{font-size:11.5px}
-  .doc{grid-template-columns:74px minmax(0,1fr);gap:4px 10px;padding:9px 4px;margin:0 -4px}
-  .doc .d{font-size:12px}
-  .doc .t{font-size:14px}
-  .doc.dec .t{font-size:14.5px}
-  .doc .q{font-size:14px}
-  .doc .src{grid-column:2;text-align:left;padding-top:0;font-size:11px}
-  .doc .src b{display:inline;margin-right:6px}
-  .doc.nf{padding:10px}
-  .pg{padding:56px 0}
-  .done-pg{padding:44px 0 48px}
-  .two{grid-template-columns:1fr;gap:32px}
-  .pol,.sectors{grid-template-columns:1fr}
-  .team li{grid-template-columns:1fr;gap:4px}
-  .team .st{order:-1}
-  .who .facts{grid-template-columns:1fr;padding:20px}
-  .write .field{max-width:none}
-  footer.foot .wrap{flex-direction:column;gap:4px}
-}
-</style>
 </head>
-<body>
-<nav class="langs" aria-label="Sprache"><a href="https://neurallogic.dk/" hreflang="en" lang="en">EN</a><a href="https://neurallogic.dk/de/" hreflang="de" lang="de" aria-current="page">DE</a><a href="https://neurallogic.dk/da/" hreflang="da" lang="da">DA</a></nav>
-
-<span data-sc-progress></span>
-<div class="sc-grain" aria-hidden="true"></div>
-
-<main id="top">
-
-<!-- ============ THE WORK: Vera narrates, Frida reads ============ -->
-<section data-sc-act="pin" data-sc-span="2.8" id="work">
-  <div data-sc-stage class="stage idle-live" id="stage">
-    <div class="wrap">
-      <div class="narr" aria-live="polite">
-        <div class="line on" data-line="idle"><span class="who">Vera · Supervisorin</span><h1>Hallo, ich bin Vera. Ich kümmere mich um die KI-Kollegen von Neural Logic.</h1><p>Unten sehen Sie Frida, meine Kollegin. Vor ihr liegen vier Archive eines Unternehmens.</p><p class="cue" id="cue">Scrollen Sie, und sehen Sie ihr bei der Arbeit zu.</p></div>
-        <div class="line" data-line="search"><span class="who">Vera</span><p class="h">Eine Frage. Sechzehntausend Dokumente in vier Archiven.</p><p>Frida liest genau so schnell, wie Sie scrollen. Hören Sie auf, wartet sie. Jedes Dokument landet bei dem Vorgang, zu dem es gehört. Nichts fällt stillschweigend unter den Tisch.</p></div>
-        <div class="line" data-line="file"><span class="who">Vera</span><p class="h">Sekunden später liegt die Akte vor Ihnen. Vollständig.</p><p>Chronologisch geordnet, wörtlich zitiert, das Original nur einen Klick entfernt. <b>Und was sie nicht finden konnte, sagt sie Ihnen offen.</b></p></div>
-      </div>
-    </div>
-    <div class="wrap" style="min-height:0;display:grid">
-    <div class="reader" id="reader" data-state="idle">
-      <header class="rd-bar">
-        <div class="rd-brand"><svg viewBox="0 0 28 28" width="22" height="22" aria-hidden="true"><circle cx="9.5" cy="14" r="6.5" fill="currentColor"/><circle cx="19" cy="14" r="6.5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg><b>Frida</b><span>Aktenleserin</span></div>
-        <div class="rd-case"><span class="rd-lbl">Vorgang</span><span class="rd-q"><span class="rd-qtext" id="qtext"></span><span class="rd-caret"></span></span></div>
-        <div class="rd-right"><span class="rd-pill">Beispieldaten</span><span class="rd-clock" id="clock">0.0 s</span></div>
-      </header>
-      <div class="rd-main">
-        <aside class="rd-rail" aria-label="Verbundene Archive und Register">
-          <div>
-            <h2 class="rd-h">Archive <b>16.863</b></h2>
-            <ul class="rd-src" id="src">
-              <li data-total="1204"><span>Datenraum</span><span class="n">1.204</span><span class="track"><span class="fill"></span></span></li>
-              <li data-total="8930"><span>Mailarchiv</span><span class="n">8.930</span><span class="track"><span class="fill"></span></span></li>
-              <li data-total="2318"><span>Buchhaltungsexport</span><span class="n">2.318</span><span class="track"><span class="fill"></span></span></li>
-              <li data-total="4411"><span>Netzlaufwerk</span><span class="n">4.411</span><span class="track"><span class="fill"></span></span></li>
-            </ul>
-          </div>
-          <div class="rd-reg">
-            <h2 class="rd-h">Register <b id="regcount"></b></h2>
-            <ol class="rd-reglist" id="reglist" aria-label="Dokumente, die diesen Vorgang betreffen"></ol>
-          </div>
-          <p class="rd-status" id="status">Bereit. Scrollen Sie los.</p>
-        </aside>
-        <section class="rd-pane" aria-label="Lesebereich">
-          <canvas class="rd-canvas" id="rain" aria-hidden="true"></canvas>
-          <div class="rd-layer rd-idle is-on" data-layer="idle"><div class="inner">
-            <h2><b>16.863</b> Dokumente in vier Archiven. Niemand hat Zeit, sie alle zu lesen.</h2>
-            <p>Verträge, Mails, Rechnungen, Protokolle, Scans. Irgendwo darin steckt die Antwort auf fast jede Frage. Sie von Hand zu suchen kostet Stunden, und ob etwas fehlt, kann niemand mit Sicherheit sagen.</p>
-            <p class="note">Vorführung mit Beispieldaten. Archive und Vorgang sind erfunden, der Mechanismus ist echt.</p>
-          </div></div>
-          <div class="rd-layer rd-scan" data-layer="search" aria-hidden="true">
-            <div class="txt"><b id="scanned">0</b>Dokumente aus vier Archiven gelesen<br><span class="sub">Jedes Dokument wird beim Lesen seinem Vorgang zugeordnet. Nichts fällt stillschweigend unter den Tisch.</span></div>
-          </div>
-          <article class="rd-layer rd-file" data-layer="file">
-            <header><h2>Lieferantenvertrag · Nordvik Components</h2><span>27 Dokumente gehören zu diesem Vorgang</span><span>5 entscheidend · 1 nicht gefunden</span><span>chronologisch</span></header>
-            <ol class="docs">
-              <li class="doc"><span class="d">21.02.2022</span><div><div class="t">Angebot, Nordvik Components</div></div><span class="src"><b>Mailarchiv</b></span></li>
-              <li class="doc"><span class="d">03.03.2022</span><div><div class="t">Mail: Vertragsentwurf</div></div><span class="src"><b>Mailarchiv</b></span></li>
-              <li class="doc dec"><span class="d">14.03.2022</span><div><div class="t">Rahmenvertrag, §4 Preise</div><div class="q">„…die Preise gelten ab der ersten Lieferung zwölf Monate lang fest…“</div></div><span class="src"><b>Datenraum</b>Verträge / Nordvik / 2022</span></li>
-              <li class="doc"><span class="d">28.03.2022</span><div><div class="t">Auftragsbestätigung 2022-041</div></div><span class="src"><b>Netzlaufwerk</b></span></li>
-              <li class="doc"><span class="d">12.04.2022</span><div><div class="t">Lieferschein</div></div><span class="src"><b>Netzlaufwerk</b></span></li>
-              <li class="doc"><span class="d">19.04.2022</span><div><div class="t">Rechnung 3902</div></div><span class="src"><b>Buchhaltung</b></span></li>
-              <li class="doc"><span class="d">30.05.2022</span><div><div class="t">Qualitätsbericht, Charge 7</div></div><span class="src"><b>Netzlaufwerk</b></span></li>
-              <li class="doc"><span class="d">08.09.2022</span><div><div class="t">Mail: Liefertermine Q4</div></div><span class="src"><b>Mailarchiv</b></span></li>
-              <li class="doc"><span class="d">17.11.2022</span><div><div class="t">Preisliste 2023</div></div><span class="src"><b>Datenraum</b></span></li>
-              <li class="doc"><span class="d">24.01.2023</span><div><div class="t">Rechnung 4108</div></div><span class="src"><b>Buchhaltung</b></span></li>
-              <li class="doc"><span class="d">06.03.2023</span><div><div class="t">Mail: Preisanfrage</div></div><span class="src"><b>Mailarchiv</b></span></li>
-              <li class="doc"><span class="d">22.06.2023</span><div><div class="t">Protokoll Lieferantengespräch</div></div><span class="src"><b>Netzlaufwerk</b></span></li>
-              <li class="doc"><span class="d">04.09.2023</span><div><div class="t">Mail: Vorschlag zur Preisindexierung</div></div><span class="src"><b>Mailarchiv</b></span></li>
-              <li class="doc dec"><span class="d">02.11.2023</span><div><div class="t">Nachtrag zu §4</div><div class="q">„…wird einmal im Jahr an den Erzeugerpreisindex angepasst…“</div></div><span class="src"><b>Datenraum</b>Verträge / Nordvik / 2023</span></li>
-              <li class="doc dec"><span class="d">09.11.2023</span><div><div class="t">Mail von Nordvik: „unterschriebenes Exemplar folgt“</div><div class="q">„…den gegengezeichneten Nachtrag schicken wir Ihnen noch diese Woche per Post…“</div></div><span class="src"><b>Mailarchiv</b>einkauf@ · Posteingang</span></li>
-              <li class="doc"><span class="d">13.12.2023</span><div><div class="t">Gutschrift 2023-19</div></div><span class="src"><b>Buchhaltung</b></span></li>
-              <li class="doc dec"><span class="d">15.01.2024</span><div><div class="t">Protokoll Einkaufsrunde</div><div class="q">„…Nordvik bestätigt den indexierten Preis ab Januar; der unterschriebene Nachtrag steht weiter aus…“</div></div><span class="src"><b>Netzlaufwerk</b>Einkauf / Nordvik / 2024</span></li>
-              <li class="doc"><span class="d">07.02.2024</span><div><div class="t">Auftragsbestätigung 2024-006</div></div><span class="src"><b>Netzlaufwerk</b></span></li>
-              <li class="doc"><span class="d">26.02.2024</span><div><div class="t">Lieferschein</div></div><span class="src"><b>Netzlaufwerk</b></span></li>
-              <li class="doc"><span class="d">11.03.2024</span><div><div class="t">Mail: Lieferung verzögert sich</div></div><span class="src"><b>Mailarchiv</b></span></li>
-              <li class="doc"><span class="d">29.04.2024</span><div><div class="t">Qualitätsbericht, Charge 12</div></div><span class="src"><b>Netzlaufwerk</b></span></li>
-              <li class="doc dec"><span class="d">21.05.2024</span><div><div class="t">Rechnung 4471</div><div class="q">„…Stückpreis 38,40 gemäß Nachtrag 2023…“</div></div><span class="src"><b>Buchhaltung</b>Kreditoren · 2024</span></li>
-              <li class="doc"><span class="d">03.06.2024</span><div><div class="t">Zahlung verbucht, Rechnung 4471</div></div><span class="src"><b>Buchhaltung</b></span></li>
-              <li class="doc"><span class="d">18.06.2024</span><div><div class="t">Mail: Erinnerung an das unterschriebene Exemplar</div></div><span class="src"><b>Mailarchiv</b></span></li>
-              <li class="doc"><span class="d">09.07.2024</span><div><div class="t">Preisliste 2024/25</div></div><span class="src"><b>Datenraum</b></span></li>
-              <li class="doc"><span class="d">22.08.2024</span><div><div class="t">Rechnung 4530</div></div><span class="src"><b>Buchhaltung</b></span></li>
-              <li class="doc"><span class="d">05.09.2024</span><div><div class="t">Mail: Jahresgespräch</div></div><span class="src"><b>Mailarchiv</b></span></li>
-              <li class="doc nf"><span class="d">Nicht gefunden</span><div><div class="t">Ein unterschriebenes Exemplar des Nachtrags von 2023.</div><div class="q">„Die Mail vom 9. November 2023 kündigt es an, die Erinnerung vom 18. Juni 2024 fragt noch einmal danach. Im Vertragsordner liegt es nicht, im Mailarchiv auch nicht. Falls es existiert, war es nicht in den Unterlagen, die ich bekommen habe.“</div></div><span class="src"><b>Durchsucht</b>Datenraum · Mailarchiv</span></li>
-            </ol>
-          </article>
-        </section>
-      </div>
-    </div>
-    </div>
+<body class="front">
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top over"><div class="wrap">
+  <a class="mark" href="/de/"><svg class="bird" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8l10 6-3 5z" fill="#C98F22"/><path d="M13 14L29 5 19 18z" fill="#F7D680"/><path d="M13 14l6 4 2 8-8-5-5 2 2-4z" fill="#F0B840"/></svg>Neural Logic</a>
+  <nav class="links" aria-label="Seiten"><a href="#films">Filme</a><a href="/de/so-funktioniert-es/">So funktioniert es</a><a href="/de/archiv-konvertierung/">Archivkonvertierung</a><a href="/de/fragen/">Fragen</a></nav>
+  <nav class="langs" aria-label="Sprache"><a href="/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/da/" hreflang="da" lang="da">DA</a></nav><a class="write" href="#contact">Schreiben Sie uns</a>
+  <details class="menu"><summary>Menü</summary><nav aria-label="Seiten"><a href="#films">Filme</a><a href="/de/so-funktioniert-es/">So funktioniert es</a><a href="/de/archiv-konvertierung/">Archivkonvertierung</a><a href="/de/fragen/">Fragen</a><a class="write" href="#contact">Schreiben Sie uns</a></nav></details>
+</div></header>
+<main id="main">
+<section class="hero" id="film-1">
+  <div class="sky" aria-hidden="true"><video muted loop playsinline preload="none" poster="/films/opening.jpg" data-wide="/films/opening.mp4" data-phone="/films/opening-phone.mp4"></video></div>
+  <div class="wrap words">
+    <h1>Die Antwort steckt<br>in Ihren Daten.<br>Frida findet sie.</h1>
+    <p>E-Mails, Verträge, Tabellen, PDFs, Netzlaufwerke und das Papier, das irgendwann jemand eingescannt hat: Frida ist eine KI-Kollegin, und sie hat alles gelesen. Fragen Sie nach einem Vorgang, und Sie bekommen ihn vollständig, wörtlich zitiert und mit dem Hinweis, was fehlt. Entscheiden tun Sie.</p>
+    <div class="act"><a class="btn big" href="#film-1-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Film ansehen</span><small>2 Minuten, mit Ton</small></a></div>
   </div>
+  <button class="still" type="button" data-pause="Hintergrund anhalten" data-play="Hintergrund abspielen" hidden>Hintergrund anhalten</button>
+  <div class="screen"><div class="player" data-film="1">
+      <video controls playsinline preload="none" poster="/films/1.jpg" aria-label="Wer ist Frida?"><source src="/films/film1-de-720.mp4" type="video/mp4" media="(max-width:800px)"><source src="/films/film1-de-1080.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="/films/film1-en.vtt"><track kind="subtitles" srclang="de" label="Deutsch" src="/films/film1-de.vtt" default><track kind="subtitles" srclang="da" label="Dansk" src="/films/film1-da.vtt"></video>
+      <a class="start" href="#film-1-0"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="lbl">Film abspielen · 2 Min.</span></a>
+      <div class="end" hidden><a class="btn" href="#film-2-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Nächster Film: Wohin gehen unsere Daten?</span></a><a class="quiet" href="#film-1-0">Noch einmal ansehen</a></div>
+    </div><button class="shut" type="button">Film schließen</button></div>
 </section>
+<nav class="programme" id="films" aria-label="Vier Filme, vier Fragen"><div class="wrap"><h2>Vier Filme, vier Fragen</h2><ol><li><a href="#film-1-0"><img src="/films/1-s.jpg" width="480" height="270" alt=""><span class="q">Wer ist Frida?</span><span class="len">2 Min.</span></a></li><li><a href="#film-2-0"><img src="/films/2-s.jpg" width="480" height="270" alt=""><span class="q">Wohin gehen unsere Daten?</span><span class="len">9 Min.</span></a></li><li><a href="#film-3-0"><img src="/films/3-s.jpg" width="480" height="270" alt=""><span class="q">Und wenn sie sich irrt?</span><span class="len">4½ Min.</span></a></li><li><a href="#film-4-0"><img src="/films/4-s.jpg" width="480" height="270" alt=""><span class="q">Und was haben wir davon?</span><span class="len">3½ Min.</span></a></li></ol>
+  <p class="note">Die Filme zeigen die Idee. Menschen und Fälle sind erfunden, die Bilder mit KI gemacht, gesprochen wird Englisch mit deutschen Untertiteln. Wie weit die echte Arbeit ist, steht <a href="#colleagues">weiter unten</a>.</p><details class="script"><summary>Den Film als Text lesen</summary><div><p><a href="#film-1-1">0:01</a> Jede Haustür da unten ... gehört mir. Na ja. Ich kümmere mich darum. Und jede Tür hat eine Geschichte. Irgendwer hat sie irgendwo aufgeschrieben. In einer Mail. In einem Telefonat. In einem verpassten Meeting. Im Mietersystem. In den Nachrichten. In einem Ordner namens: Neu, final, zwei.</p><p><a href="#film-1-25">0:25</a> Es ist alles da. Es ist immer alles da. [Dumpfes Stimmengewirr] Ich finde es nur ... nicht. Das ist Frida. Sie hat alles gelesen. Und sie weiß, wohin alles gehört.</p><p><a href="#film-1-75">1:15</a> Die Balkontür. Ich leite eine Mail weiter ... und sie bringt mir die ganze Geschichte. Und sie sagt mir, was fehlt. Die Heizung. Der Wasserschaden. Vierundzwanzig neue Wohnungen. Sie findet. Ich entscheide. Es ist vier Uhr. Ich gehe nach Hause.</p><p><a href="#film-1-116">1:56</a> Anna? Das ist genial. Aber wo gehen unsere Daten hin?</p></div></details></div></nav>
 
-<!-- ============ what just happened: the explanation, under the reader, on the ordinary page ============ -->
-<section class="pg done-pg" data-sc-act="flow"><div class="wrap">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Fertig in <b>4,2 Sekunden</b>. Von Hand, in einem echten Fall: gut eine Stunde.</h2>
-    <p class="lede">16.863 Dokumente gelesen, 27 dem Vorgang zugeordnet, die fünf entscheidenden wörtlich zitiert, und eine Lücke benannt statt übergangen. Beispieldaten, erfundener Vorgang, echter Mechanismus.</p>
-  </div>
+<section class="case" id="case"><div class="wrap">
+  <div class="say"><h2>Eine Mail hinein.<br>Der ganze Vorgang heraus.</h2><p>Eine Mieterin schreibt, dass die Balkontür immer noch nicht schließt. Anna leitet die Mail weiter. Mehr muss sie nicht tun.</p><p>Frida sieht überall nach, wo das Unternehmen Daten hat: in den Postfächern, im Mietersystem, auf den Laufwerken, in den eingescannten Ordnern. Was zu dieser Tür gehört, legt sie nach Datum geordnet vor. Ein Dokument findet sie nicht. Auch das sagt sie.</p><a class="more" href="/de/so-funktioniert-es/">So arbeitet eine Dokumenten-Kollegin</a></div>
+  <figure class="desk">
+    <div class="mail"><small>Von einer Mieterin, Birkevej 14</small><span class="sent">Weitergeleitet</span><b>Balkontür schließt immer noch nicht</b><p>Guten Tag, die Tür schließt immer noch nicht richtig. Letztes Jahr war schon jemand da. Wie geht es jetzt weiter?</p></div>
+    <ol class="papers"><li><small>2. April 2025 · PDF</small><b>Mängelbericht</b><mark>Mangel Nr. 14</mark><i></i><i></i><i></i></li><li><small>1. Mai 2025 · Scan</small><b>Übergabeprotokoll</b><mark>Tür klemmt</mark><i></i><i></i><i></i></li><li><small>4. Mai 2026 · E-Mail</small><b>Begehung nach einem Jahr</b><mark>Tür nachgestellt</mark><i></i><i></i><i></i></li><li class="gone"><b>Die Rechnung der Reparatur</b><span>fehlt</span></li></ol>
+    <div class="answer"><svg class="bird" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8l10 6-3 5z" fill="#A87414"/><path d="M13 14L29 5 19 18z" fill="#EDBE55"/><path d="M13 14l6 4 2 8-8-5-5 2 2-4z" fill="#D2982B"/></svg><p>Der Mangel war schon vor dem Einzug gemeldet, bei der Begehung nach einem Jahr wurde die Tür nachgestellt. Die Rechnung der Reparatur finde ich nicht. Ich schlage vor, sie beim Bauunternehmen anzufordern. Sie entscheiden.</p></div>
+    <figcaption>Ein erfundener Fall aus dem ersten Film.</figcaption>
+  </figure>
 </div></section>
 
-<!-- ============ THE PAGE: ordinary scroll from here ============ -->
-<section class="pg roles-pg" data-sc-act="flow"><div class="wrap two">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Zwei Rollen, eine Grenze.</h2>
-    <p class="lede">Frida liest Ihre Dokumente. Bei ihr zählt, <b>wo</b> sie das tut: auf einem europäischen Modell, <b>Mistral</b>, betrieben in Europa unter europäischem Vertrag. Ihre Dokumente bleiben innerhalb dieser Grenze.</p>
-    <p class="lede">Ich sehe nie ein Dokument und nie einen Namen. Ich sehe nur, wie die Arbeit gelaufen ist: welche Art Frage, wie viele Dokumente, welches Wort gefehlt hat. Bei mir zählt deshalb etwas anderes: <b>wie gut ich denke</b>. Heute bin ich <b>Claude</b> von Anthropic. Jede Nacht sehe ich mir an, wie Frida gearbeitet hat, und mache sie bis zum Morgen besser.</p>
-    <p class="lede">Eine Grenze, zwei Rollen, und für beide einen guten Grund. So bauen wir jede Kollegin bei Neural Logic.</p>
-  </div>
-  <div class="roles" data-sc-in data-sc-stagger="90">
-    <div class="role"><div class="r">Vera · Supervisorin</div><h3>Sieht, wie gearbeitet wurde. Nie, woran.</h3><p>Macht die Kollegin über Nacht besser: neue Begriffe, bessere Gewohnheiten, weniger Fehlgriffe.</p><div class="tags"><span>Claude · das stärkste Modell</span><span>sieht keine Dokumente</span><span>sieht keine Namen</span></div></div>
-    <div class="bound"><span>keine Dokumente, keine Namen über diese Linie</span></div>
-    <div class="role"><div class="r">Frida · Kollegin</div><h3>Liest Ihre Dokumente. Zitiert sie. Sagt, was fehlt.</h3><p>Antwortet aus einem geprüften Register, nie aus dem Gedächtnis.</p><div class="tags"><span>Europäisches Modell · Mistral</span><span>Verarbeitung in Europa</span><span>europäischer Vertrag</span></div></div>
-  </div>
+<section class="film f2" id="film-2"><div class="wrap">
+    <div class="intro"><h2>Wohin gehen unsere Daten?</h2><p>Danach fragt der Datenschutz zuerst. Also baut Anna dem Chef ein Haus, Stockwerk für Stockwerk, und zeigt ihm, welchen Weg eine einzelne Seite nimmt.</p></div>
+    <div class="player" data-film="2">
+      <video controls playsinline preload="none" poster="/films/2.jpg" aria-label="Wohin gehen unsere Daten?"><source src="/films/film2-720.mp4" type="video/mp4" media="(max-width:800px)"><source src="/films/film2-1080.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="/films/film2-en.vtt"><track kind="subtitles" srclang="de" label="Deutsch" src="/films/film2-de.vtt" default><track kind="subtitles" srclang="da" label="Dansk" src="/films/film2-da.vtt"></video>
+      <a class="start" href="#film-2-0"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="lbl">Film abspielen · 9 Min.</span></a>
+      <div class="end" hidden><a class="btn" href="#film-3-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Nächster Film: Und wenn sie sich irrt?</span></a><a class="quiet" href="#film-2-0">Noch einmal ansehen</a></div>
+    </div>
+    <ol class="claims" aria-label="Im Film zeigen"><li><a href="#film-2-72" data-t="72"><span>Die Originale bleiben, wo sie sind. Ausgezogen wird nicht.</span><time title="Im Film zeigen">1:12</time></a></li><li><a href="#film-2-89" data-t="89"><span>Gewöhnliche Dateien liest ein einfaches Programm in Ihrem eigenen Haus. KI braucht es dafür nicht.</span><time title="Im Film zeigen">1:29</time></a></li><li><a href="#film-2-171" data-t="171"><span>Ein Scan geht verschlüsselt an einen Textleser in Frankreich. Trainiert wird damit nicht, und nach dreißig Tagen ist die Kopie gelöscht.</span><time title="Im Film zeigen">2:51</time></a></li><li><a href="#film-2-217" data-t="217"><span>Darf keine einzige Seite hinaus, zieht der Leser bei Ihnen ein.</span><time title="Im Film zeigen">3:37</time></a></li><li><a href="#film-2-338" data-t="338"><span>Jede Datei, die Frida öffnet, wird festgehalten: wann und für wen.</span><time title="Im Film zeigen">5:38</time></a></li><li><a href="#film-2-375" data-t="375"><span>Muss sie eine Expertin von außen fragen, bleiben Namen, Adressen und Kontonummern zu Hause. Ein zweites Programm prüft das nach.</span><time title="Im Film zeigen">6:15</time></a></li><li><a href="#film-2-516" data-t="516"><span>Wollen Sie uns nicht mehr, dann gehen wir. Das Haus bleibt stehen, und es gehört Ihnen.</span><time title="Im Film zeigen">8:36</time></a></li></ol>
+    <details class="script"><summary>Den Film als Text lesen</summary><div><p><a href="#film-2-0">0:00</a> Anna? Das ist genial. Aber wo gehen unsere Daten hin? Mit Häusern kennst du dich aus, oder? Ich mache seit 30 Jahren nichts anderes. Gut. Dann baue ich dir eins. Hier. Schau. Diese sechs Häuser kennst du. Unsere Mails. Das Mietersystem. Unsere Nachrichten.</p><p><a href="#film-2-26">0:26</a> Das System des Hausmeisters mit allen Kontrollen. Es gehört einer anderen Firma. Der Datenraum mit den digitalen Akten aus der Zeit, als die Wohnungen gebaut wurden. Und das Archiv. Echtes Papier in echten Ordnern. Nimm jetzt eine einzige Balkontür. Die Mail weiß, dass sie nicht schließt. Das Mietersystem weiß, wer dort wohnt. Der Hausmeister kennt die letzte Prüfung. Der Datenraum weiß, wer sie eingebaut hat.</p><p><a href="#film-2-54">0:54</a> Und der alte Mietvertrag liegt im Archiv. Und wer bringt das alles zusammen? Ich. Ich laufe von Haus zu Haus. Jedes einzelne Mal. Also baue ich noch ein Haus. Direkt daneben. Und da zieht alles ein? Nein. Die Originale bleiben, wo sie sind. Nichts zieht aus. Dieses Haus gehört uns. Unsere Papiere und Originaldateien liegen nicht darin. Es weiß, was drinsteht und wo sie sind.</p><p><a href="#film-2-87">1:27</a> Fangen wir im Erdgeschoss an. Hier sieht sich ein einfaches Programm jedes Dokument an, dort, wo es liegt, und schreibt auf, was drinsteht. Bei den meisten Dokumenten ist das einfach. Word-Dateien. Excel-Tabellen. E-Mails. Normale PDFs. Der Text ist schon drin. Dafür braucht man keine KI. Und nichts verlässt unsere Häuser. Heraus kommt eine einfache Textdatei. Man nennt sie MD-Datei.</p><p><a href="#film-2-115">1:55</a> Kein Logo, keine Spalten, keine Seitenzahlen. Nur die Wörter, in der richtigen Reihenfolge. Warum gibst du ihr nicht das PDF? Ein PDF ist fürs Auge gemacht. Das hier ist für eine Maschine gemacht. Sie liest es schneller. Und es kann weniger schiefgehen. Und sie sind nicht nur für Frida. Egal, welche KI wir in fünf Jahren nutzen: Diese Dateien sind bereit dafür.</p><p><a href="#film-2-140">2:20</a> Ein Nebenprodukt. Aber ein wertvolles. Aber manche Dokumente sind nur Bilder. Ein Scan aus dem Archiv. Ein Foto von einer Quittung. Du und ich können es lesen. Für einen Computer sind es nur Punkte. Also muss jemand aus dem Bild Text machen. Und dafür muss eine Kopie der Seite unser Haus verlassen. Halt. Sie verlässt das Haus? Ja. Also gehen wir mit und sehen, was passiert.</p><p><a href="#film-2-171">2:51</a> Die Kopie reist verschlüsselt, durch eine geschlossene Leitung. Und hier kommt sie an. Der Leser stammt von einer französischen KI-Firma. Warum gerade dieser? Zwei Gründe. Er ist europäisch. Also gilt für ihn dasselbe Datenschutzrecht wie für uns. Und genau das kann er gut: aus schwierigen Seiten sauberen Text machen. In deren Bedingungen steht, was mit unserer Seite passiert. Sie lesen sie und schicken den Text zurück.</p><p><a href="#film-2-203">3:23</a> Das Training ist abgeschaltet. Sie lernen also nichts daraus. Und sie behalten eine Kopie? Dreißig Tage, um Missbrauch des Dienstes zu erkennen. Dann wird sie gelöscht.</p><p><a href="#film-2-217">3:37</a> Und wenn unsere Compliance-Leute sagen: Keine einzige Seite darf raus? Oder die Eigentümer? Dann stellen wir einen Leser in unser eigenes Haus. Das ist mehr Arbeit, aber es geht. Jetzt haben wir eine Textdatei. Und sie bekommt einen Faden. Er führt zurück zum Original. Genau zu der Seite, genau in dem Haus. Dann kommt eine letzte Kontrolle. Fehlt eine Seite? Ist eine Zahl schwer lesbar? Dann wird das markiert, und ein Mensch sieht nach.</p><p><a href="#film-2-248">4:08</a> Nur die Textdatei geht nach oben. Das Original hat den Datenraum nie verlassen. Das ist unsere Bibliothek. Nur Textdateien, keine Originale. Es ist eine Datenbank in einem europäischen Rechenzentrum, mit unserem Namen auf dem Vertrag. Sortiert nach Haus, nach Wohnung, nach Tür. Wenn ich also nach einer Balkontür frage, sehe ich, was alle sechs Häuser darüber wissen. Zum ersten Mal.</p><p><a href="#film-2-276">4:36</a> Aber jetzt stehen da oben auch die Namen unserer Mieter. Ja. Der Text ist genauso vertraulich wie das Original. Also ist er genauso gut verschlossen. Alles ist verschlüsselt. Trüge jemand die Festplatten aus dem Gebäude, sähe er nur das hier. Ganz oben arbeitet Frida. Ich frage sie: Wann wurde diese Balkontür eingebaut? Und sie liest alles, was wir über diese Wohnung haben. Sie gibt mir die Antwort.</p><p><a href="#film-2-308">5:08</a> Mit der Seite, die es belegt. Es ist das Original. Im Datenraum, wo es immer war. Ich lese es. Und ich entscheide. Sie sagt mir auch, was fehlt. Und wenn ein fehlendes Dokument auftaucht, sagt sie es mir am nächsten Morgen.</p><p><a href="#film-2-330">5:30</a> Was sie nicht kann: eine Datei ändern, eine wegwerfen oder jemandem draußen schreiben. Und wer passt auf Frida auf? Das kannst du. Jede Datei, die sie öffnet, wird notiert. Mit Uhrzeit und für wen. Ein Beispiel. Ein Mieter schreibt mir: Die Balkontür schließt nicht. Also frage ich Frida: Wer muss sie reparieren? Frida öffnet den Mietvertrag. Er ist von 1974 und nicht ganz einfach.</p><p><a href="#film-2-364">6:04</a> In einem Paragrafen steht: der Mieter. In einem anderen: der Vermieter. Frida ist sich nicht sicher. Und wenn sie nicht sicher ist, rät sie nicht. Sie fragt eine Expertin von außen. Vera. Vera ist eines der fortschrittlichsten KI-Modelle der Welt. Zurzeit kommt sie von einer der drei führenden KI-Firmen.</p><p><a href="#film-2-387">6:27</a> Sie ist brillant. Aber sie arbeitet außerhalb unseres Hauses. Also darf sie das Problem sehen, aber nie die persönlichen Daten. Deshalb nimmt Frida zuerst die persönlichen Daten heraus. Aus dem Namen wird: Person 1. Aus der Adresse wird: Adresse 1. In unserer Branche ist eine Adresse so gut wie ein Name. Die Telefonnummer. Das Bankkonto. Einfach alles. Die Liste, wer wer ist, bleibt im Haus. Vera bekommt sie nie. Und wenn Frida etwas übersieht?</p><p><a href="#film-2-419">6:59</a> Es gibt eine zweite Kontrolle. An der Luke steht ein Wächter. Er tut nur eins: Er sucht nach persönlichen Daten, die Frida übersehen hat. Findet er welche, bleibt die Luke zu. Diese Seite ist sauber. Also geht sie raus.</p><p><a href="#film-2-437">7:17</a> Vera liest den ganzen Mietvertrag und antwortet. In Paragraf 14 geht es um das Innere der Wohnung. In Paragraf 22 um die Außentüren. Eine Balkontür ist eine Außentür. Also ist es der Vermieter. Also zahlen wir. Warte. Frida ist noch nicht fertig. Sie hat auch die Tür selbst nachgeschlagen. Zum Glück hat die Tür noch Garantie. Hier ist das Dokument, das es belegt.</p><p><a href="#film-2-464">7:44</a> Also muss der Tischler ran, der sie eingebaut hat. Und wir zahlen nichts. Und was weiß Vera jetzt? Dass irgendwer irgendwo einen sehr alten Mietvertrag hat.</p><p><a href="#film-2-479">7:59</a> Und Einbrecher? Die kommen. Sie versuchen es bei jedem Haus. Unsere Tür hat zwei Schlösser. Ein Passwort und einen Code auf dem Handy. Und drinnen liegt ein Besucherbuch. Jeder, der hereinkommt, steht darin. Und jeder, der es versucht hat. Der hier hat es um 3:12 Uhr versucht. Er kam nicht rein. Und jemand bekam einen Anruf. Und die Leute, die es gebaut haben?</p><p><a href="#film-2-504">8:24</a> Die behalten immer einen Schlüssel. Diese nicht. Sie haben ihn zurückgegeben. Wenn etwas kaputtgeht, klingeln sie. Wir öffnen, sie reparieren, wir schließen. Und es steht im Buch. Und wenn wir sie nicht mehr wollen? Dann gehen sie. Und das Haus bleibt. Es gehört uns.</p><p><a href="#film-2-524">8:44</a> Also, wo gehen unsere Daten hin? Sie bleiben zu Hause. Und wenn etwas hinausmuss, weißt du, was, wohin und warum. Hmmm. Und wenn sie sich irrt?</p><p><a href="#film-2-547">9:07</a> Mit KI gemacht. Alle Personen, Namen und Fälle sind erfunden.</p></div></details>
+  </div></section>
+<section class="film f3" id="film-3"><div class="wrap">
+    <div class="intro"><h2>Und wenn sie sich irrt?</h2><p>Das wird vorkommen. Entscheidend ist, was dann passiert. Der Chef probiert es selbst aus.</p></div>
+    <div class="player" data-film="3">
+      <video controls playsinline preload="none" poster="/films/3.jpg" aria-label="Und wenn sie sich irrt?"><source src="/films/film3-720.mp4" type="video/mp4" media="(max-width:800px)"><source src="/films/film3-1080.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="/films/film3-en.vtt"><track kind="subtitles" srclang="de" label="Deutsch" src="/films/film3-de.vtt" default><track kind="subtitles" srclang="da" label="Dansk" src="/films/film3-da.vtt"></video>
+      <a class="start" href="#film-3-0"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="lbl">Film abspielen · 4½ Min.</span></a>
+      <div class="end" hidden><a class="btn" href="#film-4-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Nächster Film: Und was haben wir davon?</span></a><a class="quiet" href="#film-3-0">Noch einmal ansehen</a></div>
+    </div>
+    <ol class="claims" aria-label="Im Film zeigen"><li><a href="#film-3-93" data-t="93"><span>Auch wenn sie falsch liegt, klingt sie völlig sicher. Genau das ist gefährlich.</span><time title="Im Film zeigen">1:33</time></a></li><li><a href="#film-3-100" data-t="100"><span>Deshalb muss sie zu allem, was sie sagt, den genauen Satz vorlegen.</span><time title="Im Film zeigen">1:40</time></a></li><li><a href="#film-3-107" data-t="107"><span>Ein Programm, das nicht denken kann, nur vergleichen, sucht diesen Satz im Original. Wort für Wort.</span><time title="Im Film zeigen">1:47</time></a></li><li><a href="#film-3-126" data-t="126"><span>Nicht gefunden? Dann geht der Entwurf zurück. Sie bekommen ihn nie zu sehen.</span><time title="Im Film zeigen">2:06</time></a></li><li><a href="#film-3-162" data-t="162"><span>Scheitern zwei Entwürfe, sagt sie: Ich weiß es nicht, bitte sehen Sie im Original nach.</span><time title="Im Film zeigen">2:42</time></a></li><li><a href="#film-3-192" data-t="192"><span>Auch einen richtigen Satz kann man falsch verstehen. Darum liest ein Mensch die Seite und entscheidet.</span><time title="Im Film zeigen">3:12</time></a></li></ol>
+    <details class="script"><summary>Den Film als Text lesen</summary><div><p><a href="#film-3-1">0:01</a> Und wenn sie sich irrt? Das wird sie. Manchmal. Das sagst du sehr ruhig. Willst du es ausprobieren? Stell ihr eine Falle. Mit Vergnügen. Das sind Kopien der Mietverträge einer Straße. Sechsunddreißig Stück. In allen steht dasselbe.</p><p><a href="#film-3-21">0:21</a> Paragraf 9: Der Mieter räumt den Schnee. Außer in diesem hier. Hier fehlt Paragraf 9. Das war ich. Jetzt geht es von 8 direkt zu 10. Das ist gemein. Danke. Frida? Der Winter kommt. Ich möchte alle 36 Mieter daran erinnern, Schnee zu räumen. Kann ich das machen?</p><p><a href="#film-3-46">0:46</a> Nicht alle. In 35 Mietverträgen steht es so, in Paragraf 9. In Nummer 17 steht nichts über Schnee. Hmmm. Sie ist gut. Ist sie. Aber zuerst lag sie falsch. Falsch? Wann? Gerade eben. Du hast es nur nie gesehen.</p><p><a href="#film-3-68">1:08</a> Das war ihr erster Entwurf. „Ja, schick es an alle 36. Paragraf 9.“ Aber Nummer 17 hat keinen Paragrafen 9. Genau. Und deshalb hat diesen Entwurf nie jemand bekommen.</p><p><a href="#film-3-85">1:25</a> 35-mal hatte sie denselben Satz gelesen. Also hat sie ihn auch bei Nummer 17 ergänzt. Menschen machen das auch. Ja. Aber sie klingt genauso sicher, wenn sie falschliegt. Das ist das Gefährliche. Also muss sie für alles, was sie sagt, den genauen Satz zeigen. Hier einen aus jedem Mietvertrag. Und ein einfaches Programm sucht jeden davon im Originaltext. Wort für Wort.</p><p><a href="#film-3-113">1:53</a> Noch eine KI? Nein. Es kann nicht denken. Es kann nur vergleichen. Deshalb geht nie die Fantasie mit ihm durch. 35 gefunden. Nummer 17: nicht gefunden. Also geht der Entwurf zurück an Frida. Also liest sie noch einmal. Diesmal nur Nummer 17, Zeile für Zeile. Paragraf 8. Paragraf 10. In diesem Mietvertrag gibt es keinen Paragrafen 9. Das Prüfprogramm prüft noch einmal.</p><p><a href="#film-3-145">2:25</a> Diesmal findet es jeden Satz, den sie zitiert. Also geht diese Antwort raus. Und das ist die, die du bekommen hast. Mit echten Mietverträgen wäre das ein falscher Brief gewesen. Und wenn vor Nummer 17 jemand ausrutscht, ist es unser Problem.</p><p><a href="#film-3-162">2:42</a> Und wenn der zweite Entwurf auch falsch ist? Dann sage ich: Ich weiß es nicht. Bitte sieh im Original nach. Und das tue ich. Und wenn sie etwas nicht lesen kann? Diese Zahl kann ich nicht lesen. 3 oder 8? Bitte sieh im Original nach. Und wenn ein Dokument fehlt? Ich habe in allen sechs Häusern gesucht. Nicht gefunden. Das heißt nicht, dass es das nicht gibt.</p><p><a href="#film-3-192">3:12</a> Und wenn der Satz stimmt, sie ihn aber falsch versteht? Das ist die gute Frage. Das merkt kein Programm. Deshalb bin ich da. Sie legt mir die Seite vor. Ich lese sie, und ich entscheide. Frida kann nichts verschicken. Nichts unterschreiben. Sie kann niemandem etwas versprechen. Und wenn du dich irrst? Ich habe immer das Original gelesen, bevor ich entscheide. Das bleibt so.</p><p><a href="#film-3-222">3:42</a> Was ändert sich dann? Das Suchen. Heute gehe ich von Haus zu Haus, bis ich die richtige Seite habe. Mit Frida ist die richtige Seite sofort da. Und wer räumt jetzt den Schnee vor Nummer 17? Du. Ich? Es steht nicht in seinem Mietvertrag. Also ist es deine Aufgabe. Den ganzen Winter? Den ganzen Winter. Moment. Den Paragrafen habe ich selbst herausgenommen.</p><p><a href="#film-3-253">4:13</a> Im echten Mietvertrag steht er noch. Du kannst die Schaufel also wegstellen. Na gut, sie hat bestanden. Und was haben wir davon?</p><p><a href="#film-3-270">4:30</a> Mit KI gemacht. Alle Personen, Namen und Fälle sind erfunden.</p></div></details>
+  </div></section>
+<section class="film f4" id="film-4"><div class="wrap">
+    <div class="intro"><h2>Und was haben wir davon?</h2><p>Wir könnten Ihnen eine Zahl nennen, wie viele Stunden Sie sparen. Sie würden sie nicht glauben, und Sie hätten recht. Also zählen wir.</p></div>
+    <div class="player" data-film="4">
+      <video controls playsinline preload="none" poster="/films/4.jpg" aria-label="Und was haben wir davon?"><source src="/films/film4-720.mp4" type="video/mp4" media="(max-width:800px)"><source src="/films/film4-1080.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="/films/film4-en.vtt"><track kind="subtitles" srclang="de" label="Deutsch" src="/films/film4-de.vtt" default><track kind="subtitles" srclang="da" label="Dansk" src="/films/film4-da.vtt"></video>
+      <a class="start" href="#film-4-0"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="lbl">Film abspielen · 3½ Min.</span></a>
+      <div class="end" hidden><a class="btn" href="#contact">Was soll eine Kollegin für Sie finden?</a><a class="quiet" href="#film-4-0">Noch einmal ansehen</a></div>
+    </div>
+    <ol class="claims" aria-label="Im Film zeigen"><li><a href="#film-4-25" data-t="25"><span>Heute: an sechs Stellen suchen, einmal telefonieren und viele Treppen steigen.</span><time title="Im Film zeigen">0:25</time></a></li><li><a href="#film-4-58" data-t="58"><span>Mit Frida: eine Frage. Das Denken bleibt, die Treppen fallen weg.</span><time title="Im Film zeigen">0:58</time></a></li><li><a href="#film-4-93" data-t="93"><span>Eine Garantie, die rechtzeitig auftaucht, ist eine Reparatur, die Sie nicht bezahlen.</span><time title="Im Film zeigen">1:33</time></a></li><li><a href="#film-4-122" data-t="122"><span>Wir zählen Ihre Stunden vorher, und wir zählen sie nachher.</span><time title="Im Film zeigen">2:02</time></a></li><li><a href="#film-4-135" data-t="135"><span>Ist die Zahl schlecht, hören wir auf. Die Bibliothek gehört trotzdem Ihnen.</span><time title="Im Film zeigen">2:15</time></a></li><li><a href="#film-4-152" data-t="152"><span>Und die Zeit bekommen die Menschen.</span><time title="Im Film zeigen">2:32</time></a></li></ol>
+    <details class="script"><summary>Den Film als Text lesen</summary><div><p><a href="#film-4-0">0:00</a> Und was haben wir davon? Welche Antwort willst du? Die schnelle oder die ehrliche? Die schnelle. Es spart uns Zeit. Wie viel? Ich weiß es nicht. Du weißt es nicht? Ich könnte eine Zahl erfinden. Würdest du mir glauben?</p><p><a href="#film-4-18">0:18</a> Nein. Gut. Dann zählen wir. Ein Mieter schreibt: Die Balkontür schließt nicht. So läuft das heute. Ich sehe in den Mails nach. Im Mietersystem. In den Nachrichten. Ich frage die Hausmeisterfirma. Und ich warte, bis sie zurückrufen. Dann das Archiv.</p><p><a href="#film-4-47">0:47</a> Dann der Datenraum. Und da ist es. Wie viele Schritte waren das? Sechs Häuser, ein Anruf und viele Treppen. Und jetzt dieselbe Tür, mit Frida. Ich stelle eine einzige Frage. Die Tür hat noch Garantie. Hier ist das Dokument, das es belegt. Ich lese es, und ich entscheide. Wie immer. Das Denken bleibt also. Und die Treppen fallen weg.</p><p><a href="#film-4-76">1:16</a> Genau. Das ist eine Tür. Wie viele haben wir im Jahr? Türen. Heizungen. Schlüssel. Wasserrechnungen. Du unterschreibst sie. Sag du es mir. Zu viele. Und diese Tür kostet uns nichts. Weil die Garantie rechtzeitig gefunden wurde. Und wenn du im Urlaub bist? Heute rufst du mich am Strand an. Das war ein einziges Mal.</p><p><a href="#film-4-106">1:46</a> Dreimal. Mit Frida fragst du sie. Und du bekommst dieselbe Seite wie ich. Und was kostet das? Geld, um es zu bauen. Und Geld jeden Monat. Umsonst bekommt das niemand. Woher weiß ich dann, ob es sich lohnt? Wir fangen klein an. Eine Straße. Wir zählen unsere Stunden vorher, und wir zählen sie nachher. Dann hast du eine echte Zahl.</p><p><a href="#film-4-135">2:15</a> Und wenn die Zahl schlecht ist? Dann hören wir auf. Und die Bibliothek gehört trotzdem uns. Das ist fair. Und was machst du mit der ganzen Zeit?</p><p><a href="#film-4-152">2:32</a> Komm. Ich zeige es dir. Von da oben kenne ich diese Stadt nur aus Dokumenten. Sie sind also Anna. Ich kenne Sie nur aus Briefen. Und ich kenne Sie nur von Ihrer Balkontür. Schließt sie jetzt?</p><p><a href="#film-4-176">2:56</a> Der Tischler war heute Morgen da. Kaffee? Wir haben Zeit. Ist das Nummer 17? Paragraf 9. Das haben wir also davon. Das hier. Und die Zahl, wenn wir gezählt haben.</p><p><a href="#film-4-209">3:29</a> Mit KI gemacht. Alle Personen, Namen und Fälle sind erfunden.</p></div></details>
+  </div></section>
+
+<section class="begin" id="start"><div class="wrap">
+  <div class="intro"><h2>Fangen Sie mit einer Straße an.</h2><p>Der erste Vertrag ist mit Absicht klein: ein echter Teil Ihrer Daten, echte Fälle, ein vereinbartes Ende. Sie entscheiden danach, was sich in Ihren eigenen Daten gefunden hat, nicht nach Folien.</p></div>
+  <ol class="steps"><li><h3>Auswählen</h3><p>Eine Straße, eine Mandantengruppe, eine Produktlinie. Sie legen schriftlich fest, welche Daten gelesen werden dürfen. Alles andere bleibt zu.</p></li><li><h3>Zählen</h3><p>Ihre Leute schreiben auf, wie viele Stunden das Suchen heute kostet. Dann machen sie dieselbe Arbeit mit Frida und schreiben wieder mit.</p></li><li><h3>Entscheiden</h3><p>Jetzt haben Sie eine echte Zahl. Machen Sie weiter, oder hören Sie auf und behalten Sie Archiv, Register und Glossar. Damit kann jede KI arbeiten, die Sie später wählen.</p></li></ol>
+  <p class="links"><a class="more" href="/de/archiv-konvertierung/">Was Ihnen nach der ersten Phase bleibt</a><a class="more" href="/de/fragen/">Kosten, Haftung und andere Fragen</a></p>
 </div></section>
 
-<section class="pg rail-pg" data-sc-act="flow"><div class="wrap">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Damit Sie sich darauf verlassen können.</h2>
-    <p class="lede">Sieben Zusagen, die in jedem Vertrag stehen.</p>
-  </div>
-  <ul class="pol" data-sc-in data-sc-stagger="60">
-    <!-- The commitments come from commitments.json through build/front.py. -->
-    <li><span class="k">Entscheidungen</span><span class="v">Menschen</span><span class="e">Die Kollegin legt die Fakten auf den Tisch. Entscheiden tut ein Mensch.</span></li>
-    <li><span class="k">Schreiben in Ihre Systeme</span><span class="v">Aus</span><span class="e">Wird nur eingeschaltet, wenn Sie es wollen und die Regeln es erlauben.</span></li>
-    <li><span class="k">Aussagen über Personen</span><span class="v">Nie</span><span class="e">Akten über Sachen: Gebäude, Produkte, Verträge, Vorgänge. Keine Noten, keine Ranglisten, keine Prognosen über Menschen.</span></li>
-    <li><span class="k">Verarbeitung</span><span class="v">Europa</span><span class="e">Unter einem Auftragsverarbeitungsvertrag. Gelesen wird erst, wenn Sie schriftlich zugestimmt haben.</span></li>
-    <li><span class="k">Jedes Zitat</span><span class="v">Geprüft</span><span class="e">Wort für Wort mit der Quelle abgeglichen, bevor es Sie erreicht. Passt es nicht, bleibt es zurück, und Sie erfahren davon.</span></li>
-    <li><span class="k">Das Archiv</span><span class="v">Ihres</span><span class="e">Die Konvertierung macht aus Ihren Akten ein geprüftes, adressierbares Archiv, das mit jedem Sprachmodell funktioniert. Gehen wir getrennte Wege, bleibt alles bei Ihnen.</span></li>
-    <li><span class="k">Die erste Phase</span><span class="v">Steht für sich</span><span class="e">Sie macht aus Ihren Akten das geprüfte, maschinenlesbare Archiv, das jede KI der nächsten Jahre ohnehin braucht. Kleiner Vertrag, Ihre echten Fälle, und nach jeder Phase können Sie aufhören und behalten, was entstanden ist.</span></li>
-  </ul>
+<section class="vows" id="commitments"><div class="wrap">
+  <h2>Sieben Zusagen, die in jedem Vertrag stehen.</h2>
+  <dl><div><dt>Entscheidungen<b>Menschen</b></dt><dd>Die Kollegin legt die Fakten auf den Tisch. Entscheiden tut ein Mensch.</dd></div><div><dt>Schreiben in Ihre Systeme<b>Aus</b></dt><dd>Wird nur eingeschaltet, wenn Sie es wollen und die Regeln es erlauben.</dd></div><div><dt>Aussagen über Personen<b>Nie</b></dt><dd>Akten über Sachen: Gebäude, Produkte, Verträge, Vorgänge. Keine Noten, keine Ranglisten, keine Prognosen über Menschen.</dd></div><div><dt>Verarbeitung<b>Europa, eine Ausnahme</b></dt><dd>Unter einem Auftragsverarbeitungsvertrag und erst, wenn Sie schriftlich zugestimmt haben. Die Ausnahme: Eine schwierige Frage kann an ein Expertenmodell außerhalb Europas gehen, mit Platzhaltern statt Namen, Adressen und Nummern.</dd></div><div><dt>Jedes Zitat<b>Geprüft</b></dt><dd>Wort für Wort mit der Quelle abgeglichen, bevor es Sie erreicht. Passt es nicht, bleibt es zurück, und Sie erfahren davon.</dd></div><div><dt>Das Archiv<b>Ihres</b></dt><dd>Die Konvertierung macht aus Ihren Akten ein geprüftes, adressierbares Archiv, das mit jedem Sprachmodell funktioniert. Gehen wir getrennte Wege, bleibt alles bei Ihnen.</dd></div><div><dt>Die erste Phase<b>Steht für sich</b></dt><dd>Sie macht aus Ihren Akten das geprüfte, maschinenlesbare Archiv, das jede KI der nächsten Jahre ohnehin braucht. Kleiner Vertrag, Ihre echten Fälle, und nach jeder Phase können Sie aufhören und behalten, was entstanden ist.</dd></div></dl>
 </div></section>
 
-<section class="pg rail-pg" data-sc-act="flow"><div class="wrap">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Woran wir gerade arbeiten.</h2>
-    <p class="lede">Echte Arbeit, und wie weit sie ist.</p>
-  </div>
-  <ul class="team" data-sc-in data-sc-stagger="70">
-    <li><span class="nm">Frida</span><span class="wh">Eine Dokumenten-Kollegin für alle, die Vermögenswerte verwalten, samt dem Papierberg dazu: Verträge, Protokolle, Schriftverkehr, Rechnungen. Der erste Vertrag ist der Beweis, an echten Fällen.</span><span class="st prep">In Vorbereitung</span></li>
-    <li><span class="nm">Vera</span><span class="wh">Fridas Supervisorin. Sieht jede Nacht, wie die Arbeit gelaufen ist, nie ein Dokument, nie einen Namen, und macht Frida bis zum nächsten Morgen besser. Diese Rolle wird hinter jeder Kollegin stehen, die wir ausliefern.</span><span class="st prep">In Vorbereitung</span></li>
-    <li><span class="nm">Pia</span><span class="wh">Eine Katalog-Kollegin für Webshops, die von Lieferantendaten leben. Jeden Tag liest sie den Feed des Lieferanten, hält die Produkte im Shop auf dem neuesten Stand und meldet, was sich geändert hat und was sie nicht klären konnte. Läuft täglich in einem Shop, der uns selbst gehört.</span><span class="st">Live, täglich</span></li>
-    <li><span class="nm">Als Nächstes</span><span class="wh">Eine Kollegin, die innerhalb weniger Tage am eigenen Fall eines Interessenten arbeitet. So entscheidet er anhand von Ergebnissen, nicht anhand von Folien. Und Pia für Shops, die nicht uns gehören.</span><span class="st prep">Im Test bei uns selbst</span></li>
-  </ul>
+<section class="team" id="colleagues"><div class="wrap">
+  <h2>Wer hier arbeitet und wie weit sie sind.</h2>
+  <ul><li><h3>Frida</h3><p>Dokumenten-Kollegin für alle, die Vermögenswerte verwalten, und für die Daten, die dabei anfallen, von der E-Mail bis zum eingescannten Vertrag. Der erste Vertrag ist der Beweis, an echten Fällen.</p><span class="st">In Vorbereitung</span></li><li><h3>Vera</h3><p>Die Expertin von außen. Wenn sich zwei Klauseln zu widersprechen scheinen, fragt Frida sie. Vera liest den Text mit Platzhaltern statt Namen und antwortet.</p><span class="st">In Vorbereitung</span></li><li class=live><h3>Pia</h3><p>Katalog-Kollegin für Webshops, die von Lieferantendaten leben. Sie liest jeden Tag den Feed des Lieferanten, hält die Produkte aktuell und meldet, was sie nicht klären konnte. <a href="/prices/" hreflang="en">Preise für den Shop-Betrieb (auf Englisch)</a></p><span class="st">Live, täglich, in einem eigenen Shop</span></li><li><h3>Als Nächstes</h3><p>Eine Kollegin, die innerhalb weniger Tage an Ihrem eigenen Fall arbeitet, damit Ergebnisse entscheiden. Und Pia für Shops, die nicht uns gehören.</p><span class="st">Im Test bei uns selbst</span></li></ul>
 </div></section>
 
-<section class="pg rail-pg" data-sc-act="flow"><div class="wrap">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Wo das hingehört.</h2>
-    <p class="lede">In jedes Unternehmen, dessen Wissen in Akten steckt, die niemand mehr liest. Die Dokumente sind verschieden, der Mechanismus ist derselbe.</p>
-    <p class="lede">Und ganz gleich, wie Sie entscheiden: Nach der ersten Phase haben Sie maschinenlesbare Akten, die jede zukünftige KI lesen kann.</p>
-  </div>
-  <ul class="sectors" data-sc-in data-sc-stagger="50">
-    <li><span class="sn">Immobilien- und Vermögensverwaltung</span><span class="sd">Mietverträge, Übergabeprotokolle, Begehungsberichte, Mieterkorrespondenz</span></li>
-    <li><span class="sn">Kanzleien und Steuerberatung</span><span class="sd">Mandantenakten, Einreichungen, Mandatsvereinbarungen, jahrelanger Schriftverkehr</span></li>
-    <li><span class="sn">Versicherungen</span><span class="sd">Policen, Schadenakten, Gutachten, Nachträge</span></li>
-    <li><span class="sn">Handel und Großhandel</span><span class="sd">Lieferantenverträge, Preislisten, Auftragsbestätigungen, Rechnungen</span></li>
-    <li><span class="sn">Ingenieurbüros und Bau</span><span class="sd">Stücklisten, Zeichnungen, Baustellenprotokolle, Nachträge</span></li>
-    <li><span class="sn">Agenturen und Studios</span><span class="sd">Briefings, Angebote, Freigaben, Änderungswünsche</span></li>
-  </ul>
+<section class="fits" id="fits"><div class="wrap">
+  <h2>Überall, wo die Antwort in Daten steckt, die niemand mehr liest.</h2>
+  <ul><li><a href="/de/fuer/immobilienverwaltung/"><h3>Immobilien- und Vermögensverwaltung</h3><p>Mietverträge, Übergabeprotokolle, Begehungsberichte</p></a></li><li><a href="/de/fuer/kanzleien/"><h3>Kanzleien und Steuerberatung</h3><p>Mandantenakten, Einreichungen, jahrelanger Schriftverkehr</p></a></li><li><div><h3>Versicherungen</h3><p>Policen, Schadenakten, Gutachten</p></div></li><li><div><h3>Handel und Großhandel</h3><p>Lieferantenverträge, Preislisten, Rechnungen</p></div></li><li><div><h3>Ingenieurbüros und Bau</h3><p>Zeichnungen, Baustellenprotokolle, Nachträge</p></div></li><li><div><h3>Agenturen und Studios</h3><p>Briefings, Angebote, Freigaben</p></div></li></ul>
 </div></section>
 
-<section class="pg who" data-sc-act="flow"><div class="wrap two">
-  <div class="sc-stack" data-sc-in data-sc-stagger="70">
-    <h2>Ein Unternehmen, zwei Namen.</h2>
-    <p class="lede">Hinter Neural Logic steht Thomas Möller, Gründer und Geschäftsführer der Axon Trade ApS in Kopenhagen. Wir arbeiten auf Dänisch, Deutsch und Englisch. Und wir zeigen Ihnen lieber eine Kollegin, die an Ihrem eigenen Fall arbeitet, als eine Folie darüber.</p>
-    <form class="write" action="mailto:info@neurallogic.dk" method="get" enctype="text/plain">
-      <label for="msg">Schreiben Sie uns</label>
-      <div class="field"><input id="msg" name="subject" type="text" placeholder="Was soll eine Kollegin für Sie finden?" autocomplete="off"><button type="submit">Senden</button></div>
-      <small>Öffnet Ihr Mailprogramm mit einer Nachricht an info@neurallogic.dk; die Zeile oben wird zum Betreff. Gespeichert wird hier nichts.</small>
-    </form>
-  </div>
-  <div class="facts" data-sc-in data-sc-stagger="50">
-    <div><b>Unternehmen</b><span>Axon Trade ApS</span></div>
-    <div><b>Registernummer</b><span>CVR 45 92 07 63</span></div>
-    <div><b>Anschrift</b><span>Njalsgade 21F, 2.<br>2300 København S · Dänemark</span></div>
-    <div><b>Kontakt</b><span><a href="mailto:info@neurallogic.dk">info@neurallogic.dk</a></span></div>
-    <div><b>Eingetragen</b><span>Dänische Unternehmensbehörde (Erhvervsstyrelsen) · gegründet am 18. September 2025</span></div>
-    <div><b>Marke</b><span>Neural Logic ist eine Marke der Axon Trade ApS. Verträge, Rechnungen und der Auftragsverarbeitungsvertrag laufen auf den Firmennamen.</span></div>
-  </div>
+<section class="contact" id="contact"><div class="wrap">
+  <div class="card"><h2>Was soll eine Kollegin für Sie finden?</h2><p>Sagen Sie uns, welche Daten Sie haben und was Sie daraus wissen möchten. Thomas Möller, der Gründer von Neural Logic, liest Ihre Nachricht und antwortet Ihnen. Auf Deutsch, Dänisch oder Englisch.</p>
+  <form action="mailto:info@neurallogic.dk" method="get"><label for="q">Ihre Frage</label>
+    <div><input id="q" name="subject" type="text" autocomplete="off" placeholder="Alles, was wir haben zu …"><button class="btn" type="submit">Mail schreiben</button></div>
+    <small>Öffnet Ihr Mailprogramm mit einer Nachricht an info@neurallogic.dk. Gespeichert wird hier nichts.</small></form></div>
 </div></section>
-
 </main>
-
-<footer class="foot"><div class="wrap"><span><a href="/de/so-funktioniert-es/">So funktioniert es</a> · <a href="/de/archiv-konvertierung/">Ihr Archiv maschinenlesbar machen</a> · <a href="/de/fragen/">Fragen und Antworten</a> · <a href="/de/fuer/immobilienverwaltung/">Für Immobilien- und Vermögensverwaltung</a> · <a href="/de/fuer/kanzleien/">Für Kanzleien und Steuerberatung</a></span></div><div class="wrap"><span>© Axon Trade ApS · Neural Logic</span><span>Kopenhagen · info@neurallogic.dk</span></div></footer>
-
-<script src="/scrollcraft.js" onerror="document.documentElement.classList.add('sc-off')"></script>
-<script>
-if (window.ScrollCraft) { document.documentElement.classList.remove('sc-off'); ScrollCraft.mount(document.body); }
-else document.documentElement.classList.add('sc-off');
-if (window.ScrollCraft)
-(function () {
-  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var act = document.getElementById('work'), stage = document.getElementById('stage'), reader = document.getElementById('reader');
-  var q = document.getElementById('qtext'), clock = document.getElementById('clock'), status = document.getElementById('status'), cue = document.getElementById('cue');
-  var scanned = document.getElementById('scanned'), regcount = document.getElementById('regcount'), reglist = document.getElementById('reglist');
-  var srcs = Array.prototype.slice.call(document.querySelectorAll('#src li'));
-  var rows = Array.prototype.slice.call(document.querySelectorAll('.doc'));
-  var layers = {}; Array.prototype.forEach.call(reader.querySelectorAll('.rd-layer'), function (l) { layers[l.dataset.layer] = l; });
-  var lines = {}; Array.prototype.forEach.call(document.querySelectorAll('.narr .line'), function (l) { lines[l.dataset.line] = l; });
-  var QUERY = 'Alles, was wir zum Lieferantenvertrag mit Nordvik Components haben.';
-  var fmt = function (n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }; /* 16.863: the reader is Danish or German (Lead, 2026-09-04) */
-  var clamp = function (x, a, b) { return x < a ? a : x > b ? b : x; };
-  var ease = function (t) { return 1 - Math.pow(1 - t, 3); };
-  var smooth = function (t) { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); };
-
-  /* The register in the rail is the same 27 documents as the file, one line each, read from the file's own markup. */
-  rows.forEach(function (r) {
-    if (r.classList.contains('nf')) return;
-    var li = document.createElement('li');
-    li.innerHTML = '<span class="d">' + r.querySelector('.d').textContent + '</span><span>' + r.querySelector('.t').textContent + ' <span class="s">· ' + r.querySelector('.src b').textContent + '</span></span>';
-    reglist.appendChild(li);
-  });
-  var regs = Array.prototype.slice.call(reglist.children);
-
-  /* The rain (Lead, 2026-09-04): nothing in the idle pane. It starts the moment the question is complete, falls as fast
-     as the hand scrolls and hangs when the hand stops, lasts exactly as long as the counting, and fades on its own clock
-     from the moment the counter reaches 16.863. Streams respawn at the top: it never runs dry. */
-  var canvas = document.getElementById('rain'), ctx = canvas.getContext('2d'), cols = [], rainA = 0, lastA = -1, cleared = true, lastY = scrollY, tail = 0;
-  var GLYPHS = '0123456789§.,:;/-ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzæøå€';
-  function sizeRain() {
-    var r = canvas.parentElement.getBoundingClientRect(); canvas.width = Math.max(1, Math.round(r.width)); canvas.height = Math.max(1, Math.round(Math.min(r.height, innerHeight)));
-    cols = []; var n = Math.floor(canvas.width / 20);
-    for (var i = 0; i < n; i++) cols.push({ x: 10 + i * 20, y: Math.random() * canvas.height, v: 0.6 + Math.random() * 0.8, len: 8 + Math.floor(Math.random() * 10), seed: Math.floor(Math.random() * 997) });
-    lastA = -1;
-  }
-  function drawRain() {
-    var dy = scrollY - lastY; lastY = scrollY;
-    var step = Math.abs(dy) * 1.15 + tail; tail = Math.abs(dy) * 0.35 + tail * 0.86; if (tail < 0.05) tail = 0;
-    var moving = step > 0.2;
-    if (rainA <= 0.005) { if (!cleared) { ctx.clearRect(0, 0, canvas.width, canvas.height); cleared = true; } lastA = rainA; return; }
-    if (!moving && rainA === lastA) return; /* the hand is still: the rain hangs where it is */
-    lastA = rainA; cleared = false;
-    var H = canvas.height; ctx.clearRect(0, 0, canvas.width, H); ctx.font = '13px ui-monospace, Menlo, monospace'; ctx.textAlign = 'center';
-    for (var i = 0; i < cols.length; i++) {
-      var c = cols[i]; if (moving) c.y += step * c.v;
-      if (c.y - c.len * 16 > H) { c.y = -Math.random() * 300; c.v = 0.6 + Math.random() * 0.8; }
-      var row = Math.floor(c.y / 16);
-      for (var k = 0; k < c.len; k++) {
-        var yy = c.y - k * 16; if (yy < -16 || yy > H + 16) continue;
-        var a = (k === 0 ? 0.55 : 0.28 * (1 - k / c.len)) * rainA;
-        ctx.fillStyle = 'rgba(150,223,201,' + a.toFixed(3) + ')';
-        ctx.fillText(GLYPHS[(i * 7 + k * 3 + c.seed + row) % GLYPHS.length], c.x, yy); /* the glyphs turn over as the column advances, not with the clock */
-      }
-    }
-  }
-
-  var lastState = '', lastQ = -1, lastReg = -1, moved = false, open = false, pinTravel = 1, landed = 0, landAt = 0;
-  var spanVh = (parseFloat(act.getAttribute('data-sc-span')) || 2.8) * 100;
-  function setState(name) { for (var k in layers) layers[k].classList.toggle('is-on', k === name); for (var k2 in lines) lines[k2].classList.toggle('on', k2 === name); reader.dataset.state = name; }
-  function on(list, n) { list.forEach(function (el, i) { el.classList.toggle('on', i < n); }); }
-  addEventListener('scroll', function () { if (!moved && scrollY > 8) { moved = true; stage.classList.remove('idle-live'); } }, { passive: true });
-
-  /* The pinned act holds idle and search. The file is the release: the stage opens to the file's full height and the page
-     scrolls on through it. The act grows by exactly the stage's extra height, so the pin lets go at the same scroll
-     position as before and nothing jumps. Closing (the reader scrolls back up) hands the height back to the engine's span. */
-  function setOpen(o) {
-    if (o === open) return; open = o; stage.classList.toggle('open', o);
-    act.style.height = o ? (pinTravel + stage.offsetHeight) + 'px' : spanVh + 'vh';
-  }
-  addEventListener('resize', function () { sizeRain(); pinTravel = Math.max(1, act.offsetHeight - innerHeight); if (open) act.style.height = (pinTravel + stage.offsetHeight) + 'px'; }, { passive: true });
-
-  /* Timeline of the pinned act: idle (the question types itself, from the first pixel of scroll) 0..0.36, search (the
-     counting; the rain) 0.36..0.93, file (the landing, then the release) 0.93..1. No dead scroll anywhere in it. */
-  function frame(t) {
-    var vh = innerHeight, r = act.getBoundingClientRect();
-    if (!open) pinTravel = Math.max(1, act.offsetHeight - vh);
-    var p = clamp(-r.top / pinTravel, 0, 1), st, lp, elapsed = 0;
-    if (p < 0.36) { st = 'idle'; lp = p / 0.36; } else if (p < 0.93) { st = 'search'; lp = (p - 0.36) / 0.57; } else { st = 'file'; lp = (p - 0.93) / 0.07; }
-    if (st !== lastState) { setState(st); lastState = st; }
-    setOpen(st === 'file');
-    if (open && Math.abs(act.offsetHeight - (pinTravel + stage.offsetHeight)) > 2) act.style.height = (pinTravel + stage.offsetHeight) + 'px';
-    if (st === 'idle') {
-      var n = Math.floor(clamp(lp / 0.97, 0, 1) * QUERY.length); if (n !== lastQ) { q.textContent = QUERY.slice(0, n); lastQ = n; }
-      status.textContent = !moved ? 'Bereit. Scrollen Sie los.' : n < QUERY.length ? 'Frage wird eingegeben…' : 'Ready.';
-      /* the cue fades at the speed of the hand: gone within the first third of the idle span, back if the reader returns to the top */
-      if (moved) cue.style.opacity = (1 - clamp(lp / 0.4, 0, 1)).toFixed(2);
-      srcs.forEach(function (li) { li.style.setProperty('--f', 0); li.querySelector('.n').textContent = fmt(+li.dataset.total); });
-      scanned.textContent = '0'; on(regs, 0); regcount.textContent = '';
-    } else if (st === 'search') {
-      if (lastQ !== QUERY.length) { q.textContent = QUERY; lastQ = QUERY.length; }
-      var read = 0; srcs.forEach(function (li, k) { var tot = +li.dataset.total, f = ease(clamp((lp - k * 0.19) / 0.35, 0, 1)); li.style.setProperty('--f', f.toFixed(3)); li.querySelector('.n').textContent = fmt(tot * f) + ' / ' + fmt(tot); read += tot * f; });
-      scanned.textContent = fmt(read);
-      var nr = Math.floor(smooth((lp - 0.03) / 0.85) * regs.length); if (nr !== lastReg) { on(regs, nr); lastReg = nr; } regcount.textContent = nr ? nr + ' of 27' : '';
-      status.textContent = lp < 0.22 ? 'Datenraum wird gelesen…' : lp < 0.42 ? 'Mailarchiv wird gelesen…' : lp < 0.61 ? 'Buchhaltungsexport wird gelesen…' : lp < 0.8 ? 'Netzlaufwerk wird gelesen…' : lp < 0.92 ? '27 Dokumente gehören zu diesem Vorgang.' : '27 Dokumente werden nach Datum sortiert.';
-      elapsed = 0.3 + lp * 3.3;
-    } else {
-      if (lastReg !== regs.length) { on(regs, regs.length); lastReg = regs.length; } regcount.textContent = '27';
-      srcs.forEach(function (li) { li.style.setProperty('--f', 1); li.querySelector('.n').textContent = fmt(+li.dataset.total); });
-      /* the file lands as one cascade on its own clock: a row every 45 ms, each as soon as it is in view. Rows below the fold land when the page brings them up. */
-      var lim = vh * 0.96;
-      while (landed < rows.length && t - landAt >= 45 && rows[landed].getBoundingClientRect().top < lim) { rows[landed].classList.add('on'); landed++; landAt = t; }
-      elapsed = 3.6 + 0.6 * landed / rows.length;
-      status.textContent = landed < rows.length ? 'Die Akte wird chronologisch aufgebaut…' : 'Fertig. 5 entscheidende Dokumente, 1 nicht gefunden.';
-    }
-    if (st !== 'file' && landed) { rows.forEach(function (el) { el.classList.remove('on'); }); landed = 0; }
-    clock.textContent = elapsed.toFixed(1) + ' s';
-    reader.setAttribute('data-sc-verify-state', [st, q.textContent.length, scanned.textContent, regcount.textContent, landed, clock.textContent, status.textContent].join('|'));
-    if (st === 'file' && landed === rows.length) reader.setAttribute('data-sc-verify-hold', 'true'); else reader.removeAttribute('data-sc-verify-hold');
-    /* rain only while reading: in quickly once the question stands, full through the counting, and OFF the moment the
-       counter reaches 16.863 (lp 0.92). The fade-out runs on its own clock (~0.4 s), not on the scroll: a reader who
-       stops exactly at 16.863 must see the rain go, and a scroll-driven fade could never finish for them. */
-    var target = st === 'search' && lp < 0.92 ? smooth(lp / 0.08) : 0;
-    rainA += (target - rainA) * 0.14; if (Math.abs(target - rainA) < 0.004) rainA = target;
-    if (!reduced) drawRain(); else rainA = 0;
-    requestAnimationFrame(frame);
-  }
-  sizeRain();
-  requestAnimationFrame(frame);
-})();
-</script>
+<footer class="foot"><div class="wrap">
+  <div><a class="mark" href="/de/"><svg class="bird" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8l10 6-3 5z" fill="#C98F22"/><path d="M13 14L29 5 19 18z" fill="#F7D680"/><path d="M13 14l6 4 2 8-8-5-5 2 2-4z" fill="#F0B840"/></svg>Neural Logic</a><p>Neural Logic ist eine Marke der Axon Trade ApS. Verträge, Rechnungen und der Auftragsverarbeitungsvertrag laufen auf den Firmennamen.</p></div>
+  <ul><li><a href="/de/so-funktioniert-es/">So funktioniert es</a></li><li><a href="/de/archiv-konvertierung/">Archivkonvertierung</a></li><li><a href="/de/fragen/">Fragen</a></li></ul>
+  <ul><li><a href="/de/fuer/immobilienverwaltung/">Immobilienverwaltung</a></li><li><a href="/de/fuer/kanzleien/">Kanzleien und Steuerberatung</a></li><li><a href="/prices/">Preise für den Shop-Betrieb (EN)</a></li></ul>
+  <address>Axon Trade ApS<br>Njalsgade 21F, 2.<br>2300 København S · Dänemark<br>CVR 45 92 07 63<br>Gegründet am 18. September 2025<br><a href="mailto:info@neurallogic.dk">info@neurallogic.dk</a></address>
+</div></footer>
+<script src="/assets/front.js?v=2aa1acb1" defer></script>
 <!-- Visitor counter, our own and cookieless: sends the page path, the referring site and the browser
      language to our own brain. No cookie, no identifier, no IP address stored; nothing personal, so the
      page needs no consent banner. Source: Supabase edge function web-hit. -->

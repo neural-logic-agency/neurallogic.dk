@@ -45,17 +45,17 @@
     },
     {
       "key": "Processing",
-      "value": "Europe",
-      "page": "Under a data-processing agreement. Nothing is read before you have said so in writing.",
-      "plain": "Processing in Europe under a data-processing agreement. Nothing is read before the client has agreed in writing.",
+      "value": "Europe, one exception",
+      "page": "Under a data-processing agreement, and only after your written yes. The exception: a difficult question can go to an expert model outside Europe, with placeholders instead of names, addresses and numbers.",
+      "plain": "Processing in Europe under a data-processing agreement. Nothing is read before the client has agreed in writing. One exception: a difficult question can go to an expert model outside Europe, with placeholders instead of names, addresses, phone numbers and account numbers.",
       "key_de": "Verarbeitung",
-      "value_de": "Europa",
-      "page_de": "Unter einem Auftragsverarbeitungsvertrag. Gelesen wird erst, wenn Sie schriftlich zugestimmt haben.",
-      "plain_de": "Verarbeitung in Europa, unter einem Auftragsverarbeitungsvertrag. Gelesen wird erst, wenn der Kunde schriftlich zugestimmt hat.",
+      "value_de": "Europa, eine Ausnahme",
+      "page_de": "Unter einem Auftragsverarbeitungsvertrag und erst, wenn Sie schriftlich zugestimmt haben. Die Ausnahme: Eine schwierige Frage kann an ein Expertenmodell außerhalb Europas gehen, mit Platzhaltern statt Namen, Adressen und Nummern.",
+      "plain_de": "Verarbeitung in Europa, unter einem Auftragsverarbeitungsvertrag. Gelesen wird erst, wenn der Kunde schriftlich zugestimmt hat. Eine Ausnahme: Eine schwierige Frage kann an ein Expertenmodell außerhalb Europas gehen, mit Platzhaltern statt Namen, Adressen, Telefon- und Kontonummern.",
       "key_da": "Behandling",
-      "value_da": "Europa",
-      "page_da": "Under en databehandleraftale. Der læses først, når du har sagt ja på skrift.",
-      "plain_da": "Behandling i Europa under en databehandleraftale. Der læses først, når kunden har sagt ja på skrift."
+      "value_da": "Europa, én undtagelse",
+      "page_da": "Under en databehandleraftale, og først når du har sagt ja på skrift. Undtagelsen: Et svært spørgsmål kan sendes til en ekspertmodel uden for Europa, med pladsholdere i stedet for navne, adresser og numre.",
+      "plain_da": "Behandling i Europa under en databehandleraftale. Der læses først, når kunden har sagt ja på skrift. Én undtagelse: Et svært spørgsmål kan sendes til en ekspertmodel uden for Europa, med pladsholdere i stedet for navne, adresser, telefonnumre og kontonumre."
     },
     {
       "key": "Every quotation",

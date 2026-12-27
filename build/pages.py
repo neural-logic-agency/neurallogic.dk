@@ -23,6 +23,7 @@ from content_conversion import CONVERSION_DA, CONVERSION_DE, CONVERSION_EN  # no
 from content_de import HOW_IT_WORKS_DE, LAW_DE, PROPERTY_DE, QUESTIONS_DE  # noqa: E402
 from content_da import HOW_IT_WORKS_DA, LAW_DA, PROPERTY_DA, QUESTIONS_DA  # noqa: E402
 from content_prices import PRICES_EN, PRICES_VALID_FROM  # noqa: E402
+from chrome import NAV, footer, head_common, header  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://neurallogic.dk"
@@ -31,9 +32,7 @@ SITE = "https://neurallogic.dk"
 
 HOW_IT_WORKS = [
     ("h2", "What you hand over"),
-    ("p", "A copy. Not a migration, not a new system to move into, not a year of preparation. "
-          "A daily copy of the archives you already keep: the data room, the mail archive, the "
-          "accounting export, the shared drive, the scans nobody has opened since they were filed."),
+    ("p", "Permission to read. Not a migration, not a new system to move into, not a year of preparation. The colleague reads the archives you already keep, where they lie: the data room, the mail archive, the accounting export, the shared drive, the scans nobody has opened since they were filed. The originals stay there. What we make from them is text, and every text keeps a link to the original page."),
     ("p", "Nothing is read before you have said so in writing, in a data-processing agreement "
           "with Axon Trade ApS, the Danish company behind Neural Logic. You say which archives "
           "are in scope, and that is the boundary."),
@@ -63,15 +62,9 @@ HOW_IT_WORKS = [
           "If it does not match, it is held back and you are told. A colleague that quotes a "
           "contract almost correctly is worse than no colleague at all, because the mistake looks "
           "exactly like the truth."),
-    ("h2", "Two roles, one boundary"),
-    ("p", "The colleague who reads your documents runs on a European model, Mistral, processed in "
-          "Europe under a European contract. Documents do not leave that boundary."),
-    ("p", "Behind her stands a supervisor that never sees a document or a name. It reads only the "
-          "shape of the work: what kind of question was asked, how many documents were read, which "
-          "word was missing, where the reading went wrong. Because nothing of yours reaches it, it "
-          "is chosen for thinking rather than for location: today that is Claude, from Anthropic, in "
-          "our view the best model for this kind of task. It improves the colleague a little every "
-          "night, without any access to your data."),
+    ("h2", "What stays, and what goes out"),
+    ("p", "The colleague who reads your documents runs on a European model, Mistral, processed in Europe under a European contract. Your originals stay in your own systems. Most documents already contain their text, so a simple program reads them and no AI is needed. A scan or a photo is only a picture: an encrypted copy of that page goes to a text reader from a French company, and the text comes back. The page is not used for training, and the copy is deleted after thirty days. The finished text files are stored, encrypted, in a European data centre, with your company's name on the contract."),
+    ("p", "Sometimes the colleague is not sure, for example when two clauses seem to contradict each other. Then she does not guess. She asks Vera, an expert model outside your house and outside Europe: today that is Claude, from Anthropic, in our view the best model for this kind of task. Before a page goes to Vera, names, addresses, phone numbers and account numbers are replaced with placeholders. The list of who is who stays with you. A second program, without AI, then looks for anything that was missed. If it finds something, the page does not go out."),
     ("h2", "What it is not"),
     ("ul", [
         "<b>Not a chatbot on your intranet.</b> It answers from a checked register built while "
@@ -83,10 +76,7 @@ HOW_IT_WORKS = [
         "by invitation, where you ask for it and the rules allow it.",
     ]),
     ("h2", "Where this stands today"),
-    ("p", "Frida, the document colleague, is in preparation, with the first client engagement being "
-          "prepared now. Vera, the supervisor, is in preparation. Pia, a catalogue colleague built "
-          "on the same method, runs every day on a web shop of our own, reading a supplier's feed "
-          "and keeping the shop true to it."),
+    ("p", "Frida, the document colleague, is in preparation, with the first client engagement being prepared now. Vera, the outside expert, is in preparation. Pia, a catalogue colleague built on the same method, runs every day on a web shop of our own, reading a supplier's feed and keeping the shop true to it."),
 ]
 
 QUESTIONS = [
@@ -97,17 +87,10 @@ QUESTIONS = [
       "Alongside it you get the archive itself: your files converted into a checked, addressable "
       "form that works with any language model, and a register of what each document contains."]),
     ("Does our data leave Europe?",
-     ["No. The colleague that reads documents runs on a European model, Mistral, processed in Europe "
-      "under a European contract, and the work happens under a data-processing agreement with Axon "
-      "Trade ApS, a Danish company.",
-      "The supervisor that improves the colleague overnight never sees a document or a name, so it is "
-      "chosen for its abilities rather than its location: today that is Claude, from Anthropic, running "
-      "outside Europe. It reads only the shape of the work — what was asked, how many documents, "
-      "which word was missing — and never your material."]),
+     ["Your originals do not. The colleague that reads documents runs on a European model, Mistral, processed in Europe under a European contract, and the work happens under a data-processing agreement with Axon Trade ApS, a Danish company. Scans go as an encrypted copy to a text reader from a French company, which keeps the copy for thirty days to prevent misuse and does not train on it.",
+      "There is one case where text leaves Europe. When the colleague is not sure, she can ask an expert model: today that is Claude, from Anthropic, running outside Europe. It gets the text with placeholders instead of names, addresses, phone numbers and account numbers. A second program checks every page before it goes out, and the list of who is who stays with you."]),
     ("Do we have to migrate our documents or change systems?",
-     ["No. A daily copy of the archives you already keep is enough: a data room, a mail archive, an "
-      "accounting export, a shared drive. Nothing has to be moved into a new system, and your people "
-      "keep working exactly where they work now."]),
+     ["No. The originals stay where they are, and permission to read them is enough: a data room, a mail archive, an accounting export, a shared drive. Nothing has to be moved into a new system, and your people keep working exactly where they work now."]),
     ("What kinds of archives and files can it read?",
      ["Contracts, correspondence, invoices, protocols, reports and scans, across several archives at "
       "once. Scanned paper is read as text, so documents that were never searchable become part of "
@@ -126,9 +109,7 @@ QUESTIONS = [
      ["A general assistant answers from what it retrieved and what it recalls, and it cannot tell you "
       "what it failed to find. This is the difference that matters in a file that carries money or "
       "liability.",
-      "A document colleague reads every document in scope, keeps a register of what is in them, "
-      "quotes only what it has verified against the source, and names the gaps. It also keeps the "
-      "boundary: your documents stay inside a European contract."]),
+      "A document colleague reads every document in scope, keeps a register of what is in them, quotes only what it has verified against the source, and names the gaps. You also know what goes out: your originals stay in your own systems, and a page leaves them only for a reason you know."]),
     ("Who do we sign with, and who is liable?",
      ["Axon Trade ApS, a Danish private limited company in Copenhagen, register number CVR 45 92 07 63. "
       "Neural Logic is a brand of that company, not a separate legal entity. Contracts, invoices and "
@@ -168,7 +149,7 @@ QUESTIONS = [
 
 PROPERTY = [
     ("h2", "The problem in this trade"),
-    ("p", "A property carries decades of paper: the purchase, the leases and their amendments, the "
+    ("p", "A property carries decades of data: the purchase, the leases and their amendments, the "
           "handover protocols, the defect lists, the correspondence with tenants and contractors, the "
           "insurance case nobody closed, the invoices that belong to a repair somebody remembers "
           "differently. It sits in a data room, a mail archive and a shared drive, and nobody has "
@@ -197,7 +178,7 @@ PROPERTY = [
           "honest way to test a colleague like this."),
     ("p", "The first phase leaves you with your files converted into a checked, machine-readable "
           "archive, yours whatever you decide afterwards. Property portfolios are exactly the kind of "
-          "paper that will have to be converted sooner or later, and doing it on a small contract "
+          "archive that will have to be converted sooner or later, and doing it on a small contract "
           "against real cases is the cheapest way to have it behind you."),
     ("p", "Frida, the document colleague, is in preparation and the first client engagement is being "
           "prepared now. Whoever writes now has a say in which files she works on first."),
@@ -220,11 +201,8 @@ LAW_ACCOUNTING = [
         "<b>A defensible trail.</b> Every statement carries a link to the original, so the reasoning "
         "can be checked by someone who was not in the room.",
     ]),
-    ("h2", "Confidentiality and the boundary"),
-    ("p", "Documents are processed in Europe under a data-processing agreement with Axon Trade ApS, "
-          "and the supervisor that improves the colleague overnight sees no document and no name. "
-          "Only the archives you put in scope are read, and nothing is read before you have agreed in "
-          "writing."),
+    ("h2", "Confidentiality, and what goes out"),
+    ("p", "Documents are processed in Europe under a data-processing agreement with Axon Trade ApS. When the colleague is not sure, she can ask an expert model outside Europe. It gets the text with placeholders instead of names, addresses and numbers, and only after a second check. Only the archives you put in scope are read, and nothing is read before you have agreed in writing."),
     ("p", "The colleague never judges people and never advises. It lays out what the documents say and "
           "what they do not. The professional judgement stays where it belongs, and so does the "
           "responsibility."),
@@ -249,12 +227,8 @@ PAGES = [
     page("how-it-works", "en", "how",
          "How a document colleague works · Neural Logic", "How a document colleague works.",
          "How it works",
-         "A copy of your archives, converted into a checked and addressable form; a register of "
-         "what every document contains; the complete file for any case, quoted word for word, "
-         "with the gaps named. Processed in Europe.",
-         "No migration, no new system to move into. A copy of the archives you already keep, read "
-         "once and properly, so that any case can be laid out in full, quoted from the source, and "
-         "honest about what is missing.",
+         "Your archives, converted into checked and addressable text while the originals stay where they are; a register of what every document contains; the complete file for any case, quoted word for word, with the gaps named.",
+         "No migration, no new system to move into. The archives you already keep, read once and properly, so that any case can be laid out in full, quoted from the source, and honest about what is missing.",
          "0.9", blocks=HOW_IT_WORKS),
     page("questions", "en", "questions",
          "Questions and answers · Neural Logic", "Questions we are asked.", "Questions and answers",
@@ -309,12 +283,8 @@ PAGES = [
     page("de/so-funktioniert-es", "de", "how",
          "So arbeitet eine Dokumenten-Kollegin · Neural Logic",
          "So arbeitet eine Dokumenten-Kollegin.", "So funktioniert es",
-         "Eine Kopie Ihrer Archive wird zu einem geprüften Archiv mit Adressen, dazu ein Register, "
-         "das festhält, was in jedem Dokument steht. Zu jedem Vorgang die vollständige Akte, wörtlich "
-         "zitiert, Lücken beim Namen genannt. Verarbeitet in Europa.",
-         "Keine Migration, kein neues System. Eine Kopie der Archive, die Sie ohnehin haben, einmal "
-         "gründlich gelesen. Danach lässt sich jeder Vorgang vollständig aufblättern, aus der Quelle "
-         "zitieren, und was fehlt, steht dabei.",
+         "Aus Ihren Archiven wird geprüfter Text mit Adressen, und die Originale bleiben, wo sie sind, dazu ein Register, das festhält, was in jedem Dokument steht. Zu jedem Vorgang die vollständige Akte, wörtlich zitiert, Lücken beim Namen genannt.",
+         "Keine Migration, kein neues System. Die Archive, die Sie ohnehin haben, einmal gründlich gelesen. Danach lässt sich jeder Vorgang vollständig aufblättern, aus der Quelle zitieren, und was fehlt, steht dabei.",
          "0.9", blocks=HOW_IT_WORKS_DE),
     page("de/fragen", "de", "questions",
          "Fragen und Antworten · Neural Logic", "Was wir gefragt werden.",
@@ -361,12 +331,8 @@ PAGES = [
     page("da/saadan-virker-det", "da", "how",
          "Sådan arbejder en dokumentkollega · Neural Logic", "Sådan arbejder en dokumentkollega.",
          "Sådan virker det",
-         "En kopi af dine arkiver bliver til et kontrolleret arkiv med adresser, plus et register "
-         "over, hvad hvert dokument indeholder. Den komplette sag, uanset hvad du spørger om, citeret ord for ord, "
-         "hullerne nævnt ved navn. Behandlet i Europa.",
-         "Ingen migrering, intet nyt system. En kopi af de arkiver, du har i forvejen, læst grundigt "
-         "én gang. Derefter kan enhver sag foldes helt ud, citeres fra kilden, og det, der mangler, "
-         "står der også.",
+         "Dine arkiver bliver til kontrolleret tekst med adresser, og originalerne bliver, hvor de er, plus et register over, hvad hvert dokument indeholder. Den komplette sag, uanset hvad du spørger om, citeret ord for ord, hullerne nævnt ved navn.",
+         "Ingen migrering, intet nyt system. De arkiver, du har i forvejen, læst grundigt én gang. Derefter kan enhver sag foldes helt ud, citeres fra kilden, og det, der mangler, står der også.",
          "0.9", blocks=HOW_IT_WORKS_DA),
     page("da/spoergsmaal", "da", "questions",
          "Spørgsmål og svar · Neural Logic", "Det, vi bliver spurgt om.", "Spørgsmål og svar",
@@ -432,24 +398,12 @@ LABEL = {"en": "EN", "de": "DE", "da": "DA"}
 HOME = {"en": "/", "de": "/de/", "da": "/da/"}
 
 # The site navigation, per language, in the order the pages are meant to be read.
-NAV = {
-    "en": [("how-it-works", "How it works"), ("archive-conversion", "Archive conversion"),
-           ("questions", "Questions"), ("for/property-and-asset-management", "Property"),
-           ("for/law-and-accounting", "Law &amp; accounting")],
-    "de": [("de/so-funktioniert-es", "So funktioniert es"), ("de/archiv-konvertierung", "Archivkonvertierung"),
-           ("de/fragen", "Fragen"), ("de/fuer/immobilienverwaltung", "Immobilien"),
-           ("de/fuer/kanzleien", "Kanzleien")],
-    "da": [("da/saadan-virker-det", "Sådan virker det"), ("da/arkiv-konvertering", "Arkivkonvertering"),
-           ("da/spoergsmaal", "Spørgsmål"), ("da/for/ejendomsadministration", "Ejendomme"),
-           ("da/for/advokater-og-revisorer", "Advokater &amp; revisorer")],
-}
-
 # The "read next" cards under each page, per family and language: (family, title, blurb).
 NEXT = {
     "en": {
         "how": [("questions", "Questions and answers", "Data, liability, cost and what a first engagement looks like."),
                 ("property", "For property and asset management", "The complete file for a property, a lease or a dispute.")],
-        "questions": [("how", "How a document colleague works", "Conversion, the register, verified quotations, and the boundary."),
+        "questions": [("how", "How a document colleague works", "Conversion, the register, verified quotations, and what goes out."),
                       ("law", "For law and accounting practices", "The whole matter in order, with the wording that governs quoted.")],
         "property": [("how", "How a document colleague works", "What is handed over, what is built, what stays yours."),
                      ("conversion", "Make your archive machine-readable", "The first phase on its own: the groundwork, yours to keep.")],
@@ -463,7 +417,7 @@ NEXT = {
     "de": {
         "how": [("questions", "Fragen und Antworten", "Daten, Haftung, Kosten und wie eine erste Zusammenarbeit aussieht."),
                 ("property", "Für Immobilien- und Vermögensverwaltung", "Die vollständige Akte zu einer Liegenschaft, einem Mietvertrag oder einem Streitfall.")],
-        "questions": [("how", "So funktioniert eine Dokumenten-Kollegin", "Konvertierung, das Register, geprüfte Zitate und die Grenze."),
+        "questions": [("how", "So funktioniert eine Dokumenten-Kollegin", "Konvertierung, das Register, geprüfte Zitate und was hinausgeht."),
                       ("law", "Für Kanzleien und Steuerberatung", "Das ganze Mandat in Reihenfolge, mit dem maßgeblichen Wortlaut zitiert.")],
         "property": [("how", "So funktioniert eine Dokumenten-Kollegin", "Was übergeben wird, was entsteht, was Ihres bleibt."),
                      ("conversion", "Ihr Archiv maschinenlesbar machen", "Die erste Phase für sich: die Grundlage, die Ihnen gehört.")],
@@ -475,7 +429,7 @@ NEXT = {
     "da": {
         "how": [("questions", "Spørgsmål og svar", "Data, ansvar, pris og hvordan et første forløb ser ud."),
                 ("property", "Til ejendomsadministration og asset management", "Den komplette sag for en ejendom, et lejemål eller en tvist.")],
-        "questions": [("how", "Sådan virker en dokumentkollega", "Konvertering, registeret, kontrollerede citater og grænsen."),
+        "questions": [("how", "Sådan virker en dokumentkollega", "Konvertering, registeret, kontrollerede citater og hvad der sendes ud."),
                       ("law", "Til advokat- og revisionsvirksomheder", "Hele sagen i rækkefølge, med den gældende ordlyd citeret.")],
         "property": [("how", "Sådan virker en dokumentkollega", "Hvad der afleveres, hvad der bygges, hvad der forbliver jeres."),
                      ("conversion", "Gør jeres arkiv maskinlæsbart", "Den første fase i sig selv: grundarbejdet, som er jeres.")],
@@ -529,11 +483,6 @@ BEACON = """<!-- Visitor counter, our own and cookieless: sends the page path, t
   } catch (e) {}
 })();
 </script>"""
-
-ICON = ("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'>"
-        "<rect width='32' height='32' rx='7' fill='%230B1F35'/>"
-        "<circle cx='11' cy='16' r='6' fill='%239FD1E8'/>"
-        "<circle cx='21.5' cy='16' r='6' fill='none' stroke='%239FD1E8' stroke-width='1.8'/></svg>")
 
 ORG_REF = {"@id": f"{SITE}/#org"}
 BY_FAMILY_LANG = {(p["family"], p["lang"]): p for p in PAGES}
@@ -613,20 +562,7 @@ def render_page(page) -> str:
     slug, lang = page["slug"], page["lang"]
     chrome = CHROME[lang]
     url = f"{SITE}/{slug}/"
-    current = ' aria-current="page"'
-
-    nav = "\n".join(
-        '      <a href="/{}/"{}>{}</a>'.format(s, current if s == slug else "", label)
-        for s, label in NAV[lang])
-
     group = sisters(page)
-    chooser = ""
-    if len(group) > 1:
-        links = "".join(
-            '<a href="/{}/" hreflang="{}" lang="{}"{}>{}</a>'.format(
-                p["slug"], code, code, current if code == lang else "", LABEL[code])
-            for code, p in group)
-        chooser = f'\n  <nav class="langs" aria-label="{chrome["lang_label"]}">{links}</nav>'
     alternates = "\n".join(
         f'<link rel="alternate" hreflang="{code}" href="{SITE}/{p["slug"]}/">' for code, p in group)
     if len(group) > 1:
@@ -653,24 +589,15 @@ def render_page(page) -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{url}">
 {alternates}
-<link rel="icon" href="{ICON}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/pages.css">
+{head_common('pages.css')}
 <script type="application/ld+json">
 {structured_data(page)}
 </script>
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="mark" href="{HOME[lang]}">Neural Logic</a>
-  <nav aria-label="{chrome['nav_label']}">
-{nav}
-  </nav>{chooser}
-</div></header>
+{header(lang, slug, [(code, '/' + p['slug'] + '/') for code, p in group])}
 
-<main><div class="wrap">
+<main id="main"><div class="wrap">
   <h1>{page['h1']}</h1>
   <p class="lede">{page['lede']}</p>
 
@@ -678,7 +605,7 @@ def render_page(page) -> str:
 {main}
   </div>
 
-  <div class="contact">
+  <div class="contact" id="contact">
     <h2>{chrome['contact_h']}</h2>
     <p>{page.get('contact_p', chrome['contact_p'])}</p>
     <a class="mail" href="mailto:info@neurallogic.dk">info@neurallogic.dk</a>
@@ -689,10 +616,7 @@ def render_page(page) -> str:
   </div>
 </div></main>
 
-<footer class="foot"><div class="wrap">
-  <span>{chrome['footer_left']}</span>
-  <span>{chrome['footer_right']}<a href="mailto:info@neurallogic.dk">info@neurallogic.dk</a></span>
-</div></footer>
+{footer(lang)}
 {BEACON}
 </body>
 </html>
@@ -727,7 +651,7 @@ def check() -> None:
     for lang, entries in NAV.items():
         if lang not in LANGS:
             continue                      # written, not released: nothing of it is built or linked
-        missing = [s for s, _label in entries if s not in built]
+        missing = [s for s, _label in entries if not s.startswith('#') and s not in built]
         if missing:
             sys.exit(f"ERROR: navigation for {lang!r} names pages that are not built: {missing}")
     for lang, fams in NEXT.items():
