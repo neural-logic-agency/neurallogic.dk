@@ -39,7 +39,7 @@ The whole site exists in English (https://neurallogic.dk/), German (https://neur
 Property and asset management; law and accounting practices; insurance; trading and wholesale; engineering and construction; agencies and studios. Any business whose knowledge sits in files nobody has time to read.
 
 ## Films
-Four short films on the front page explain the idea with invented people and cases (English sound; English, German and Danish subtitles; full text on the page). A link such as https://neurallogic.dk/#film-2-171 opens film 2 at second 171.
+Four short films on the front page explain the idea with invented people and cases (English sound, German sound on the German page; English, German and Danish subtitles; full text on the page). A link such as https://neurallogic.dk/#film-2-171 opens film 2 at second 171.
 - Film 1, Who is Frida? (2 min)
 - Film 2, Where does our data go? (9 min): originals stay, scans go encrypted to a French text reader, an outside expert only sees placeholders.
 - Film 3, And if she gets it wrong? (4.5 min): every statement needs its exact sentence, checked word by word by a program without AI; two failed drafts end in "I don't know".

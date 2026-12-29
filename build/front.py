@@ -52,8 +52,17 @@ def transcript(n: int, lang: str, t: dict) -> str:
     return f'<details class="script"><summary>{t["transcript"]}</summary><div>{body}</div></details>'
 
 
+SPOKEN = {"de"}  # page languages whose films are spoken in that language; the others hear English
+
+
+def film_file(n: int, lang: str) -> str:
+    """Film 1 has one file per language (its picture carries text). Films 2 to 4 have one English file
+    and one more for each language in SPOKEN."""
+    return f"film1-{lang}" if n == 1 else f"film{n}-{lang}" if lang in SPOKEN else f"film{n}"
+
+
 def video(n: int, lang: str, t: dict) -> str:
-    base = f"film1-{lang}" if n == 1 else f"film{n}"
+    base = film_file(n, lang)
     names = {"en": "English", "de": "Deutsch", "da": "Dansk"}
     tracks = "".join(f'<track kind="subtitles" srclang="{c}" label="{names[c]}" src="/films/film{n}-{c}.vtt"{" default" if c == lang else ""}>'
                      for c in ("en", "de", "da"))
@@ -112,10 +121,10 @@ def structured(lang: str, t: dict) -> str:
          "termsOfService": "Processed in Europe under a data-processing agreement; a difficult question can go to an expert model outside Europe with placeholders instead of personal data; decisions stay with people; the converted archive stays the client's."},
     ]
     for n, f in enumerate(t["films"], 1):
-        base = f"film1-{lang}" if n == 1 else f"film{n}"
+        base = film_file(n, lang)
         graph.append({"@type": "VideoObject", "@id": f"{url}#film-{n}", "name": f["q"], "description": f["desc"], "duration": f["iso"],
                       "thumbnailUrl": f"{SITE}/films/{n}.jpg", "contentUrl": f"{SITE}/films/{base}-1080.mp4", "uploadDate": FILM_DATE,
-                      "inLanguage": "en", "publisher": org, "transcript": " ".join(l for _, l in cues(n, lang))})
+                      "inLanguage": lang if lang in SPOKEN else "en", "publisher": org, "transcript": " ".join(l for _, l in cues(n, lang))})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
