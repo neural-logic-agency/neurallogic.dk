@@ -61,12 +61,17 @@ CONVERSION_EN = [
     ("p", "The work happens in Europe under a data-processing agreement with Axon Trade ApS, the "
           "Danish company behind Neural Logic. Nothing is read before you have said so in writing, "
           "and only the archives you put in scope are touched."),
+    ("h2", "And the paper that was never scanned?"),
+    ("p", "Bound leases, files that must not be taken apart, binders nobody wants to send away: "
+          "one of your own people scans them, in your own office, on a scanner we lend you and "
+          "set up. The paper never leaves the building. The colleague goes through every scan the "
+          "same day and says which pages she could not read, because they are cut off or blurred, "
+          "and which pages are missing, so they are done again that morning and not missed a year "
+          "later. This step is in preparation; it has not yet run at a client."),
     ("h2", "What it is not"),
     ("ul", [
         "<b>Not a system to move into.</b> Your people keep working exactly where they work now.",
         "<b>Not a migration.</b> The originals stay where they are. Nothing in your systems is changed, moved or written to.",
-        "<b>Not a scanning service.</b> We work from digital copies; paper you already scanned is "
-        "read as text like anything else.",
         "<b>Not a promise that AI then works miracles.</b> It is the groundwork that makes the "
         "question worth asking at all.",
     ]),

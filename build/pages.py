@@ -95,6 +95,12 @@ QUESTIONS = [
      ["Contracts, correspondence, invoices, protocols, reports and scans, across several archives at "
       "once. Scanned paper is read as text, so documents that were never searchable become part of "
       "the file like any other."]),
+    ("Our contracts are paper, and bound. What then?",
+     ["Then scanning is the first step, and your own people do it. We lend you a scanner that "
+      "photographs each page from above, so nothing is unbound, and show one of your people how "
+      "it works. The paper stays in your office. The colleague goes through every scan the same "
+      "day and says which pages she could not read and which are missing, so they can be done "
+      "again. We are preparing this step now and say so plainly: it has not yet run at a client."]),
     ("What happens when the answer is not in the documents?",
      ["You are told. “Not found” is a first-class answer here, and it comes from the register built "
       "while every document was read, not from a model's memory. Whether a clause, a signature or a "
