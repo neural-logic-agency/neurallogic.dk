@@ -1,0 +1,37 @@
+/* AI in order: the parts front.css does not have. Film, claims, contact and type come from there. */
+.order .lead{padding-top:clamp(40px,5vw,76px)}
+.order .intro h1{font-size:clamp(38px,5.6vw,82px);line-height:1.02}
+.order .lead .note{grid-column:1/-1;margin-top:22px;max-width:96ch}
+.order h2{font-size:clamp(32px,4.1vw,58px);line-height:1.06;max-width:22ch}
+.know,.five,.nots,.faq,.own{padding:clamp(70px,9vw,132px) 0}
+.know ul,.nots ul{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,2.8vw,44px);margin-top:clamp(28px,4vw,56px)}
+.know li,.nots li{border-top:1px solid var(--line);padding-top:18px}
+.order h3{font:600 clamp(22px,1.9vw,27px)/1.16 var(--serif);letter-spacing:-.012em}
+.know p,.nots p{margin-top:10px}
+.five{background:var(--white)}
+.five ol{counter-reset:s;margin-top:clamp(28px,4vw,56px)}
+.five ol>li{counter-increment:s;display:grid;grid-template-columns:64px minmax(0,4fr) minmax(0,13fr);gap:10px 20px;padding:30px 0;border-top:1px solid var(--line)}
+.five ol>li::before{content:counter(s);font:600 27px/46px var(--serif);width:46px;height:46px;text-align:center;border:2px solid var(--pine);color:var(--pine);border-radius:50%}
+.five h3{padding-top:8px}
+.five dl{display:grid;grid-template-columns:repeat(3,1fr);gap:20px clamp(22px,2.6vw,40px);padding-top:8px}
+.five dt{font-size:15px;font-weight:600;color:var(--pine);margin-bottom:5px}
+.have{background:var(--pine);color:#F1F6F2;padding:clamp(70px,9vw,132px) 0}
+.have .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px clamp(36px,6vw,96px)}
+.have .wrap p{margin-top:22px;max-width:40ch;font-size:18px}
+.have li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:16px 0;border-top:1px solid rgba(241,246,242,.26);font-size:19px;line-height:1.4}
+.have li::before{content:"";width:9px;height:17px;border:solid var(--mark);border-width:0 3px 3px 0;transform:rotate(42deg);margin:2px 0 0 6px}
+.own{padding-top:0}.own p{margin-top:20px;max-width:62ch;font-size:18px}
+.faq{background:var(--white)}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:32px clamp(36px,6vw,96px)}
+.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr 22px;gap:18px;align-items:center;padding:17px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:11px;height:11px;border:solid var(--text);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-3px,-3px);justify-self:center;transition:transform .2s}
+.faq [open]>summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.faq summary h3{font:600 19px/1.35 var(--sans);letter-spacing:0}.faq summary:hover h3{text-decoration:underline;text-underline-offset:.2em}
+.faq details>div{padding:0 40px 22px 0;max-width:68ch}.faq details p+p{margin-top:12px}
+.faq .src{font-size:15px;color:var(--text2);overflow-wrap:anywhere}
+@media(max-width:1080px){.know ul,.nots ul{grid-template-columns:1fr 1fr}.five ol>li{grid-template-columns:58px 1fr}.five dl{grid-column:2}}
+@media(max-width:820px){.five dl,.have .wrap,.faq .wrap{grid-template-columns:1fr}.five dl{gap:16px}}
+@media(max-width:600px){.know ul,.nots ul{grid-template-columns:1fr}.five dl{grid-column:1/-1}.faq details>div{padding-right:0}}
+@media(prefers-reduced-motion:reduce){.faq summary::after{transition:none}}

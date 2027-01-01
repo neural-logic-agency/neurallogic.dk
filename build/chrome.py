@@ -18,6 +18,16 @@ TRADES = {
     "de": [("de/fuer/immobilienverwaltung", "Immobilienverwaltung"), ("de/fuer/kanzleien", "Kanzleien und Steuerberatung"), ("prices", "Preise für den Shop-Betrieb (EN)")],
     "da": [("da/for/ejendomsadministration", "Ejendomsadministration"), ("da/for/advokater-og-revisorer", "Advokater og revisorer"), ("prices", "Priser på drift af webshop (EN)")],
 }
+# The page "AI in order" (build/order.py). "hidden": it exists at its address and nowhere else:
+# noindex, in no menu, footer, sitemap.xml or llms.txt. "shown": all of these at once.
+# After changing it run build/front.py, build/pages.py and build/order.py.
+AI_IN_ORDER = "hidden"
+ORDER_PAGES = {"en": ("ai-in-order", "AI in order"), "de": ("de/ki-in-ordnung", "KI in Ordnung"), "da": ("da/ai-i-orden", "AI i orden")}
+if AI_IN_ORDER not in ("hidden", "shown"):
+    raise SystemExit(f"ERROR: AI_IN_ORDER in chrome.py is {AI_IN_ORDER!r}; it must be 'hidden' or 'shown'")
+if AI_IN_ORDER == "shown":
+    for _lang, _entry in ORDER_PAGES.items():
+        NAV[_lang].insert(1, _entry)
 WORDS = {
     "en": dict(nav="Pages", lang="Language", menu="Menu", write="Write to us", skip="Skip to the content",
                brand="Neural Logic is a brand of Axon Trade ApS. Contracts, invoices and the data-processing agreement carry the company name.",
