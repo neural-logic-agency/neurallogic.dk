@@ -23,7 +23,7 @@ from content_conversion import CONVERSION_DA, CONVERSION_DE, CONVERSION_EN  # no
 from content_de import HOW_IT_WORKS_DE, LAW_DE, PROPERTY_DE, QUESTIONS_DE  # noqa: E402
 from content_da import HOW_IT_WORKS_DA, LAW_DA, PROPERTY_DA, QUESTIONS_DA  # noqa: E402
 from content_prices import PRICES_EN, PRICES_VALID_FROM  # noqa: E402
-from chrome import NAV, footer, head_common, header  # noqa: E402
+from chrome import AI_IN_ORDER, ORDER_PAGES, NAV, footer, head_common, header  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://neurallogic.dk"
@@ -636,6 +636,8 @@ def write_sitemap() -> None:
     for p in sorted((p for p in PAGES if p["lang"] == "en"), key=lambda p: -float(p["priority"])):
         families.append(({code: "/" + BY_FAMILY_LANG[(p["family"], code)]["slug"] + "/"
                           for code in LANGS if (p["family"], code) in BY_FAMILY_LANG}, p["priority"]))
+    if AI_IN_ORDER == "shown":
+        families.append(({code: f"/{ORDER_PAGES[code][0]}/" for code in LANGS}, "0.8"))
     entries, count = [], 0
     for urls, priority in families:
         alts = "".join(
@@ -653,7 +655,7 @@ def write_sitemap() -> None:
 
 def check() -> None:
     """Never link to a page that is not built: navigation, cards and sisters all resolve."""
-    built = {p["slug"] for p in PAGES}
+    built = {p["slug"] for p in PAGES} | {slug for slug, _name in ORDER_PAGES.values()}  # the latter by order.py
     for lang, entries in NAV.items():
         if lang not in LANGS:
             continue                      # written, not released: nothing of it is built or linked
